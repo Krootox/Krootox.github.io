@@ -1,4 +1,404 @@
-﻿VERSION 27 CHANGELOG
+﻿VERSION 28 CHANGELOG
+====================
+
+Inam Committee Chief added.
+
+
+Tiacauh Healer
+rules_text: When Tiacauh Healer enters you gain life 3 life. If you control a creature with 4 or more power, you gain 6 life instead. => When Tiacauh Healer enters you gain life 1 life. If you control a creature with 4 or more power, you gain 3 life instead.
+
+Zumama, Chief of the Eunectes
+
+Ceobe, Perplexed Traveller
+
+Flint Tribe Fanatic
+rules_text: Double strike. => If you control a creature with power 4 or greater, Flint Tribe Fanatic has double strike.
+
+The High Priest of Achualla
+
+Rabid Hound
+rules_text: Haste
+This creature must attack each turn if able. => Haste
+Rabid Hound cannot attack or block alone.
+
+Reunion Airborne Soldier
+
+The Big Ugly Thing
+
+Talulah, Tyrant of Reunion
+
+W, the Renegade
+
+Emperor, Logistics Kingpin
+
+Exusiai, Cheerful Courier
+
+Texas, Taciturn Messenger
+
+Street Punk Rocker
+
+Gavial's Might
+
+Ursine Gourmand
+pt: 2/6 => 2/5
+
+Blacksteel Duo
+
+Garden Perfumer
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Reclusive Bookworm
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Beatrix Schwire
+
+Duke Kashchey
+
+Patriot, The Last Wendigo
+
+Skullshatterer
+
+Ice Nova
+
+Operational Intelligence
+
+Crownslayer, Reunion Infiltrator
+
+Lungmen Firefighter
+
+Final Vengeance
+
+Mostima, Key of Chronology
+
+Blacksteel Slugkeeper
+
+Doctor, Strategic Mastermind
+
+Doctor Kal'tsit
+
+Elite Operator Blaze
+
+Communications Operator
+
+Big Bob
+
+Strict Instructor
+
+Chernobog Delinquent
+
+Siestan Therapist
+
+Studied Martial Artist
+
+Unlucky Inventor
+
+Streetwise Trickster
+
+Junior Army Veteran
+
+Guardian Ninja
+
+Lungmen Pickpocket
+
+S.W.E.E.P. Scavenger
+pt: 1/2 => 1/1
+
+Surtr, Twilight Blade
+
+Elite Operator Rosmontis
+
+Disdainful Stroke
+
+Rat King's Guile
+
+Literature Storm
+
+Become Anew
+
+Partial Necrosis
+
+Entwined
+
+Kazdelian Artilleryman
+rules_text: Whenever a creature enters under your control, Kazdelian Artilleryman gains first strike and menace until end of turn. => Whenever a creature enters under your control, Kazdelian Artilleryman gains menace until end of turn. If that creature is a Mercenary, Kazdelian Artilleryman gains first strike until end of turn as well.
+
+Chernobog Survivor
+
+Grim Discovery
+rules_text: Draw two cards, create a tapped Originium token, then you lose two life. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Draw two cards and create a tapped Originium token. You lose two life. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Plunge
+
+Whispers of the Night
+cost: {1}{B} => {B}
+
+Dodge Death
+rules_text: Target creature gains deathtouch until end of turn.
+When that creature dies this turn, return it to the battlefield tapped. => Until end of turn, target creature gains deathtouch and “When this creature dies, return it to the battlefield tapped under its owner's control.”
+
+Phantom Crossbowman
+rules_text: Flash
+When Phantom Crossbowman enters, if a permanent you controlled left the battlefield this turn, then you may deal 2 damage to target creature. => [i]Revolt[/i] — When Phantom Crossbowman enters, if a permanent you controlled left the battlefield this turn, then you may deal 2 damage to target creature.
+
+Rhine Labs Roboticist
+rules_text: When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless drone artifact creature token.
+• Sacrifice an artifact you control, then deal 2 damage to any target. => When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless drone artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target.
+
+Gavial Tribe Ritualist
+
+Columbian Cutter
+rules_text: [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, deal 1 damage to any target. If Columbian Cutter is equipped, then deal 2 damage instead. => [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, this creature deals 1 damage to any target. If this creature is equipped, it deals 2 damage to any target instead.
+
+Higashi Defector
+
+Reunion Rally
+
+Talulah's Immolation
+type: Instant => Sorcery
+
+Grind for Parts
+cost: {R} => {1}{R}
+
+Instigate the Masses
+type: Sorcery => Instant
+
+Reckless Plunder
+rules_text: As an additional cost to play this spell, sacrifice a creature you control, or discard a card.
+Draw two cards and make two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => As an additional cost to play this spell, sacrifice a nonland permanent you control.
+Draw two cards and make two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Arts of the Wilds
+
+Laser Mining Assistance
+rules_text: Create two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control. => Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control.
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You choose a card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}
+Equipped creature gets +2/+2, has haste, and can't block. => [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}{R}
+Equipped creature gets +2/+1.
+
+Acidic Originium Slug
+cost: {1}{G} => {2}{G}
+pt: 1/2 => 2/2
+
+Guerrilla Herald
+rules_text: {2}{G}: Target creature gets +3/+0 and has trample until end of turn. => {5}{G}: Target creature gets +3/+3 and has trample until end of turn.
+
+Wayward Archausauria
+rules_text: Trample
+[i]Revolt[/i] — Wayward Archausauria enters with two +1/+1 counters on it if a permanent left the battlefield under your control this turn.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, create a Food token. => Trample
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, create a Food token.
+pt: 4/4 => 5/4
+
+Catastrophe Messenger
+
+Deadeye Operator
+
+Ursus Mangler
+rules_text: Sacrifice another creature or an artifact: Ursus Mangler gains trample until end of turn.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i] => Sacrifice an artifact: Ursus Mangler gains trample until end of turn.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Shoot Down
+
+Shieldguard's Protection
+
+Committee Salvage
+
+Bone Fracture
+
+Unified Charge
+rules_text: Put a +1/+1 counter on each creature you control. Each creature you control has trample until end of turn. => Put a +1/+1 counter on up to three creatures you control.
+[i]Revolt[/i] — If a permanent left the battlefield under your control this turn, creatures you control with +1/+1 counters have trample until end of turn.
+
+Display of Might
+rules_text: [i]Revolt[/i] — If a permanent left the battlefield under your control this turn, target creature you control gets +2/+2 until end of turn, then that creature fights target creature you don't control.
+Otherwise, target creature you control fights target creature you don't control. => [i]Revolt[/i] — Target creature you control fights target creature you don't control. If a permanent left the battlefield under your control this turn, instead target creature you control gets +2/+2 until end of turn then fights target creature you don't control.
+
+Reunion Camp
+
+Spear of Ruination
+
+Surveyor Drone
+
+Caster's Wand
+
+Martial Arts Star
+
+Stable Esthesia
+
+Scientific Investigator
+
+Karlan Climber
+
+Inam Committee Chief
+
+Tinker
+
+Perfect Operation
+
+Medical Experimenter
+
+S.W.E.E.P. Assassin
+
+Vacationing Mercenary
+
+Abyssal Patient
+
+Fatal Push
+
+Devastating Loss
+
+Woven Shadow
+
+Scrounge for Scraps
+
+Impatient Tianshi
+
+Rhodes Island Forgemaster
+rules_text: Artifact spells you cast cost {1} less to cast.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gets +1/+1 for each artifact you control and gains first strike until end of turn. => Artifact spells you cast cost {1} less to cast.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gets +1/+1 for each artifact you control until end of turn.
+
+Sarkaz Battlechaser
+
+Warcaster Agent
+
+Revealing Accusation
+
+Pyrrhic Blast
+
+Diligent Tinkering
+
+Ignis Hammer
+
+Ursus Scion
+
+Woodland Hunter
+
+Unshakable Solidarity
+
+Abyssal Strike
+
+Wander the Tundra
+
+Bionics Engineer
+
+Rim Billiton Messengers
+
+Travelling Scholar
+
+Thermite Blade
+
+Water Cannon
+
+Instructor's Whip
+
+Imperial Artillery Targeter
+
+Trust your Eyes
+
+Convolution
+
+Expanded Cognition
+
+Lavender's Fragrance
+
+Warfarin, Hematologist
+
+Mephisto, Reunion Captain
+
+Cover the Damages
+
+Separated Hearts
+
+Mudrock Colossus
+
+Pompeii, Heart of Surging Flame
+
+Explosive Entrance
+
+The Obsidian Festival
+
+Faust, Phantom Sniper
+
+Spirited Messenger
+
+Search for Safety
+
+Inspiring Call
+
+Raging Iron Fists
+
+Enciodes Silverash
+
+Lin Grey, Rat King
+
+Student of Kal'tsit
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Suzuran, Foxfire Child
+
+Mr. Lee, Lungmen Detective
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+
+Foiled Fury
+
+Mephisto, the Singer
+
+Anterior Vigilo
+
+The Birth of Tragedy
+
+Amiya, Idealistic Leader
+
+Nian, Sui Fragment
+
+Roaring Flare
+
+Assembled Movement
+
+Memories of Better Days
+
+Tidal Elegy
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+Out of Options
+
+Ice Nova
+
+
+VERSION 27 CHANGELOG
 ====================
 
 Reunion Soldier added.
