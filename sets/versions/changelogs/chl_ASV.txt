@@ -1,4 +1,176 @@
-﻿VERSION 28 CHANGELOG
+﻿VERSION 29 CHANGELOG
+====================
+
+Vanguard Operator added.
+
+Unshakable Solidarity removed.
+
+Durin Flagbearer
+cost: {W} => {G}
+rules_text: The first creature spell you cast each turn costs {W} less to cast. => The first creature spell you cast each turn costs {1} less to cast.
+
+Zumama, Chief of the Eunectes
+rules_text: {T}: Add {R}{G}. Spend this mana only to cast an artifact or creature spell or activate the ability of an artifact or creature.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature or vehicle you control gets +2/+2 and gains menace until end of turn. => At the beginning of combat on your turn, target creature you control gets +X/+X until end of turn where X is that creature's power.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, another target creature you control may fight up to one target creature you don't control.
+
+Mudrock, Reunion Captain
+
+Operational Intelligence
+rules_text: This spell costs {1} less to cast if you control an Ally.
+Draw 2 cards. => This spell costs {1} less to cast if you control an Ally.
+Draw two cards.
+
+Communications Operator
+type: Creature — Bird Snake Ally => Creature — Bird Scout Ally
+rules_text: {T}, Add one mana of any color.
+{T}, put a stun counter on Communications Operator: Add two mana in any combination of colors.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gains reach until end of turn. => {T}: Add one mana of any color.
+{T}: Add two mana in any combination of colors. Put a stun counter on Communications Operator
+
+Emergency Inhibitor
+cost: {1} => {2}
+rules_text: {1}, {T}, Sacrifice this artifact: You gain 3 life and draw a card. => {2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card.
+
+Sarkaz Grudgebearer
+rules_text: Trample.
+Whenever Sarkaz Grudgebearer takes damage it deals 3 damage on up to two target creatures you don't control. => Trample
+At the beginning of each end step, Sarkaz Grudgebearer deals X damage to target creature an opponent controls where X is the amount of life you lost this turn.
+
+Guardian Ninja
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja deals combat damage to a player, you may tap and put a stun counter on target creature that player controls. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Hookmaster's Tools
+rules_text: Equip {2}
+Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.” => Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.”
+Equip {2}
+
+Instigate the Masses
+type: Instant => Sorcery
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}{R}
+Equipped creature gets +2/+1. => [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R}
+
+Medic's Staff
+rules_text: [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {1}
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain life equal to equipped creature's power. => [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature has lifelink.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Equip {3}
+
+Spear of Ruination
+rules_text: When this artifact enters, destroy target nonland permanent an opponent controls.
+Equip {3}
+Equipped creature gets +2/+0 and has first strike. => When this artifact enters, destroy target nonland permanent an opponent controls.
+Equipped creature gets +2/+0 and has first strike.
+Equip {3}
+
+Rusty Hammer
+rules_text: When Rusty Hammer enters, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Equip {1}
+Equipped creature gets +2/+0 and has trample. => When Rusty Hammer enters, you may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3}
+
+Sarkaz Battlechaser
+rules_text: Sarkaz Battlechaser doesn't untap during your untap step.
+At the beginning of each end step, if an opponent controls a creature with power 4 or greater, untap this creature. => Sarkaz Battlechaser doesn't untap during your untap step.
+At the beginning of each end step, if an opponent controls a creature with mana value 4 or greater, untap this creature.
+
+Ignis Hammer
+rules_text: Equip {R}{W}
+Equipped creature gets +1/+1 for each artifact you control. => Equipped creature gets +1/+1 for each artifact you control.
+Equip {R}{W}
+
+Hateful Avenger
+rules_text: [i]Revolt[/i] — The first time a permanent leaves the battlefield under your control each turn, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn. => Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.
+
+Thermite Blade
+rules_text: Equip {3}
+Equipped creature gets +1/+1 and has deathtouch. => Equipped creature gets +1/+1 and has deathtouch.
+Equip {3}
+
+Water Cannon
+rules_text: Equip {2}
+Equipped creature gets +1/+2 and has “{1}, {T}: Tap target creature you don't control” => Equipped creature gets +1/+2 and has “{1}, {T}: Tap target creature you don't control”
+Equip {2}
+
+Instructor's Whip
+rules_text: Equip {2}
+Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn” => Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn”
+Equip {2}
+
+Avenger's Katana
+rules_text: Equip {2}
+Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and double strike. => Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and double strike.
+Equip {2}
+
+Delivery Buggy
+rules_text: Crew 2
+Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.
+Whenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature's mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy. => Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.
+Whenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature's mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy.
+Crew 2
+
+Infection Monitor Band
+rules_text: [i]Recruitment[/i] — When Infection Monitor Band enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {2}
+Equipped creature gets +1/+1 and has “at the beginning of your upkeep, gain 1 life.” => [i]Recruitment[/i] — When Infection Monitor Band enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature gets +1/+1 and has “at the beginning of your upkeep, gain 1 life.”
+Equip {2}
+
+Flexible Camouflage
+rules_text: [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equip {1}
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn. => [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {1}
+
+Raging Iron Fists
+rules_text: [i]Recruitment[/i] — When Raging Iron Fists enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {1}{W}{U}
+Equipped creature gets +2/+2.
+Whenever equipped creature attacks, put a stun counter on target tapped creature you don't control. => [i]Recruitment[/i] — When Raging Iron Fists enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature gets +2/+2.
+Whenever equipped creature attacks, put a stun counter on target tapped creature you don't control.
+Equip {1}{W}{U}
+
+Modified Starflail
+rules_text: [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equip {U}{R}
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature. => [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {U}{R}
+
+Water of Life
+rules_text: Water of Life enters tapped.
+{T}, Sacrifice Water of Life: Gain 3 life. Spells you cast with mana value 4 or greater cost {2} less to cast until end of turn. => Water of Life enters tapped.
+{2}, {T}, Sacrifice Water of Life: Gain 3 life. Spells you cast with mana value 4 or greater cost {2} less to cast until end of turn.
+
+Vanguard's Standard
+rules_text: Equip {1}
+Equipped creature has haste and “{T}: The next creature spell you cast this turn costs {1} less to cast”
+Other creatures you control that share a creature type with equipped creature get +1/+1. => Equipped creature has haste and “{T}: The next creature spell you cast this turn costs {1} less to cast”
+Other creatures you control that share a creature type with equipped creature get +1/+1.
+Equip {1}
+
+
+VERSION 28 CHANGELOG
 ====================
 
 Inam Committee Chief added.
