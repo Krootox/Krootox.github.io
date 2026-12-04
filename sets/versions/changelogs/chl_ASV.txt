@@ -1,4 +1,151 @@
-﻿VERSION 29 CHANGELOG
+﻿VERSION 30 CHANGELOG
+====================
+
+
+
+Zumama, Chief of the Eunectes
+
+Talulah, Tyrant of Reunion
+
+Penguin Protector
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Skullshatterer
+
+Emergency Inhibitor
+rules_text: {2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card. => When Emergency Inhibitor enters, draw a card.
+{2}, {T}, Sacrifice this artifact: You gain 3 life.
+
+Knight of the Followers
+
+Karlan Guardian
+pt: 2/2 => 3/2
+
+Leithanian Officer
+
+Blacksteel Trainee
+
+Medic Operator
+
+Guardian Ninja
+
+Hookmaster's Tools
+rules_text: Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.”
+Equip {2} => Equipped creature has flying.
+Equipped creature gains “{1}{W}, {T}: Tap target creature.”
+Equip {2}
+
+Material Recombination
+
+Precious Money Bank
+rules_text: {1}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => {2}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Reunion Standard
+rules_text: [i]Recruitment[/i] — When Reunion Standard enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature has menace.
+Equip {3} => When Reunion Standard enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature has menace.
+Equip {3}
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R} => When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R}
+
+Overgrown City-Plate
+
+Wolumonde City
+
+Caster's Wand
+cost: {2} => {3}
+rules_text: [i]Recruitment[/i] — When Caster's Wand enters, create a black 1/1 Mercenary creature token and attach this equipment to it.
+Equipped creature gets +1/+0
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
+Equip {2} => [i]Recruitment[/i] — When Caster's Wand enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature gets +1/+0
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
+Equip {2}
+
+Rusty Hammer
+rules_text: When Rusty Hammer enters, you may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3} => When Rusty Hammer enters, it may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3}
+
+Rogue City-Plate
+
+Lungmen City-Plate
+
+Rhodes Island Custody
+
+Warcaster Agent
+rules_text: Equipped creatures you control have haste.
+Whenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn. => Equipped creatures you control have haste.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn.
+
+Hateful Avenger
+rules_text: Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn. => Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.
+
+Chernobog City-Plate
+
+Mephisto, Reunion Captain
+rules_text: Zombies you control have lifelink.
+Whenever a creature you control dies, create an Originium token.
+Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types. => Zombies you control have lifelink.
+Whenever a creature you control dies, create an Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.
+
+Explosive Entrance
+rules_text: Reveal the top four cards of your library. Put each creature card and each equipment card revealed this way onto the battlefield. They gain haste. Shuffle your library. => Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order.
+
+Flexible Camouflage
+rules_text: [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {1} => [i]Recruitment[/i] — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {2}
+
+Enciodes Silverash
+
+Skadi, Abyssal Hunter
+type: Legendary Creature — Shark Mercenary Ally => Legendary Creature — Shark Mercenary
+
+Adele Naumann, Volcanologist
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+rules_text: [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {U}{R} => [i]Recruitment[/i] — When Modified Starflail enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {1}{U}{R}
+
+Amiya, Idealistic Leader
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+
+VERSION 29 CHANGELOG
 ====================
 
 Vanguard Operator added.

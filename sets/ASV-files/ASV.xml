@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-02</releasedate>
+			<releasedate>2026-12-03</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -937,7 +937,8 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dou
 		</card>
 		<card>
 			<name>Emergency Inhibitor</name>
-			<text>{2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card.</text>
+			<text>When Emergency Inhibitor enters, draw a card.
+{2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/51.jpg" num="279">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -1127,7 +1128,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/2</pt>
+				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1456,7 +1457,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dea
 		<card>
 			<name>Hookmaster&apos;s Tools</name>
 			<text>Equipped creature has flying.
-Equipped creature gains &quot;{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.&quot;
+Equipped creature gains &quot;{1}{W}, {T}: Tap target creature.&quot;
 Equip {2}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/80.jpg" num="12">ASV</set>
 			<prop>
@@ -1759,7 +1760,7 @@ Enchanted creature loses all abilities.</text>
 		</card>
 		<card>
 			<name>Precious Money Bank</name>
-			<text>{1}, {T}, sacrifice this artifact: Create two originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+			<text>{2}, {T}, sacrifice this artifact: Create two originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/98.jpg" num="70">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -1943,7 +1944,7 @@ When enchanted creature dies, create an Originium token. (It&apos;s a colorless 
 		</card>
 		<card>
 			<name>Reunion Standard</name>
-			<text>Recruitment — When Reunion Standard enters, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot; and attach this equipment to it.
+			<text>When Reunion Standard enters, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot; and attach this equipment to it.
 Equipped creature has menace.
 Equip {3}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/109.jpg" num="158">ASV</set>
@@ -2236,7 +2237,7 @@ Target opponent reveals their hand. You may choose a nonland card from it. That 
 		</card>
 		<card>
 			<name>Butcher&apos;s Waraxe</name>
-			<text>Recruitment — When Butcher&apos;s Waraxe enters, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot; and attach this equipment to it.
+			<text>When Butcher&apos;s Waraxe enters, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot; and attach this equipment to it.
 Equipped creature gets +2/+1.
 Equip {2}{R}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/126.jpg" num="132">ASV</set>
@@ -2634,7 +2635,7 @@ At the beginning of combat, if Wolumonde City is a creature, then create a black
 		</card>
 		<card>
 			<name>Caster&apos;s Wand</name>
-			<text>Recruitment — When Caster&apos;s Wand enters, create a black 1/1 Mercenary creature token and attach this equipment to it.
+			<text>Recruitment — When Caster&apos;s Wand enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Equipped creature gets +1/+0
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
 Equip {2}</text>
@@ -2644,14 +2645,14 @@ Equip {2}</text>
 				<side>front</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
-				<manacost>2</manacost>
-				<cmc>2</cmc>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
 			</prop>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
 			<name>Rusty Hammer</name>
-			<text>When Rusty Hammer enters, you may deal 2 damage to any target.
+			<text>When Rusty Hammer enters, it may deal 2 damage to any target.
 Equipped creature gets +3/+0 and has trample.
 Equip {3}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/150.jpg" num="285">ASV</set>
@@ -3487,7 +3488,7 @@ At the beginning of each end step, if an opponent controls a creature with mana 
 		<card>
 			<name>Warcaster Agent</name>
 			<text>Equipped creatures you control have haste.
-Whenever you cast a spell with mana value 4 or greater, target creature you don&apos;t control cannot block until end of turn.</text>
+Skill Activation — Whenever you cast a spell with mana value 4 or greater, target creature you don&apos;t control cannot block until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/198.jpg" num="169">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3834,7 +3835,7 @@ Whenever Yeti Icecleaver deals combat damage to a player, destroy target creatur
 		</card>
 		<card>
 			<name>Hateful Avenger</name>
-			<text>Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.
+			<text>Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
 Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/218.jpg" num="223">ASV</set>
 			<prop>
@@ -4437,7 +4438,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, tar
 			<name>Mephisto, Reunion Captain</name>
 			<text>Zombies you control have lifelink.
 Whenever a creature you control dies, create an Originium token.
-Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.</text>
+Skill Activation — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/253.jpg" num="105">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4539,7 +4540,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 		</card>
 		<card>
 			<name>Explosive Entrance</name>
-			<text>Reveal the top four cards of your library. Put each creature card and each equipment card revealed this way onto the battlefield. They gain haste. Shuffle your library.</text>
+			<text>Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/259.jpg" num="139">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4594,9 +4595,9 @@ If a source you control would deal damage to a permanent or player, it deals dou
 		</card>
 		<card>
 			<name>Flexible Camouflage</name>
-			<text>Recruitment — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+			<text>Recruitment — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
-Equip {1}</text>
+Equip {2}</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/262.jpg" num="99">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4817,7 +4818,7 @@ Whenever Skadi, Abyssal Hunter attacks, put a +1/+1 counter on it then prolifera
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Shark Mercenary Ally</type>
+				<type>Legendary Creature — Shark Mercenary</type>
 				<maintype>Creature</maintype>
 				<manacost>5GU</manacost>
 				<cmc>7</cmc>
@@ -4921,10 +4922,10 @@ At the beginning of your second main phase, if you haven&apos;t attacked with An
 		</card>
 		<card>
 			<name>Modified Starflail</name>
-			<text>Recruitment — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+			<text>Recruitment — When Modified Starflail enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Equipped creature has reach and trample.
 Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
-Equip {U}{R}</text>
+Equip {1}{U}{R}</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/280.jpg" num="245">ASV</set>
 			<prop>
 				<layout>normal</layout>

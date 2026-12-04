@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": "!tag eunectes\nhttps://x.com/Ksmtk79/status/1910696967581385033/photo/1\nKsmtk79 (@ksmtk79.bsky.sociall)"
+            "notes": "!tag eunectes\n!group Rares\nhttps://x.com/Ksmtk79/status/1910696967581385033/photo/1\nKsmtk79 (@ksmtk79.bsky.sociall)"
         },
         {
             "card_name": "Ceobe, Perplexed Traveller",
@@ -299,7 +299,7 @@
             "alias": "",
             "position": "13",
             "rotated": false,
-            "notes": "!tag talulah\nOfficial Comissioned Artwork\nhttps://www.pixiv.net/en/artworks/99057209"
+            "notes": "!tag talulah\n!group Key\nOfficial Comissioned Artwork\nhttps://www.pixiv.net/en/artworks/99057209"
         },
         {
             "card_name": "W, the Renegade",
@@ -457,7 +457,7 @@
             "color_identity": "W",
             "cost": "{2}{W}{W}",
             "rules_text": "Vigilance\nPenguin Protector enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]\nWhenever another mercenary creature enters under your control, put a shield counter on Penguin Protector.",
-            "flavor_text": "[i]\u201cAw shucks, gotta tighten my belt again this month...\u201d\n-Croissant, Penguin Logistics Employee[/i]",
+            "flavor_text": "[i][/i]",
             "pt": "3/4",
             "special_text": "",
             "shape": "normal",
@@ -614,7 +614,7 @@
             "alias": "",
             "position": "28",
             "rotated": false,
-            "notes": "!tag mudrock\nhttps://www.pixiv.net/en/artworks/89684850\nKurodra (Pixiv ID: 62321)"
+            "notes": "!tag mudrock\n!group Rares\nhttps://www.pixiv.net/en/artworks/89684850\nKurodra (Pixiv ID: 62321)"
         },
         {
             "card_name": "Frostnova, Winter's Scar",
@@ -635,7 +635,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "!tag frostnova"
+            "notes": "!tag frostnova\n!group Rares"
         },
         {
             "card_name": "Reclusive Bookworm",
@@ -677,7 +677,7 @@
             "alias": "",
             "position": "31",
             "rotated": false,
-            "notes": "!tag wei_yenwu"
+            "notes": "!tag wei_yenwu\n!group Key"
         },
         {
             "card_name": "Ch'en Hui-chieh",
@@ -698,7 +698,7 @@
             "alias": "",
             "position": "32",
             "rotated": false,
-            "notes": "!tag ch'en\nUnauthorized reproduction and secondary processing are prohibited.\nhttps://www.pixiv.net/en/artworks/75626185\nYumuto (Pixiv ID: 7662128)"
+            "notes": "!tag ch'en\n!group Rares\nUnauthorized reproduction and secondary processing are prohibited.\nhttps://www.pixiv.net/en/artworks/75626185\nYumuto (Pixiv ID: 7662128)"
         },
         {
             "card_name": "Beatrix Schwire",
@@ -803,7 +803,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": "!tag skullshatterer"
+            "notes": "!tag skullshatterer\n!group Rares"
         },
         {
             "card_name": "Ice Nova",
@@ -1086,7 +1086,7 @@
             "number": 279,
             "color_identity": "C",
             "cost": "{2}",
-            "rules_text": "{2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card.",
+            "rules_text": "When Emergency Inhibitor enters, draw a card.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -1108,7 +1108,7 @@
             "color_identity": "W",
             "cost": "{3}{W}{W}",
             "rules_text": "Vigilance\nWhenever Knight of the Followers attacks, you gain 1 life.",
-            "flavor_text": "[i]They formed the \u2018Followers', a group dedicated to helping the infected. The party traveled and provided healing to the Infected everywhere until they officially joined Rhodes Island and took on an even greater responsibility.[/i]",
+            "flavor_text": "[i]The followers traveled and provided healing to the Infected everywhere until they officially joined Rhodes Island and took on an even greater responsibility. [/i]",
             "pt": "4/5",
             "special_text": "",
             "shape": "normal",
@@ -1298,7 +1298,7 @@
             "cost": "{2}{W}",
             "rules_text": "Whenever another creature enters under your control, Karlan Guardian gains flying until end of turn.",
             "flavor_text": "[i]Karlan Trade Co., LTD. is a state-owned enterprise engaged in foreign trade. It is located in the religious country of Kjerag, also known as the \u2018Snow Realm.' [/i]",
-            "pt": "2/2",
+            "pt": "3/2",
             "special_text": "",
             "shape": "normal",
             "set": "ASV",
@@ -1318,7 +1318,7 @@
             "color_identity": "W",
             "cost": "{1}{W}",
             "rules_text": "First strike",
-            "flavor_text": "[i]\u201cGive them one more push and you'll see this place go to hell in a handbasket. If we don't come up with something soon, this game is over. Stay stuck in this wasteland and watch starvation and rioting destroy the town.\u201d \n-Severin Hawthorn, Wolumonde Gendarmerie Commander[/i]",
+            "flavor_text": "[i]\u201cGive them one more push and you'll see this place go to hell in a handbasket. If we don't come up with something soon, this game is over.\u201d \n-Severin Hawthorn, Wolumonde Gendarmerie Commander[/i]",
             "pt": "2/2",
             "special_text": "",
             "shape": "normal",
@@ -1423,7 +1423,7 @@
             "color_identity": "W",
             "cost": "{1}{W}",
             "rules_text": "Ward {1}\nBlacksteel Trainee gets +1/+1 and gains first strike so long as it's equipped.",
-            "flavor_text": "[i]\u201cA panicky Operator dispatched from Blacksteel, Jessica is a reliable, combat-effective asset and full-time Blacksteel mercenary.\u201d \n-Rhodes Island HR Files[/i]",
+            "flavor_text": "[i]\u201cA panicky Operator dispatched from Blacksteel\u201d \n-Rhodes Island HR Files[/i]",
             "pt": "1/1",
             "special_text": "",
             "shape": "normal",
@@ -1465,7 +1465,7 @@
             "color_identity": "W",
             "cost": "{2}{W}",
             "rules_text": "Whenever another creature enters under your control, you gain 1 life. If that creature is an ally, then you gain 2 life instead.",
-            "flavor_text": "[i]\u201cBut I do remember that before I discovered Originium crystals on my body, I had a fever, headaches, and other symptoms.\u201d \n\u2014Dr. Sussurro's diary entry following Oripathy diagnosis[/i]",
+            "flavor_text": "[i]\u201cBut I do remember that before I discovered Originium crystals on my body, I had a fever, headaches, and other symptoms.\u201d \n\u2014Dr. Sussurro's diary[/i]",
             "pt": "2/2",
             "special_text": "",
             "shape": "normal",
@@ -1580,7 +1580,7 @@
             "alias": "",
             "position": "74",
             "rotated": false,
-            "notes": "!tag shirayuki\nhttps://www.pixiv.net/en/artworks/117059146\n\u307e\u307b\u3057\u307e (Pixiv ID: 41083168)\nOld Text: When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.\n"
+            "notes": "!tag shirayuki\nhttps://www.pixiv.net/en/artworks/117059146\n\u307e\u307b\u3057\u307e (Pixiv ID: 41083168)\nOld Text: When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand."
         },
         {
             "card_name": "Lungmen Pickpocket",
@@ -1695,7 +1695,7 @@
             "number": 12,
             "color_identity": "W",
             "cost": "{1}{W}",
-            "rules_text": "Equipped creature has flying.\nEquipped creature gains \u201c{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.\u201d\nEquip {2}",
+            "rules_text": "Equipped creature has flying.\nEquipped creature gains \u201c{1}{W}, {T}: Tap target creature.\u201d\nEquip {2}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -1738,7 +1738,7 @@
             "color_identity": "W",
             "cost": "{1}{W}",
             "rules_text": "Destroy target artifact or enchantment. It's controller creates a tapped Originium token. [i](It's a colorless artifact with \u201c{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.\u201d)[/i]",
-            "flavor_text": "[i]It uses all kinds of equipment to turn industrial materials into useful items or decompose them into other materials.[/i]",
+            "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
@@ -2073,7 +2073,7 @@
             "number": 70,
             "color_identity": "U",
             "cost": "{U}",
-            "rules_text": "{1}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with \u201c{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.\u201d)[/i]",
+            "rules_text": "{2}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with \u201c{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.\u201d)[/i]",
             "flavor_text": "[i]\u201cWe later learned that her purse had a small hole in it, and the purse was filled with coins that she had painstakingly scrounged up.\u201d[/i]",
             "pt": "",
             "special_text": "",
@@ -2304,7 +2304,7 @@
             "number": 158,
             "color_identity": "R",
             "cost": "{1}{R}",
-            "rules_text": "[i]Recruitment[/i] \u2014 When Reunion Standard enters, create a 1/1 red Rebel creature token with \u201cWhen this creature dies, it deals 1 damage to any target.\u201d and attach this equipment to it.\nEquipped creature has menace.\nEquip {3}",
+            "rules_text": "When Reunion Standard enters, create a 1/1 red Rebel creature token with \u201cWhen this creature dies, it deals 1 damage to any target.\u201d and attach this equipment to it.\nEquipped creature has menace.\nEquip {3}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -2661,7 +2661,7 @@
             "number": 132,
             "color_identity": "R",
             "cost": "{2}{R}{R}",
-            "rules_text": "[i]Recruitment[/i] \u2014 When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with \u201cWhen this creature dies, it deals 1 damage to any target.\u201d and attach this equipment to it.\nEquipped creature gets +2/+1.\nEquip {2}{R}",
+            "rules_text": "When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with \u201cWhen this creature dies, it deals 1 damage to any target.\u201d and attach this equipment to it.\nEquipped creature gets +2/+1.\nEquip {2}{R}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3050,7 +3050,7 @@
             "alias": "",
             "position": "144",
             "rotated": false,
-            "notes": "https://www.bilibili.com/opus/668981121065680914\nLWJ (Pixiv ID: 64009988)"
+            "notes": "!group Vehicle_Lands\nhttps://www.bilibili.com/opus/668981121065680914\nLWJ (Pixiv ID: 64009988)"
         },
         {
             "card_name": "Medic's Staff",
@@ -3134,7 +3134,7 @@
             "alias": "",
             "position": "148",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Vehicle_Lands"
         },
         {
             "card_name": "Caster's Wand",
@@ -3143,8 +3143,8 @@
             "type": "Artifact \u2014 Equipment",
             "number": 277,
             "color_identity": "C",
-            "cost": "{2}",
-            "rules_text": "[i]Recruitment[/i] \u2014 When Caster's Wand enters, create a black 1/1 Mercenary creature token and attach this equipment to it.\nEquipped creature gets +1/+0\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.\nEquip {2}",
+            "cost": "{3}",
+            "rules_text": "[i]Recruitment[/i] \u2014 When Caster's Wand enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.\nEquipped creature gets +1/+0\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.\nEquip {2}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3165,7 +3165,7 @@
             "number": 285,
             "color_identity": "C",
             "cost": "{4}",
-            "rules_text": "When Rusty Hammer enters, you may deal 2 damage to any target.\nEquipped creature gets +3/+0 and has trample.\nEquip {3}",
+            "rules_text": "When Rusty Hammer enters, it may deal 2 damage to any target.\nEquipped creature gets +3/+0 and has trample.\nEquip {3}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3197,7 +3197,7 @@
             "alias": "",
             "position": "151",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Vehicle_Lands"
         },
         {
             "card_name": "Lungmen City-Plate",
@@ -3218,7 +3218,7 @@
             "alias": "",
             "position": "152",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Vehicle_Lands"
         },
         {
             "card_name": "Central Plate Skyline",
@@ -3586,7 +3586,7 @@
             "color_identity": "W",
             "cost": "{4}{W}",
             "rules_text": "This spells costs {1} less for each ally you control.\nWhen Rhodes Island Custody enters, exile target non-land permanent until Rhodes Island Custody leaves the battlefield.",
-            "flavor_text": "[i]\u201cWe have two swords hanging over our heads: one is Lungmen's and one belongs to the Third Army of Ursus. If we hold Talulah, their hands are tied. Neither will want to make the first move.\u201d[/i]",
+            "flavor_text": "[i]\u201cIf we hold Talulah, their hands are tied. Neither will want to make the first move.\u201d[/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
@@ -4173,7 +4173,7 @@
             "number": 169,
             "color_identity": "R",
             "cost": "{3}{R}",
-            "rules_text": "Equipped creatures you control have haste.\nWhenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn.",
+            "rules_text": "Equipped creatures you control have haste.\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn.",
             "flavor_text": "[i]They employ a variety of techniques to break through unprepared defenders.[/i]",
             "pt": "4/2",
             "special_text": "",
@@ -4593,7 +4593,7 @@
             "number": 223,
             "color_identity": "BR",
             "cost": "{1}{B}{R}",
-            "rules_text": "Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.\nWhenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.",
+            "rules_text": "Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.\nWhenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.",
             "flavor_text": "[i][/i]",
             "pt": "2/1",
             "special_text": "",
@@ -4772,7 +4772,7 @@
             "alias": "",
             "position": "226",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Vehicle_Lands"
         },
         {
             "card_name": "Delivery Buggy",
@@ -5328,7 +5328,7 @@
             "number": 105,
             "color_identity": "B",
             "cost": "{3}{B}{B}",
-            "rules_text": "Zombies you control have lifelink.\nWhenever a creature you control dies, create an Originium token.\nWhenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.",
+            "rules_text": "Zombies you control have lifelink.\nWhenever a creature you control dies, create an Originium token.\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",
@@ -5454,7 +5454,7 @@
             "number": 139,
             "color_identity": "R",
             "cost": "{4}{R}{R}",
-            "rules_text": "Reveal the top four cards of your library. Put each creature card and each equipment card revealed this way onto the battlefield. They gain haste. Shuffle your library.",
+            "rules_text": "Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -5517,7 +5517,7 @@
             "number": 99,
             "color_identity": "B",
             "cost": "{1}{B}",
-            "rules_text": "[i]Recruitment[/i] \u2014 When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.\nSacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.\nEquip {1}",
+            "rules_text": "[i]Recruitment[/i] \u2014 When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.\nSacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.\nEquip {2}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -5717,7 +5717,7 @@
             "alias": "",
             "position": "271",
             "rotated": false,
-            "notes": "!tag silverash\n\u305f\u3063\u305f\u3093\u3076 Twitter (@ttnb5age) (first image source)"
+            "notes": "!tag silverash\n!group Rares\n\u305f\u3063\u305f\u3093\u3076 Twitter (@ttnb5age) (first image source)"
         },
         {
             "card_name": "Lin Grey, Rat King",
@@ -5765,7 +5765,7 @@
             "card_name": "Skadi, Abyssal Hunter",
             "color": "UG",
             "rarity": "rare",
-            "type": "Legendary Creature \u2014 Shark Mercenary Ally",
+            "type": "Legendary Creature \u2014 Shark Mercenary",
             "number": 259,
             "color_identity": "UG",
             "cost": "{5}{G}{U}",
@@ -5780,7 +5780,7 @@
             "alias": "",
             "position": "274",
             "rotated": false,
-            "notes": "!tag skadi\nhttps://www.pixiv.net/en/artworks/129446498\n\u827eEly (Pixiv ID: 56944587)"
+            "notes": "!tag skadi\n!group Rares\nhttps://www.pixiv.net/en/artworks/129446498\n\u827eEly (Pixiv ID: 56944587)"
         },
         {
             "card_name": "Adele Naumann, Volcanologist",
@@ -5801,7 +5801,7 @@
             "alias": "",
             "position": "275",
             "rotated": false,
-            "notes": "!tag Eyjafjalla\nReposting is OK, please credit your ID.\nPersonal use is free to take without authorization.\nhttps://www.pixiv.net/en/artworks/80697081"
+            "notes": "!tag Eyjafjalla\n!group Rares\nReposting is OK, please credit your ID.\nPersonal use is free to take without authorization.\nhttps://www.pixiv.net/en/artworks/80697081"
         },
         {
             "card_name": "Suzuran, Foxfire Child",
@@ -5864,7 +5864,7 @@
             "alias": "",
             "position": "278",
             "rotated": false,
-            "notes": "!tag lappland\nhttps://x.com/coneyrivard/status/1150002555725860865\n\u5e7b\u50cf\u9ed2\u514e (Pixiv ID: 4462245)"
+            "notes": "!tag lappland\n!group Key\nhttps://x.com/coneyrivard/status/1150002555725860865\n\u5e7b\u50cf\u9ed2\u514e (Pixiv ID: 4462245)"
         },
         {
             "card_name": "Angelina Ajimu",
@@ -5885,7 +5885,7 @@
             "alias": "",
             "position": "279",
             "rotated": false,
-            "notes": "!tag angelina\nhttps://www.pixiv.net/en/artworks/112359319\n\u6de1\u84dd (Pixiv ID: 16233751)"
+            "notes": "!tag angelina\n!group Key\nhttps://www.pixiv.net/en/artworks/112359319\n\u6de1\u84dd (Pixiv ID: 16233751)"
         },
         {
             "card_name": "Modified Starflail",
@@ -5895,7 +5895,7 @@
             "number": 245,
             "color_identity": "UR",
             "cost": "{1}{U}{R}",
-            "rules_text": "[i]Recruitment[/i] \u2014 When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.\nEquipped creature has reach and trample.\nWhenever an artifact enters under your control, put a +1/+1 counter on equipped creature.\nEquip {U}{R}",
+            "rules_text": "[i]Recruitment[/i] \u2014 When Modified Starflail enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.\nEquipped creature has reach and trample.\nWhenever an artifact enters under your control, put a +1/+1 counter on equipped creature.\nEquip {1}{U}{R}",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -6149,7 +6149,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tag amiya\n!tag doctor\n!tag kal'tsit\nOfficial Art\nhttps://x.com/HypergryphArtOS/status/1849335753198932314/photo/1\n!tag amiya\nhttps://www.pixiv.net/en/artworks/85306846\n\u585e\u622e\u5c14 (Pixiv ID: 15074723)"
+            "notes": "!tag amiya\n!tag doctor\n!tag kal'tsit\n!group Key\nOfficial Art\nhttps://x.com/HypergryphArtOS/status/1849335753198932314/photo/1\n!tag amiya\nhttps://www.pixiv.net/en/artworks/85306846\n\u585e\u622e\u5c14 (Pixiv ID: 15074723)"
         },
         {
             "card_name": "Roadblock",
@@ -6296,7 +6296,7 @@
             "alias": "",
             "position": "299",
             "rotated": false,
-            "notes": "!tag nightingale"
+            "notes": "!tag nightingale\n!group Rares"
         },
         {
             "card_name": "Mr. Hellagur",
@@ -6317,7 +6317,7 @@
             "alias": "",
             "position": "300",
             "rotated": false,
-            "notes": "!tag hellagur\nhttps://www.pixiv.net/en/artworks/78218062\n\u82e5\u82e5\u79cb (Pixiv ID: 656259)"
+            "notes": "!tag hellagur\n!group Rares\nhttps://www.pixiv.net/en/artworks/78218062\n\u82e5\u82e5\u79cb (Pixiv ID: 656259)"
         },
         {
             "card_name": "Plains",
@@ -6866,5 +6866,5 @@
             "notes": "!tag inam\nhttps://www.pixiv.net/en/artworks/104661190"
         }
     ],
-    "version": 29
+    "version": 30
 }
