@@ -125,7 +125,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{6}",
 			"type": "Legendary Artifact — Vehicle",
-			"collector_number": "276",
+			"collector_number": "277",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/12.jpg"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}{B}{R}{G}",
 			"type": "Legendary Creature — Dragon Rebel Soldier",
-			"collector_number": "274",
+			"collector_number": "275",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/13.jpg"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}{W}{U}{B}",
 			"type": "Legendary Creature — Dragon Noble",
-			"collector_number": "275",
+			"collector_number": "276",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/31.jpg"
 			}
@@ -493,9 +493,9 @@
 		{
 			"name": "Rhodes Island Landship",
 			"rarity": "mythic",
-			"mana_cost": "{4}",
+			"mana_cost": "{2}{G}{W}{U}",
 			"type": "Legendary Artifact — Landship",
-			"collector_number": "283",
+			"collector_number": "271",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/49.jpg"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}",
 			"type": "Artifact",
-			"collector_number": "279",
+			"collector_number": "280",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/51.jpg"
 			}
@@ -575,7 +575,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{B}{R}{G}",
 			"type": "Creature — Demon Rebel Shaman",
-			"collector_number": "272",
+			"collector_number": "273",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/57.jpg"
 			}
@@ -1455,7 +1455,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}",
 			"type": "Artifact — Equipment",
-			"collector_number": "282",
+			"collector_number": "283",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/145.jpg"
 			}
@@ -1495,7 +1495,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}",
 			"type": "Artifact — Equipment",
-			"collector_number": "277",
+			"collector_number": "278",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/149.jpg"
 			}
@@ -2245,7 +2245,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}",
 			"type": "Artifact — Equipment",
-			"collector_number": "281",
+			"collector_number": "282",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/224.jpg"
 			}
@@ -2275,7 +2275,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}",
 			"type": "Artifact — Mercenary Vehicle",
-			"collector_number": "278",
+			"collector_number": "279",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/227.jpg"
 			}
@@ -2295,7 +2295,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}",
 			"type": "Artifact",
-			"collector_number": "280",
+			"collector_number": "281",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/229.jpg"
 			}
@@ -2605,7 +2605,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{W}{B}",
 			"type": "Creature — Demon Mercenary Shaman",
-			"collector_number": "271",
+			"collector_number": "272",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/260.jpg"
 			}
@@ -2765,7 +2765,7 @@
 			"rarity": "rare",
 			"mana_cost": "{G}{W}{U}",
 			"type": "Legendary Creature — Fox Shaman Ally",
-			"collector_number": "273",
+			"collector_number": "274",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/276.jpg"
 			}
@@ -3022,7 +3022,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "316",
+			"collector_number": "317",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/302.jpg"
 			}
@@ -3032,7 +3032,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "319",
+			"collector_number": "320",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/303.jpg"
 			}
@@ -3042,7 +3042,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "321",
+			"collector_number": "322",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/304.jpg"
 			}
@@ -3072,7 +3072,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "317",
+			"collector_number": "315",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/307.jpg"
 			}
@@ -3082,7 +3082,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "320",
+			"collector_number": "318",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/308.jpg"
 			}
@@ -3092,7 +3092,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "322",
+			"collector_number": "321",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/309.jpg"
 			}
@@ -3122,7 +3122,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "315",
+			"collector_number": "316",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/312.jpg"
 			}
@@ -3132,7 +3132,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "318",
+			"collector_number": "319",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/313.jpg"
 			}

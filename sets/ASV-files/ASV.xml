@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-03</releasedate>
+			<releasedate>2026-12-05</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -233,7 +233,7 @@ Plainscycling {2} ({2}, Discard this card: Search your library for a Plains card
 			<text>Indestructible, trample, lifelink
 Whenever The Big Ugly Thing attacks, all creatures defending player controls must block it if able. Then tap and put a stun counter on The Big Ugly Thing.
 Crew 3</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/12.jpg" num="276">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/12.jpg" num="277">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -250,7 +250,7 @@ Crew 3</text>
 			<text>Ward—Discard a card
 {B}{R}{G}: Creatures you control gain +1/+1, first strike, menace, and trample until end of turn
 When Talulah, Tyrant of Reunion attacks you may sacrifice a nontoken creature you control, if you do then create a number of red 1/1 Rebel creature tokens with &quot;When this creature dies, it deals 1 damage to any target.&quot; equal to the sacrificed creature&apos;s power.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/13.jpg" num="274">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/13.jpg" num="275">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -576,7 +576,7 @@ Whenever one or more creatures you control deals combat damage to a player, you 
 			<text>Deathtouch, vigilance
 At the beginning of your end step, tap target creature you don&apos;t control and put a stun counter on it. Then create an originium token.
 Other creatures you control get +1/+1 for each tapped creature each opponent controls.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/31.jpg" num="275">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/31.jpg" num="276">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -904,16 +904,17 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dou
 		<card>
 			<name>Rhodes Island Landship</name>
 			<text>Station (Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)
-[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.
-[level 8+] Vigilance [10/10]</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/49.jpg" num="283">ASV</set>
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]</text>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/49.jpg" num="271">ASV</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
 				<type>Legendary Artifact — Landship</type>
 				<maintype>Artifact</maintype>
-				<manacost>4</manacost>
-				<cmc>4</cmc>
+				<manacost>2GWU</manacost>
+				<cmc>5</cmc>
+				<coloridentity>WUG</coloridentity>
 			</prop>
 			<tablerow>0</tablerow>
 		</card>
@@ -939,7 +940,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dou
 			<name>Emergency Inhibitor</name>
 			<text>When Emergency Inhibitor enters, draw a card.
 {2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/51.jpg" num="279">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/51.jpg" num="280">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1045,7 +1046,7 @@ When Yeti Squad Caster enters, tap up to one target creature you don&apos;t cont
 			<name>Sarkaz Grudgebearer</name>
 			<text>Trample
 At the beginning of each end step, Sarkaz Grudgebearer deals X damage to target creature an opponent controls where X is the amount of life you lost this turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/57.jpg" num="272">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/57.jpg" num="273">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1347,7 +1348,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, you
 		</card>
 		<card>
 			<name>Guardian Ninja</name>
-			<text>Sneak {2}{B} (You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
+			<text>Sneak {2}{B} (You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/74.jpg" num="101">ASV</set>
 			<prop>
@@ -2220,7 +2221,7 @@ Target creature you control gets +X/+0 until end of turn, where X is the number 
 		</card>
 		<card>
 			<name>Reunion Sabotage</name>
-			<text>Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
+			<text>Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)
 Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/125.jpg" num="117">ASV</set>
 			<prop>
@@ -2571,7 +2572,7 @@ At the beginning of combat, if Overgrown City-Plate is a creature, then create t
 Equipped creature has lifelink.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
 Equip {3}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/145.jpg" num="282">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/145.jpg" num="283">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2639,7 +2640,7 @@ At the beginning of combat, if Wolumonde City is a creature, then create a black
 Equipped creature gets +1/+0
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
 Equip {2}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/149.jpg" num="277">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/149.jpg" num="278">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3941,7 +3942,7 @@ Equip {2}</text>
 			<name>Instructor&apos;s Whip</name>
 			<text>Equipped creature gets +1/+1 and has &quot;Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn&quot;
 Equip {2}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/224.jpg" num="281">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/224.jpg" num="282">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3994,7 +3995,7 @@ At the beginning of combat, if Chernobog City-Plate is a creature, then create a
 			<text>Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.
 Whenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature&apos;s mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy.
 Crew 2</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/227.jpg" num="278">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/227.jpg" num="279">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4027,7 +4028,7 @@ Crew 2</text>
 		<card>
 			<name>Hot Water Kettle</name>
 			<text>{T}: Add one mana of any color. You gain 1 life.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/229.jpg" num="280">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/229.jpg" num="281">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4559,7 +4560,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 			<text>Lifelink
 At the beginning of each player&apos;s upkeep, Sarkaz Caster Leader deals 1 damage to target creature that player controls.
 If a source you control would deal damage to a permanent or player, it deals double that damage instead.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="271">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="272">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4850,7 +4851,7 @@ Whenever you cast a noncreature spell, deal 1 damage to any target.</text>
 			<name>Suzuran, Foxfire Child</name>
 			<text>Whenever an ally creature you control enters, put a +1/+1 counter on it, then you gain 1 life.
 Creatures you don&apos;t control enter the battlefield tapped.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/276.jpg" num="273">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/276.jpg" num="274">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5309,7 +5310,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/302.jpg" num="316">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/302.jpg" num="317">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5324,7 +5325,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/303.jpg" num="319">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/303.jpg" num="320">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5339,7 +5340,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/304.jpg" num="321">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/304.jpg" num="322">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5384,7 +5385,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/307.jpg" num="317">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/307.jpg" num="315">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5399,7 +5400,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/308.jpg" num="320">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/308.jpg" num="318">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5414,7 +5415,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/309.jpg" num="322">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/309.jpg" num="321">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5459,7 +5460,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/312.jpg" num="315">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/312.jpg" num="316">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5474,7 +5475,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="318">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="319">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

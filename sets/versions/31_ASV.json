@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": "!tag eunectes\n!group Rares\nhttps://x.com/Ksmtk79/status/1910696967581385033/photo/1\nKsmtk79 (@ksmtk79.bsky.sociall)"
+            "notes": "!tag eunectes\nhttps://x.com/Ksmtk79/status/1910696967581385033/photo/1\nKsmtk79 (@ksmtk79.bsky.sociall)"
         },
         {
             "card_name": "Ceobe, Perplexed Traveller",
@@ -264,7 +264,7 @@
             "color": "",
             "rarity": "mythic",
             "type": "Legendary Artifact \u2014 Vehicle",
-            "number": 276,
+            "number": 277,
             "color_identity": "C",
             "cost": "{6}",
             "rules_text": "Indestructible, trample, lifelink\nWhenever The Big Ugly Thing attacks, all creatures defending player controls must block it if able. Then tap and put a stun counter on The Big Ugly Thing.\nCrew 3",
@@ -285,7 +285,7 @@
             "color": "BRG",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Dragon Rebel Soldier",
-            "number": 274,
+            "number": 275,
             "color_identity": "BRG",
             "cost": "{3}{B}{R}{G}",
             "rules_text": "Ward\u2014Discard a card\n{B}{R}{G}: Creatures you control gain +1/+1, first strike, menace, and trample until end of turn\nWhen Talulah, Tyrant of Reunion attacks you may sacrifice a nontoken creature you control, if you do then create a number of red 1/1 Rebel creature tokens with \u201cWhen this creature dies, it deals 1 damage to any target.\u201d equal to the sacrificed creature's power.",
@@ -299,7 +299,7 @@
             "alias": "",
             "position": "13",
             "rotated": false,
-            "notes": "!tag talulah\n!group Key\nOfficial Comissioned Artwork\nhttps://www.pixiv.net/en/artworks/99057209"
+            "notes": "!tag talulah\nOfficial Comissioned Artwork\nhttps://www.pixiv.net/en/artworks/99057209"
         },
         {
             "card_name": "W, the Renegade",
@@ -614,7 +614,7 @@
             "alias": "",
             "position": "28",
             "rotated": false,
-            "notes": "!tag mudrock\n!group Rares\nhttps://www.pixiv.net/en/artworks/89684850\nKurodra (Pixiv ID: 62321)"
+            "notes": "!tag mudrock\nhttps://www.pixiv.net/en/artworks/89684850\nKurodra (Pixiv ID: 62321)"
         },
         {
             "card_name": "Frostnova, Winter's Scar",
@@ -635,7 +635,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "!tag frostnova\n!group Rares"
+            "notes": "!tag frostnova"
         },
         {
             "card_name": "Reclusive Bookworm",
@@ -663,7 +663,7 @@
             "color": "WUB",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Dragon Noble",
-            "number": 275,
+            "number": 276,
             "color_identity": "WUB",
             "cost": "{4}{W}{U}{B}",
             "rules_text": "Deathtouch, vigilance\nAt the beginning of your end step, tap target creature you don't control and put a stun counter on it. Then create an originium token.\nOther creatures you control get +1/+1 for each tapped creature each opponent controls.",
@@ -677,7 +677,7 @@
             "alias": "",
             "position": "31",
             "rotated": false,
-            "notes": "!tag wei_yenwu\n!group Key"
+            "notes": "!tag wei_yenwu"
         },
         {
             "card_name": "Ch'en Hui-chieh",
@@ -698,7 +698,7 @@
             "alias": "",
             "position": "32",
             "rotated": false,
-            "notes": "!tag ch'en\n!group Rares\nUnauthorized reproduction and secondary processing are prohibited.\nhttps://www.pixiv.net/en/artworks/75626185\nYumuto (Pixiv ID: 7662128)"
+            "notes": "!tag ch'en\nUnauthorized reproduction and secondary processing are prohibited.\nhttps://www.pixiv.net/en/artworks/75626185\nYumuto (Pixiv ID: 7662128)"
         },
         {
             "card_name": "Beatrix Schwire",
@@ -803,7 +803,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": "!tag skullshatterer\n!group Rares"
+            "notes": "!tag skullshatterer"
         },
         {
             "card_name": "Ice Nova",
@@ -1041,13 +1041,13 @@
             "color": "",
             "rarity": "mythic",
             "type": "Legendary Artifact \u2014 Landship",
-            "number": 283,
-            "color_identity": "C",
-            "cost": "{4}",
-            "rules_text": "Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]\n[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.\n[level 8+] Vigilance [10/10]",
+            "number": 271,
+            "color_identity": "WUG",
+            "cost": "{2}{G}{W}{U}",
+            "rules_text": "Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]\n[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.\n[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]\n[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.\n[level 8+] Vigilance [10/10]",
+            "special_text": "Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]\n[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.\n[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]",
             "shape": "leveler",
             "set": "ASV",
             "loyalty": "",
@@ -1083,7 +1083,7 @@
             "color": "",
             "rarity": "common",
             "type": "Artifact",
-            "number": 279,
+            "number": 280,
             "color_identity": "C",
             "cost": "{2}",
             "rules_text": "When Emergency Inhibitor enters, draw a card.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
@@ -1209,7 +1209,7 @@
             "color": "BRG",
             "rarity": "rare",
             "type": "Creature \u2014 Demon Rebel Shaman",
-            "number": 272,
+            "number": 273,
             "color_identity": "BRG",
             "cost": "{2}{B}{R}{G}",
             "rules_text": "Trample\nAt the beginning of each end step, Sarkaz Grudgebearer deals X damage to target creature an opponent controls where X is the amount of life you lost this turn.",
@@ -1569,7 +1569,7 @@
             "number": 101,
             "color_identity": "B",
             "cost": "{1}{B}",
-            "rules_text": "Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]\nWhen Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.",
+            "rules_text": "Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]\nWhen Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.",
             "flavor_text": "[i][/i]",
             "pt": "2/1",
             "special_text": "",
@@ -1622,7 +1622,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "Feels like a deathtoucher"
+            "notes": ""
         },
         {
             "card_name": "S.W.E.E.P. Scavenger",
@@ -2640,7 +2640,7 @@
             "number": 117,
             "color_identity": "B",
             "cost": "{2}{B}",
-            "rules_text": "Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]\nTarget opponent reveals their hand. You may choose a nonland card from it. That player discards that card.",
+            "rules_text": "Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]\nTarget opponent reveals their hand. You may choose a nonland card from it. That player discards that card.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -3050,14 +3050,14 @@
             "alias": "",
             "position": "144",
             "rotated": false,
-            "notes": "!group Vehicle_Lands\nhttps://www.bilibili.com/opus/668981121065680914\nLWJ (Pixiv ID: 64009988)"
+            "notes": "\nhttps://www.bilibili.com/opus/668981121065680914\nLWJ (Pixiv ID: 64009988)"
         },
         {
             "card_name": "Medic's Staff",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Equipment",
-            "number": 282,
+            "number": 283,
             "color_identity": "C",
             "cost": "{3}",
             "rules_text": "[i]Recruitment[/i] \u2014 When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.\nEquipped creature has lifelink.\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell with mana value 4 or greater, you gain 2 life.\nEquip {3}",
@@ -3134,14 +3134,14 @@
             "alias": "",
             "position": "148",
             "rotated": false,
-            "notes": "!group Vehicle_Lands"
+            "notes": ""
         },
         {
             "card_name": "Caster's Wand",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Equipment",
-            "number": 277,
+            "number": 278,
             "color_identity": "C",
             "cost": "{3}",
             "rules_text": "[i]Recruitment[/i] \u2014 When Caster's Wand enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.\nEquipped creature gets +1/+0\n[i]Skill Activation[/i] \u2014 Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.\nEquip {2}",
@@ -3197,7 +3197,7 @@
             "alias": "",
             "position": "151",
             "rotated": false,
-            "notes": "!group Vehicle_Lands"
+            "notes": ""
         },
         {
             "card_name": "Lungmen City-Plate",
@@ -3218,7 +3218,7 @@
             "alias": "",
             "position": "152",
             "rotated": false,
-            "notes": "!group Vehicle_Lands"
+            "notes": ""
         },
         {
             "card_name": "Central Plate Skyline",
@@ -4716,7 +4716,7 @@
             "color": "",
             "rarity": "uncommon",
             "type": "Artifact \u2014 Equipment",
-            "number": 281,
+            "number": 282,
             "color_identity": "C",
             "cost": "{1}",
             "rules_text": "Equipped creature gets +1/+1 and has \u201cWhenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn\u201d\nEquip {2}",
@@ -4772,14 +4772,14 @@
             "alias": "",
             "position": "226",
             "rotated": false,
-            "notes": "!group Vehicle_Lands"
+            "notes": ""
         },
         {
             "card_name": "Delivery Buggy",
             "color": "",
             "rarity": "mythic",
             "type": "Artifact \u2014 Mercenary Vehicle",
-            "number": 278,
+            "number": 279,
             "color_identity": "C",
             "cost": "{4}",
             "rules_text": "Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.\nWhenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature's mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy.\nCrew 2",
@@ -4821,7 +4821,7 @@
             "color": "",
             "rarity": "uncommon",
             "type": "Artifact",
-            "number": 280,
+            "number": 281,
             "color_identity": "C",
             "cost": "{3}",
             "rules_text": "{T}: Add one mana of any color. You gain 1 life.",
@@ -5472,7 +5472,7 @@
             "color": "WBR",
             "rarity": "rare",
             "type": "Creature \u2014 Demon Mercenary Shaman",
-            "number": 271,
+            "number": 272,
             "color_identity": "WBR",
             "cost": "{3}{R}{W}{B}",
             "rules_text": "Lifelink\nAt the beginning of each player's upkeep, Sarkaz Caster Leader deals 1 damage to target creature that player controls.\nIf a source you control would deal damage to a permanent or player, it deals double that damage instead.",
@@ -5717,7 +5717,7 @@
             "alias": "",
             "position": "271",
             "rotated": false,
-            "notes": "!tag silverash\n!group Rares\n\u305f\u3063\u305f\u3093\u3076 Twitter (@ttnb5age) (first image source)"
+            "notes": "!tag silverash\n\u305f\u3063\u305f\u3093\u3076 Twitter (@ttnb5age) (first image source)"
         },
         {
             "card_name": "Lin Grey, Rat King",
@@ -5780,7 +5780,7 @@
             "alias": "",
             "position": "274",
             "rotated": false,
-            "notes": "!tag skadi\n!group Rares\nhttps://www.pixiv.net/en/artworks/129446498\n\u827eEly (Pixiv ID: 56944587)"
+            "notes": "!tag skadi\nhttps://www.pixiv.net/en/artworks/129446498\n\u827eEly (Pixiv ID: 56944587)"
         },
         {
             "card_name": "Adele Naumann, Volcanologist",
@@ -5801,14 +5801,14 @@
             "alias": "",
             "position": "275",
             "rotated": false,
-            "notes": "!tag Eyjafjalla\n!group Rares\nReposting is OK, please credit your ID.\nPersonal use is free to take without authorization.\nhttps://www.pixiv.net/en/artworks/80697081"
+            "notes": "!tag Eyjafjalla\nReposting is OK, please credit your ID.\nPersonal use is free to take without authorization.\nhttps://www.pixiv.net/en/artworks/80697081"
         },
         {
             "card_name": "Suzuran, Foxfire Child",
             "color": "WUG",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Fox Shaman Ally",
-            "number": 273,
+            "number": 274,
             "color_identity": "WUG",
             "cost": "{G}{W}{U}",
             "rules_text": "Whenever an ally creature you control enters, put a +1/+1 counter on it, then you gain 1 life.\nCreatures you don't control enter the battlefield tapped.",
@@ -5864,7 +5864,7 @@
             "alias": "",
             "position": "278",
             "rotated": false,
-            "notes": "!tag lappland\n!group Key\nhttps://x.com/coneyrivard/status/1150002555725860865\n\u5e7b\u50cf\u9ed2\u514e (Pixiv ID: 4462245)"
+            "notes": "!tag lappland\nhttps://x.com/coneyrivard/status/1150002555725860865\n\u5e7b\u50cf\u9ed2\u514e (Pixiv ID: 4462245)"
         },
         {
             "card_name": "Angelina Ajimu",
@@ -5885,7 +5885,7 @@
             "alias": "",
             "position": "279",
             "rotated": false,
-            "notes": "!tag angelina\n!group Key\nhttps://www.pixiv.net/en/artworks/112359319\n\u6de1\u84dd (Pixiv ID: 16233751)"
+            "notes": "!tag angelina\nhttps://www.pixiv.net/en/artworks/112359319\n\u6de1\u84dd (Pixiv ID: 16233751)"
         },
         {
             "card_name": "Modified Starflail",
@@ -6149,7 +6149,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tag amiya\n!tag doctor\n!tag kal'tsit\n!group Key\nOfficial Art\nhttps://x.com/HypergryphArtOS/status/1849335753198932314/photo/1\n!tag amiya\nhttps://www.pixiv.net/en/artworks/85306846\n\u585e\u622e\u5c14 (Pixiv ID: 15074723)"
+            "notes": "!tag amiya\n!tag doctor\n!tag kal'tsit\nOfficial Art\nhttps://x.com/HypergryphArtOS/status/1849335753198932314/photo/1\n!tag amiya\nhttps://www.pixiv.net/en/artworks/85306846\n\u585e\u622e\u5c14 (Pixiv ID: 15074723)"
         },
         {
             "card_name": "Roadblock",
@@ -6296,7 +6296,7 @@
             "alias": "",
             "position": "299",
             "rotated": false,
-            "notes": "!tag nightingale\n!group Rares"
+            "notes": "!tag nightingale"
         },
         {
             "card_name": "Mr. Hellagur",
@@ -6317,7 +6317,7 @@
             "alias": "",
             "position": "300",
             "rotated": false,
-            "notes": "!tag hellagur\n!group Rares\nhttps://www.pixiv.net/en/artworks/78218062\n\u82e5\u82e5\u79cb (Pixiv ID: 656259)"
+            "notes": "!tag hellagur\nhttps://www.pixiv.net/en/artworks/78218062\n\u82e5\u82e5\u79cb (Pixiv ID: 656259)"
         },
         {
             "card_name": "Plains",
@@ -6345,7 +6345,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Island",
-            "number": 316,
+            "number": 317,
             "color_identity": "U",
             "cost": "",
             "rules_text": "",
@@ -6366,7 +6366,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Swamp",
-            "number": 319,
+            "number": 320,
             "color_identity": "B",
             "cost": "",
             "rules_text": "",
@@ -6387,7 +6387,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Mountain",
-            "number": 321,
+            "number": 322,
             "color_identity": "R",
             "cost": "",
             "rules_text": "",
@@ -6450,7 +6450,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Island",
-            "number": 317,
+            "number": 315,
             "color_identity": "U",
             "cost": "",
             "rules_text": "",
@@ -6471,7 +6471,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Swamp",
-            "number": 320,
+            "number": 318,
             "color_identity": "B",
             "cost": "",
             "rules_text": "",
@@ -6492,7 +6492,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Mountain",
-            "number": 322,
+            "number": 321,
             "color_identity": "R",
             "cost": "",
             "rules_text": "",
@@ -6555,7 +6555,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Island",
-            "number": 315,
+            "number": 316,
             "color_identity": "U",
             "cost": "",
             "rules_text": "",
@@ -6576,7 +6576,7 @@
             "color": "",
             "rarity": "common",
             "type": "Basic Land \u2014 Swamp",
-            "number": 318,
+            "number": 319,
             "color_identity": "B",
             "cost": "",
             "rules_text": "",

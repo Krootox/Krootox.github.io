@@ -1,4 +1,75 @@
-﻿VERSION 30 CHANGELOG
+﻿VERSION 31 CHANGELOG
+====================
+
+
+
+Zumama, Chief of the Eunectes
+
+Talulah, Tyrant of Reunion
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Skullshatterer
+
+Rhodes Island Landship
+cost: {4} => {2}{G}{W}{U}
+rules_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.
+[level 8+] Vigilance [10/10] => Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]
+special_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.
+[level 8+] Vigilance [10/10] => Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]
+
+Guardian Ninja
+rules_text: Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Guerilla Shieldguard
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Overgrown City-Plate
+
+Wolumonde City
+
+Rogue City-Plate
+
+Lungmen City-Plate
+
+Chernobog City-Plate
+
+Enciodes Silverash
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Amiya, Idealistic Leader
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+
+VERSION 30 CHANGELOG
 ====================
 
 

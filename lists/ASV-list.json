@@ -1661,12 +1661,12 @@
         "position": "79"
     },
     {
-        "card_name": "Lin Grey, Rat King",
-        "number": 218,
+        "card_name": "Frostnova, Winter's Scar",
+        "number": 217,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "272"
+        "position": "29"
     },
     {
         "card_name": "W, the Renegade",
@@ -1693,20 +1693,20 @@
         "position": "250"
     },
     {
-        "card_name": "Raging Iron Fists",
-        "number": 215,
+        "card_name": "Enciodes Silverash",
+        "number": 214,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "270"
+        "position": "271"
     },
     {
-        "card_name": "Lungmen Shadow Guard",
-        "number": 219,
+        "card_name": "Lin Grey, Rat King",
+        "number": 218,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "251"
+        "position": "272"
     },
     {
         "card_name": "Foiled Fury",
@@ -1723,6 +1723,46 @@
         "set": "ASV",
         "rotated": false,
         "position": "269"
+    },
+    {
+        "card_name": "Nightingale of the Followers",
+        "number": 235,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "299"
+    },
+    {
+        "card_name": "Raging Iron Fists",
+        "number": 215,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "270"
+    },
+    {
+        "card_name": "Lungmen Shadow Guard",
+        "number": 219,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "251"
+    },
+    {
+        "card_name": "Skullshatterer",
+        "number": 225,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "Zumama, Chief of the Eunectes",
+        "number": 231,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "2"
     },
     {
         "card_name": "Student of Kal'tsit",
@@ -1836,12 +1876,12 @@
         "position": "288"
     },
     {
-        "card_name": "Beatrix Schwire",
-        "number": 244,
+        "card_name": "Adele Naumann, Volcanologist",
+        "number": 243,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "33"
+        "position": "275"
     },
     {
         "card_name": "Mudrock Colossus",
@@ -1866,6 +1906,46 @@
         "set": "ASV",
         "rotated": false,
         "position": "47"
+    },
+    {
+        "card_name": "Mr. Hellagur",
+        "number": 238,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "300"
+    },
+    {
+        "card_name": "Beatrix Schwire",
+        "number": 244,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "Mudrock, Reunion Captain",
+        "number": 251,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "Ch'en Hui-chieh",
+        "number": 253,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "Skadi, Abyssal Hunter",
+        "number": 259,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "274"
     },
     {
         "card_name": "Necessary Solutions",
@@ -2018,22 +2098,6 @@
         "card_name": "er"
     },
     {
-        "card_name": "Ceobe, Perplexed Traveller",
-        "number": 264,
-        "shape": "normal",
-        "set": "ASV",
-        "rotated": false,
-        "position": "3"
-    },
-    {
-        "card_name": "Emperor, Logistics Kingpin",
-        "number": 266,
-        "shape": "normal",
-        "set": "ASV",
-        "rotated": false,
-        "position": "18"
-    },
-    {
         "card_name": "Mostima, Key of Chronology",
         "number": 268,
         "shape": "normal",
@@ -2042,20 +2106,37 @@
         "position": "44"
     },
     {
-        "card_name": "Ceobe's Fungimist",
-        "number": 265,
-        "shape": "normal",
-        "set": "ASV",
-        "rotated": false,
-        "position": "263"
+        "card_name": "e"
     },
     {
-        "card_name": "Mr. Lee, Lungmen Detective",
-        "number": 269,
+        "card_name": "Talulah, Tyrant of Reunion",
+        "number": 275,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "277"
+        "position": "13"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Suzuran, Foxfire Child",
+        "number": 274,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "276"
+    },
+    {
+        "card_name": "Wei Yenwu",
+        "number": 276,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "Patriot, The Last Wendigo",
@@ -2066,28 +2147,157 @@
         "position": "36"
     },
     {
-        "card_name": "Sarkaz Caster Leader",
-        "number": 271,
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Mr. Lee, Lungmen Detective",
+        "number": 269,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "260"
+        "position": "277"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "Sarkaz Grudgebearer",
-        "number": 272,
+        "number": 273,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
         "position": "57"
     },
     {
-        "card_name": "Suzuran, Foxfire Child",
-        "number": 273,
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Emperor, Logistics Kingpin",
+        "number": 266,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "276"
+        "position": "18"
+    },
+    {
+        "card_name": "Ceobe, Perplexed Traveller",
+        "number": 264,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Lappland, Rogue Mafioso",
+        "number": 267,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "278"
+    },
+    {
+        "card_name": "Angelina Ajimu",
+        "number": 263,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "279"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Sarkaz Caster Leader",
+        "number": 272,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "260"
+    },
+    {
+        "card_name": "Ceobe's Fungimist",
+        "number": 265,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "263"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Amiya, Idealistic Leader",
+        "number": 262,
+        "shape": "transform double faced",
+        "set": "ASV",
+        "rotated": false,
+        "position": "291"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -2107,7 +2317,7 @@
     "a->colorless",
     {
         "card_name": "The Big Ugly Thing",
-        "number": 276,
+        "number": 277,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2115,7 +2325,7 @@
     },
     {
         "card_name": "Delivery Buggy",
-        "number": 278,
+        "number": 279,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2139,7 +2349,7 @@
     },
     {
         "card_name": "Hot Water Kettle",
-        "number": 280,
+        "number": 281,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2147,7 +2357,7 @@
     },
     {
         "card_name": "Instructor's Whip",
-        "number": 281,
+        "number": 282,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2179,7 +2389,7 @@
     },
     {
         "card_name": "Caster's Wand",
-        "number": 277,
+        "number": 278,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2187,7 +2397,7 @@
     },
     {
         "card_name": "Emergency Inhibitor",
-        "number": 279,
+        "number": 280,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2195,7 +2405,7 @@
     },
     {
         "card_name": "Medic's Staff",
-        "number": 282,
+        "number": 283,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2219,6 +2429,59 @@
     },
     {
         "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->land",
+    {
+        "card_name": "Wolumonde City",
+        "number": 311,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "148"
+    },
+    {
+        "card_name": "Lungmen City-Plate",
+        "number": 302,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "152"
+    },
+    {
+        "card_name": "Chernobog City-Plate",
+        "number": 294,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "226"
+    },
+    {
+        "card_name": "Rogue City-Plate",
+        "number": 307,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "151"
+    },
+    {
+        "card_name": "Overgrown City-Plate",
+        "number": 305,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "144"
     },
     {
         "card_name": "er"
@@ -2347,7 +2610,7 @@
     },
     {
         "card_name": "Rhodes Island Landship",
-        "number": 283,
+        "number": 271,
         "shape": "leveler",
         "set": "ASV",
         "rotated": false,
@@ -2435,7 +2698,7 @@
     },
     {
         "card_name": "Island",
-        "number": 316,
+        "number": 317,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2443,7 +2706,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 319,
+        "number": 320,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2451,7 +2714,7 @@
     },
     {
         "card_name": "Mountain",
-        "number": 321,
+        "number": 322,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2475,7 +2738,7 @@
     },
     {
         "card_name": "Island",
-        "number": 317,
+        "number": 315,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2483,7 +2746,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 320,
+        "number": 318,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2491,7 +2754,7 @@
     },
     {
         "card_name": "Mountain",
-        "number": 322,
+        "number": 321,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2515,7 +2778,7 @@
     },
     {
         "card_name": "Island",
-        "number": 315,
+        "number": 316,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2523,7 +2786,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 318,
+        "number": 319,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
