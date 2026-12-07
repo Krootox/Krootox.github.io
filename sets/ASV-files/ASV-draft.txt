@@ -105,7 +105,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}{W}",
 			"type": "Artifact Creature — Drone",
-			"collector_number": "38",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/10.jpg"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Ox Mercenary",
-			"collector_number": "24",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/21.jpg"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{W}",
 			"type": "Creature — Cat Bard Mercenary",
-			"collector_number": "23",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/22.jpg"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Legendary Creature — Ogre Soldier",
-			"collector_number": "29",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/34.jpg"
 			}
@@ -493,8 +493,8 @@
 		{
 			"name": "Rhodes Island Landship",
 			"rarity": "mythic",
-			"mana_cost": "{2}{G}{W}{U}",
-			"type": "Legendary Artifact — Landship",
+			"mana_cost": "{1}{G}{W}{U}",
+			"type": "Legendary Artifact — Vehicle",
 			"collector_number": "271",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/49.jpg"
@@ -605,7 +605,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Warrior Wizard Ally",
-			"collector_number": "26",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/60.jpg"
 			}
@@ -621,11 +621,11 @@
 			}
 		},
 		{
-			"name": "Leithanian Officer",
+			"name": "Viral Videographer",
 			"rarity": "common",
-			"mana_cost": "{1}{W}",
-			"type": "Creature — Elk Soldier",
-			"collector_number": "17",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Mouse Bard",
+			"collector_number": "40",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/62.jpg"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Bear Citizen",
-			"collector_number": "35",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/64.jpg"
 			}
@@ -655,7 +655,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Dragon Soldier",
-			"collector_number": "19",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/65.jpg"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Fox Cleric Ally",
-			"collector_number": "21",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/69.jpg"
 			}
@@ -815,7 +815,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/81.jpg"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Sorcery",
-			"collector_number": "20",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/82.jpg"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "37",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/83.jpg"
 			}
@@ -883,9 +883,9 @@
 		{
 			"name": "Scout Operator",
 			"rarity": "common",
-			"mana_cost": "{3}{W}",
+			"mana_cost": "{1}{W}",
 			"type": "Creature — Demon Scout Ally",
-			"collector_number": "28",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/88.jpg"
 			}
@@ -1645,7 +1645,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Creature — Rabbit Ranger Ally",
-			"collector_number": "34",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/164.jpg"
 			}
@@ -1685,7 +1685,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "22",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/168.jpg"
 			}
@@ -1695,7 +1695,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "18",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/169.jpg"
 			}
@@ -1705,7 +1705,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Enchantment",
-			"collector_number": "27",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/170.jpg"
 			}
@@ -1725,7 +1725,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "32",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/172.jpg"
 			}
@@ -1765,7 +1765,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Bird Artificer",
-			"collector_number": "58",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/176.jpg"
 			}
@@ -2043,7 +2043,7 @@
 		{
 			"name": "Sarkaz Sentinel",
 			"rarity": "uncommon",
-			"mana_cost": "{1}{B}{R}",
+			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Demon Rebel Mercenary",
 			"collector_number": "224",
 			"image_uris": {
@@ -2135,7 +2135,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Ogre Scout Ally",
-			"collector_number": "39",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/213.jpg"
 			}
@@ -2385,7 +2385,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Legendary Creature — Demon Cleric Ally",
-			"collector_number": "31",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/238.jpg"
 			}
@@ -2395,7 +2395,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "33",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/239.jpg"
 			}
@@ -2415,7 +2415,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "30",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/241.jpg"
 			}
@@ -2875,7 +2875,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Instant",
-			"collector_number": "25",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/287.jpg"
 			}
@@ -3202,7 +3202,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}",
 			"type": "Enchantment",
-			"collector_number": "40",
+			"collector_number": "39",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/320.jpg"
 			}
@@ -3262,7 +3262,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Bird Artificer",
-			"collector_number": "59",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/326.jpg"
 			}
@@ -3487,7 +3487,7 @@
 	8 Yeti Squad Caster
 	8 Reserve Operator Squad
 	8 Karlan Guardian
-	8 Leithanian Officer
+	8 Viral Videographer
 	8 Agency Bodyguard
 	8 Surly Finchef
 	8 Lungmen Guardsmen
@@ -3606,7 +3606,7 @@
 	8 Yeti Squad Caster
 	8 Reserve Operator Squad
 	8 Karlan Guardian
-	8 Leithanian Officer
+	8 Viral Videographer
 	8 Agency Bodyguard
 	8 Surly Finchef
 	8 Lungmen Guardsmen
@@ -3765,7 +3765,7 @@
 	6 Siestan Therapist
 	12 Reserve Operator Squad
 	12 Karlan Guardian
-	12 Leithanian Officer
+	12 Viral Videographer
 	12 Agency Bodyguard
 	12 Surly Finchef
 	12 Lungmen Guardsmen
@@ -4077,7 +4077,7 @@
 	15 Siestan Therapist
 	6 Reserve Operator Squad
 	6 Karlan Guardian
-	6 Leithanian Officer
+	6 Viral Videographer
 	6 Agency Bodyguard
 	6 Surly Finchef
 	6 Lungmen Guardsmen
