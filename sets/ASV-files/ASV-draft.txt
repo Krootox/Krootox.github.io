@@ -385,7 +385,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "56",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/38.jpg"
 			}
@@ -1445,7 +1445,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "306",
+			"collector_number": "302",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/144.jpg"
 			}
@@ -1485,7 +1485,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "311",
+			"collector_number": "306",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/148.jpg"
 			}
@@ -1515,7 +1515,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "307",
+			"collector_number": "303",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/151.jpg"
 			}
@@ -1525,84 +1525,84 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "304",
+			"collector_number": "300",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/152.jpg"
 			}
 		},
 		{
 			"name": "Central Plate Skyline",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Island",
-			"collector_number": "293",
+			"collector_number": "292",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/153.jpg"
 			}
 		},
 		{
 			"name": "Sublayer Slum",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Swamp",
-			"collector_number": "310",
+			"collector_number": "305",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/154.jpg"
 			}
 		},
 		{
 			"name": "Shattered Streets",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Mountain",
-			"collector_number": "308",
+			"collector_number": "304",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/155.jpg"
 			}
 		},
 		{
 			"name": "Jungle Scrapyard",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Forest",
-			"collector_number": "303",
+			"collector_number": "299",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/156.jpg"
 			}
 		},
 		{
 			"name": "Gladed Village",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Plains",
-			"collector_number": "300",
+			"collector_number": "296",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/157.jpg"
 			}
 		},
 		{
 			"name": "Hushed Settlement",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Swamp",
-			"collector_number": "302",
+			"collector_number": "298",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/158.jpg"
 			}
 		},
 		{
 			"name": "Mossy Outpost",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Forest",
-			"collector_number": "305",
+			"collector_number": "301",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/159.jpg"
 			}
 		},
 		{
 			"name": "Alpine Stream",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Island",
 			"collector_number": "291",
@@ -1612,20 +1612,20 @@
 		},
 		{
 			"name": "Festive Shoreline",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Mountain",
-			"collector_number": "298",
+			"collector_number": "295",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/161.jpg"
 			}
 		},
 		{
 			"name": "Hulking Ruin",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Plains",
-			"collector_number": "301",
+			"collector_number": "297",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/162.jpg"
 			}
@@ -1635,7 +1635,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "296",
+			"collector_number": "294",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/163.jpg"
 			}
@@ -1915,7 +1915,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "107",
+			"collector_number": "108",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/191.jpg"
 			}
@@ -2265,7 +2265,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "294",
+			"collector_number": "293",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/226.jpg"
 			}
@@ -2321,63 +2321,13 @@
 			}
 		},
 		{
-			"name": "Sprouting Barrenland",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "309",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/232.jpg"
-			}
-		},
-		{
-			"name": "Crumbling Barrenland",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "295",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/233.jpg"
-			}
-		},
-		{
-			"name": "Burning Barrenland",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "292",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/234.jpg"
-			}
-		},
-		{
-			"name": "Extracted Barrenland",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "297",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/235.jpg"
-			}
-		},
-		{
-			"name": "Frozen Barrenland",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Land",
-			"collector_number": "299",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/236.jpg"
-			}
-		},
-		{
 			"name": "Elite Operator Ace",
 			"rarity": "rare",
 			"mana_cost": "{3}{W}",
 			"type": "Legendary Creature — Snake Soldier Ally",
 			"collector_number": "8",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/237.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/232.jpg"
 			}
 		},
 		{
@@ -2387,7 +2337,7 @@
 			"type": "Legendary Creature — Demon Cleric Ally",
 			"collector_number": "30",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/238.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/233.jpg"
 			}
 		},
 		{
@@ -2397,7 +2347,7 @@
 			"type": "Instant",
 			"collector_number": "32",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/239.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/234.jpg"
 			}
 		},
 		{
@@ -2407,7 +2357,7 @@
 			"type": "Instant",
 			"collector_number": "41",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/240.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/235.jpg"
 			}
 		},
 		{
@@ -2417,7 +2367,7 @@
 			"type": "Sorcery",
 			"collector_number": "29",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/241.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/236.jpg"
 			}
 		},
 		{
@@ -2427,7 +2377,7 @@
 			"type": "Legendary Artifact — Equipment",
 			"collector_number": "10",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/242.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/237.jpg"
 			}
 		},
 		{
@@ -2437,7 +2387,7 @@
 			"type": "Sorcery",
 			"collector_number": "239",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/243.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/238.jpg"
 			}
 		},
 		{
@@ -2447,7 +2397,7 @@
 			"type": "Creature — Soldier Wizard Ally",
 			"collector_number": "48",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/244.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/239.jpg"
 			}
 		},
 		{
@@ -2457,7 +2407,7 @@
 			"type": "Sorcery",
 			"collector_number": "81",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/245.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/240.jpg"
 			}
 		},
 		{
@@ -2467,7 +2417,7 @@
 			"type": "Legendary Artifact",
 			"collector_number": "44",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/246.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/241.jpg"
 			}
 		},
 		{
@@ -2477,7 +2427,7 @@
 			"type": "Enchantment — Aura",
 			"collector_number": "76",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/247.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/242.jpg"
 			}
 		},
 		{
@@ -2487,7 +2437,7 @@
 			"type": "Sorcery",
 			"collector_number": "45",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/248.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/243.jpg"
 			}
 		},
 		{
@@ -2497,7 +2447,7 @@
 			"type": "Instant",
 			"collector_number": "50",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/249.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/244.jpg"
 			}
 		},
 		{
@@ -2507,7 +2457,7 @@
 			"type": "Enchantment",
 			"collector_number": "233",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/250.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/245.jpg"
 			}
 		},
 		{
@@ -2517,7 +2467,7 @@
 			"type": "Creature — Dragon Assassin",
 			"collector_number": "219",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/251.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/246.jpg"
 			}
 		},
 		{
@@ -2527,7 +2477,7 @@
 			"type": "Legendary Creature — Vampire Scientist Ally",
 			"collector_number": "125",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/252.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/247.jpg"
 			}
 		},
 		{
@@ -2537,7 +2487,7 @@
 			"type": "Legendary Creature — Bird Rebel Shaman",
 			"collector_number": "105",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/253.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/248.jpg"
 			}
 		},
 		{
@@ -2547,7 +2497,7 @@
 			"type": "Enchantment",
 			"collector_number": "92",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/254.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/249.jpg"
 			}
 		},
 		{
@@ -2557,7 +2507,7 @@
 			"type": "Instant",
 			"collector_number": "91",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/255.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/250.jpg"
 			}
 		},
 		{
@@ -2567,7 +2517,7 @@
 			"type": "Enchantment — Aura",
 			"collector_number": "124",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/256.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/251.jpg"
 			}
 		},
 		{
@@ -2577,7 +2527,7 @@
 			"type": "Artifact Creature — Golem",
 			"collector_number": "249",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/257.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/252.jpg"
 			}
 		},
 		{
@@ -2587,7 +2537,7 @@
 			"type": "Legendary Creature — Slug",
 			"collector_number": "149",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/258.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/253.jpg"
 			}
 		},
 		{
@@ -2597,7 +2547,7 @@
 			"type": "Sorcery",
 			"collector_number": "139",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/259.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/254.jpg"
 			}
 		},
 		{
@@ -2607,7 +2557,7 @@
 			"type": "Creature — Demon Mercenary Shaman",
 			"collector_number": "272",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/260.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/255.jpg"
 			}
 		},
 		{
@@ -2617,7 +2567,7 @@
 			"type": "Enchantment",
 			"collector_number": "228",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/261.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/256.jpg"
 			}
 		},
 		{
@@ -2627,7 +2577,7 @@
 			"type": "Artifact — Equipment",
 			"collector_number": "99",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/262.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/257.jpg"
 			}
 		},
 		{
@@ -2637,7 +2587,7 @@
 			"type": "Enchantment",
 			"collector_number": "265",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/263.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/258.jpg"
 			}
 		},
 		{
@@ -2647,7 +2597,7 @@
 			"type": "Legendary Creature — Snake Rebel",
 			"collector_number": "183",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/264.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/259.jpg"
 			}
 		},
 		{
@@ -2657,7 +2607,7 @@
 			"type": "Creature — Elk Druid Ally",
 			"collector_number": "198",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/265.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/260.jpg"
 			}
 		},
 		{
@@ -2667,7 +2617,7 @@
 			"type": "Sorcery",
 			"collector_number": "195",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/266.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/261.jpg"
 			}
 		},
 		{
@@ -2677,7 +2627,7 @@
 			"type": "Enchantment",
 			"collector_number": "209",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/267.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/262.jpg"
 			}
 		},
 		{
@@ -2687,7 +2637,7 @@
 			"type": "Instant",
 			"collector_number": "187",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/268.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/263.jpg"
 			}
 		},
 		{
@@ -2697,7 +2647,7 @@
 			"type": "Creature — Bear Soldier",
 			"collector_number": "229",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/269.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/264.jpg"
 			}
 		},
 		{
@@ -2707,7 +2657,7 @@
 			"type": "Artifact — Equipment",
 			"collector_number": "215",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/270.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/265.jpg"
 			}
 		},
 		{
@@ -2717,7 +2667,7 @@
 			"type": "Legendary Creature — Cat Noble",
 			"collector_number": "214",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/271.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/266.jpg"
 			}
 		},
 		{
@@ -2727,7 +2677,7 @@
 			"type": "Legendary Creature — Rat Rogue",
 			"collector_number": "218",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/272.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/267.jpg"
 			}
 		},
 		{
@@ -2737,7 +2687,7 @@
 			"type": "Creature — Cat Scientist Ally",
 			"collector_number": "236",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/273.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/268.jpg"
 			}
 		},
 		{
@@ -2747,7 +2697,7 @@
 			"type": "Legendary Creature — Shark Mercenary",
 			"collector_number": "259",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/274.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/269.jpg"
 			}
 		},
 		{
@@ -2757,7 +2707,7 @@
 			"type": "Legendary Creature — Goat Wizard Ally",
 			"collector_number": "243",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/275.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/270.jpg"
 			}
 		},
 		{
@@ -2767,7 +2717,7 @@
 			"type": "Legendary Creature — Fox Shaman Ally",
 			"collector_number": "274",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/276.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/271.jpg"
 			}
 		},
 		{
@@ -2777,7 +2727,7 @@
 			"type": "Legendary Creature — Fish Detective",
 			"collector_number": "269",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/277.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/272.jpg"
 			}
 		},
 		{
@@ -2787,7 +2737,7 @@
 			"type": "Legendary Creature — Wolf Mercenary",
 			"collector_number": "267",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/278.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/273.jpg"
 			}
 		},
 		{
@@ -2797,7 +2747,7 @@
 			"type": "Legendary Creature — Fox Scout Ally",
 			"collector_number": "263",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/279.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/274.jpg"
 			}
 		},
 		{
@@ -2807,7 +2757,7 @@
 			"type": "Artifact — Equipment",
 			"collector_number": "245",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/280.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/275.jpg"
 			}
 		},
 		{
@@ -2817,7 +2767,7 @@
 			"type": "Artifact — Food",
 			"collector_number": "208",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/281.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/276.jpg"
 			}
 		},
 		{
@@ -2827,7 +2777,7 @@
 			"type": "Instant",
 			"collector_number": "222",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/282.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/277.jpg"
 			}
 		},
 		{
@@ -2837,7 +2787,7 @@
 			"type": "Instant",
 			"collector_number": "167",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/283.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/278.jpg"
 			}
 		},
 		{
@@ -2847,7 +2797,7 @@
 			"type": "Artifact — Equipment",
 			"collector_number": "289",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/284.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/279.jpg"
 			}
 		},
 		{
@@ -2857,7 +2807,7 @@
 			"type": "Legendary Artifact — Equipment",
 			"collector_number": "134",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/285.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/280.jpg"
 			}
 		},
 		{
@@ -2867,7 +2817,7 @@
 			"type": "Sorcery",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/286.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/281.jpg"
 			}
 		},
 		{
@@ -2877,7 +2827,7 @@
 			"type": "Instant",
 			"collector_number": "24",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/287.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/282.jpg"
 			}
 		},
 		{
@@ -2887,7 +2837,7 @@
 			"type": "Legendary Creature — Bird Beast Horror",
 			"collector_number": "237",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/288.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/283.jpg"
 			}
 		},
 		{
@@ -2897,7 +2847,7 @@
 			"type": "Sorcery",
 			"collector_number": "42",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/289.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/284.jpg"
 			}
 		},
 		{
@@ -2907,7 +2857,7 @@
 			"type": "Sorcery",
 			"collector_number": "87",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/290.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/285.jpg"
 			}
 		},
 		{
@@ -2920,11 +2870,11 @@
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://krootox.github.io/sets/ASV-files/img/291_back.jpg"
+					"en": "https://krootox.github.io/sets/ASV-files/img/286_back.jpg"
 				}
 			},
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/291_front.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/286_front.jpg"
 			}
 		},
 		{
@@ -2934,7 +2884,7 @@
 			"type": "Artifact",
 			"collector_number": "284",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/293.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/288.jpg"
 			}
 		},
 		{
@@ -2944,7 +2894,7 @@
 			"type": "Legendary Creature — Dragon Spirit",
 			"collector_number": "256",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/294.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/289.jpg"
 			}
 		},
 		{
@@ -2954,7 +2904,7 @@
 			"type": "Sorcery",
 			"collector_number": "162",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/295.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/290.jpg"
 			}
 		},
 		{
@@ -2964,7 +2914,7 @@
 			"type": "Sorcery",
 			"collector_number": "172",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/296.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/291.jpg"
 			}
 		},
 		{
@@ -2974,7 +2924,7 @@
 			"type": "Enchantment",
 			"collector_number": "188",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/297.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/292.jpg"
 			}
 		},
 		{
@@ -2984,7 +2934,7 @@
 			"type": "Enchantment",
 			"collector_number": "260",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/298.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/293.jpg"
 			}
 		},
 		{
@@ -2994,7 +2944,7 @@
 			"type": "Legendary Creature — Demon Cleric Ally",
 			"collector_number": "235",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/299.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/294.jpg"
 			}
 		},
 		{
@@ -3004,6 +2954,56 @@
 			"type": "Legendary Creature — Bird Mercenary",
 			"collector_number": "238",
 			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/295.jpg"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "308",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/296.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "311",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/297.jpg"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "314",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/298.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "316",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/299.jpg"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "321",
+			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/300.jpg"
 			}
 		},
@@ -3012,7 +3012,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "314",
+			"collector_number": "309",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/301.jpg"
 			}
@@ -3022,7 +3022,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "317",
+			"collector_number": "312",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/302.jpg"
 			}
@@ -3032,7 +3032,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "320",
+			"collector_number": "315",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/303.jpg"
 			}
@@ -3042,7 +3042,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "322",
+			"collector_number": "317",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/304.jpg"
 			}
@@ -3052,7 +3052,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "324",
+			"collector_number": "319",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/305.jpg"
 			}
@@ -3062,7 +3062,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "312",
+			"collector_number": "307",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/306.jpg"
 			}
@@ -3072,7 +3072,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "315",
+			"collector_number": "310",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/307.jpg"
 			}
@@ -3082,7 +3082,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "318",
+			"collector_number": "313",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/308.jpg"
 			}
@@ -3092,7 +3092,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "321",
+			"collector_number": "318",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/309.jpg"
 			}
@@ -3102,59 +3102,9 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "325",
+			"collector_number": "320",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/310.jpg"
-			}
-		},
-		{
-			"name": "Plains",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Basic Land — Plains",
-			"collector_number": "313",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/311.jpg"
-			}
-		},
-		{
-			"name": "Island",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Basic Land — Island",
-			"collector_number": "316",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/312.jpg"
-			}
-		},
-		{
-			"name": "Swamp",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Basic Land — Swamp",
-			"collector_number": "319",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/313.jpg"
-			}
-		},
-		{
-			"name": "Mountain",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Basic Land — Mountain",
-			"collector_number": "323",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/314.jpg"
-			}
-		},
-		{
-			"name": "Forest",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Basic Land — Forest",
-			"collector_number": "326",
-			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/315.jpg"
 			}
 		},
 		{
@@ -3164,7 +3114,7 @@
 			"type": "Enchantment — Aura Curse",
 			"collector_number": "90",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/316.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/311.jpg"
 			}
 		},
 		{
@@ -3174,7 +3124,7 @@
 			"type": "Enchantment — Aura Curse",
 			"collector_number": "128",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/317.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/312.jpg"
 			}
 		},
 		{
@@ -3184,7 +3134,7 @@
 			"type": "Enchantment",
 			"collector_number": "199",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/318.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/313.jpg"
 			}
 		},
 		{
@@ -3194,7 +3144,7 @@
 			"type": "Enchantment — Aura",
 			"collector_number": "67",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/319.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/314.jpg"
 			}
 		},
 		{
@@ -3204,7 +3154,7 @@
 			"type": "Enchantment",
 			"collector_number": "39",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/320.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/315.jpg"
 			}
 		},
 		{
@@ -3214,7 +3164,7 @@
 			"type": "Sorcery",
 			"collector_number": "155",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/321.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/316.jpg"
 			}
 		},
 		{
@@ -3224,7 +3174,7 @@
 			"type": "Sorcery",
 			"collector_number": "109",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/322.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/317.jpg"
 			}
 		},
 		{
@@ -3232,9 +3182,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "108",
+			"collector_number": "107",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/323.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/318.jpg"
 			}
 		},
 		{
@@ -3244,7 +3194,7 @@
 			"type": "Instant",
 			"collector_number": "186",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/324.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/319.jpg"
 			}
 		},
 		{
@@ -3252,9 +3202,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "57",
+			"collector_number": "56",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/325.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/320.jpg"
 			}
 		},
 		{
@@ -3264,7 +3214,7 @@
 			"type": "Creature — Bird Artificer",
 			"collector_number": "58",
 			"image_uris": {
-				"en": "https://krootox.github.io/sets/ASV-files/img/326.jpg"
+				"en": "https://krootox.github.io/sets/ASV-files/img/321.jpg"
 			}
 		}
 	]
@@ -3390,16 +3340,6 @@
 	4 Guerilla Shieldguard
 	4 Committee Salvage
 	4 Spear of Ruination
-	4 Central Plate Skyline
-	4 Sublayer Slum
-	4 Shattered Streets
-	4 Jungle Scrapyard
-	4 Gladed Village
-	4 Hushed Settlement
-	4 Mossy Outpost
-	4 Alpine Stream
-	4 Festive Shoreline
-	4 Hulking Ruin
 	4 Steel City Escort
 	4 Hired Crossbow
 	4 Caladon Mounted Police
@@ -3574,13 +3514,18 @@
 	8 Surveyor Drone
 	8 Caster's Wand
 	8 Rusty Hammer
+	8 Central Plate Skyline
+	8 Sublayer Slum
+	8 Shattered Streets
+	8 Jungle Scrapyard
+	8 Gladed Village
+	8 Hushed Settlement
+	8 Mossy Outpost
+	8 Alpine Stream
+	8 Festive Shoreline
+	8 Hulking Ruin
 	8 Evolving Wilds
 	8 Rewinding Breeze
-	8 Sprouting Barrenland
-	8 Crumbling Barrenland
-	8 Burning Barrenland
-	8 Extracted Barrenland
-	8 Frozen Barrenland
 	8 Reunion Rally
 	8 Out of Options
 [common | masterpiece(1)]
@@ -3688,13 +3633,18 @@
 	8 Surveyor Drone
 	8 Caster's Wand
 	8 Rusty Hammer
+	8 Central Plate Skyline
+	8 Sublayer Slum
+	8 Shattered Streets
+	8 Jungle Scrapyard
+	8 Gladed Village
+	8 Hushed Settlement
+	8 Mossy Outpost
+	8 Alpine Stream
+	8 Festive Shoreline
+	8 Hulking Ruin
 	8 Evolving Wilds
 	8 Rewinding Breeze
-	8 Sprouting Barrenland
-	8 Crumbling Barrenland
-	8 Burning Barrenland
-	8 Extracted Barrenland
-	8 Frozen Barrenland
 	8 Reunion Rally
 	8 Out of Options
 [foil(1)]
@@ -3851,16 +3801,16 @@
 	12 Rusty Hammer
 	2 Rogue City-Plate
 	2 Lungmen City-Plate
-	6 Central Plate Skyline
-	6 Sublayer Slum
-	6 Shattered Streets
-	6 Jungle Scrapyard
-	6 Gladed Village
-	6 Hushed Settlement
-	6 Mossy Outpost
-	6 Alpine Stream
-	6 Festive Shoreline
-	6 Hulking Ruin
+	12 Central Plate Skyline
+	12 Sublayer Slum
+	12 Shattered Streets
+	12 Jungle Scrapyard
+	12 Gladed Village
+	12 Hushed Settlement
+	12 Mossy Outpost
+	12 Alpine Stream
+	12 Festive Shoreline
+	12 Hulking Ruin
 	12 Evolving Wilds
 	6 Steel City Escort
 	6 Hired Crossbow
@@ -3930,11 +3880,6 @@
 	6 Hot Water Kettle
 	6 Infection Monitor Band
 	6 Mobile Tactical Hangar
-	12 Sprouting Barrenland
-	12 Crumbling Barrenland
-	12 Burning Barrenland
-	12 Extracted Barrenland
-	12 Frozen Barrenland
 	2 Elite Operator Ace
 	2 Shining, Confessor Exile
 	2 Snowfield Rescue
@@ -4163,16 +4108,16 @@
 	6 Rusty Hammer
 	7 Rogue City-Plate
 	7 Lungmen City-Plate
-	15 Central Plate Skyline
-	15 Sublayer Slum
-	15 Shattered Streets
-	15 Jungle Scrapyard
-	15 Gladed Village
-	15 Hushed Settlement
-	15 Mossy Outpost
-	15 Alpine Stream
-	15 Festive Shoreline
-	15 Hulking Ruin
+	6 Central Plate Skyline
+	6 Sublayer Slum
+	6 Shattered Streets
+	6 Jungle Scrapyard
+	6 Gladed Village
+	6 Hushed Settlement
+	6 Mossy Outpost
+	6 Alpine Stream
+	6 Festive Shoreline
+	6 Hulking Ruin
 	6 Evolving Wilds
 	15 Steel City Escort
 	15 Hired Crossbow
@@ -4242,11 +4187,6 @@
 	15 Hot Water Kettle
 	15 Infection Monitor Band
 	15 Mobile Tactical Hangar
-	6 Sprouting Barrenland
-	6 Crumbling Barrenland
-	6 Burning Barrenland
-	6 Extracted Barrenland
-	6 Frozen Barrenland
 	7 Elite Operator Ace
 	7 Shining, Confessor Exile
 	7 Snowfield Rescue

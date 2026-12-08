@@ -711,7 +711,7 @@ When Skullshatterer dies, if it had no +1/+1 counters on it, return it to the ba
 		<card>
 			<name>Ice Nova</name>
 			<text>Tap and put two stun counters on target creature, then draw cards equal to the number of stun counters on that creature.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/38.jpg" num="56">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/38.jpg" num="57">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2555,7 +2555,7 @@ Whenever enchanted land is tapped for mana, add {B}, {R}, or {G}.</text>
 {T}: Add {G}
 As long as you control six or more lands, Overgrown City-Plate has Crew 4.
 At the beginning of combat, if Overgrown City-Plate is a creature, then create two Food tokens.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/144.jpg" num="306">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/144.jpg" num="302">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2623,7 +2623,7 @@ When Surveyor Drone enters, search your library for a basic land card, put that 
 {T}: Add {W}
 As long as you control six or more lands, Wolumonde City has Crew 5.
 At the beginning of combat, if Wolumonde City is a creature, then create a black 1/1 Mercenary creature token.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/148.jpg" num="311">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/148.jpg" num="306">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2675,7 +2675,7 @@ Equip {3}</text>
 {T}: Add {R}
 As long as you control six or more lands, Rogue City-Plate has Crew 5.
 At the beginning of combat, if Rogue City-Plate is a creature, target creature you control gains haste until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/151.jpg" num="307">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/151.jpg" num="303">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2694,7 +2694,7 @@ At the beginning of combat, if Rogue City-Plate is a creature, target creature y
 {T}: Add {U}
 As long as you control six or more lands, Lungmen City-Plate has Crew 5.
 At the beginning of combat, if Lungmen City-Plate is a creature, then Scry 2.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/152.jpg" num="304">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/152.jpg" num="300">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2709,10 +2709,9 @@ At the beginning of combat, if Lungmen City-Plate is a creature, then Scry 2.</t
 		</card>
 		<card>
 			<name>Central Plate Skyline</name>
-			<text>Central Plate Skyline enters tapped.
-When Central Plate Skyline enters, you gain 1 life.
-{T}: Add {W} or {U}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/153.jpg" num="293">ASV</set>
+			<text>({T}: Add {W} or {U})
+Central Plate Skyline enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/153.jpg" num="292">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2726,10 +2725,9 @@ When Central Plate Skyline enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Sublayer Slum</name>
-			<text>Sublayer Slum enters tapped.
-When Sublayer Slum enters, you gain 1 life.
-{T}: Add {U} or {B}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/154.jpg" num="310">ASV</set>
+			<text>({T}: Add {U} or {B})
+Sublayer Slum enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/154.jpg" num="305">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2743,10 +2741,9 @@ When Sublayer Slum enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Shattered Streets</name>
-			<text>Shattered Streets enters tapped.
-When Shattered Streets enters, you gain 1 life.
-{T}: Add {B} or {R}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/155.jpg" num="308">ASV</set>
+			<text>({T}: Add {B} or {R})
+Shattered Streets enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/155.jpg" num="304">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2760,10 +2757,9 @@ When Shattered Streets enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Jungle Scrapyard</name>
-			<text>Jungle Scrapyard enters tapped.
-When Jungle Scrapyard enters, you gain 1 life.
-{T}: Add {R} or {G}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/156.jpg" num="303">ASV</set>
+			<text>({T}: Add {R} or {G})
+Jungle Scrapyard enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/156.jpg" num="299">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2777,10 +2773,9 @@ When Jungle Scrapyard enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Gladed Village</name>
-			<text>Gladed Village enters tapped.
-When Gladed Village enters, you gain 1 life.
-{T}: Add {G} or {W}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/157.jpg" num="300">ASV</set>
+			<text>({T}: Add {G} or {W})
+Gladed Village enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/157.jpg" num="296">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2794,10 +2789,9 @@ When Gladed Village enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Hushed Settlement</name>
-			<text>Hushed Settlement enters tapped.
-When Hushed Settlement enters, you gain 1 life.
-{T}: Add {W} or {B}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/158.jpg" num="302">ASV</set>
+			<text>({T}: Add {W} or {B})
+Hushed Settlement enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/158.jpg" num="298">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2811,10 +2805,9 @@ When Hushed Settlement enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Mossy Outpost</name>
-			<text>Mossy Outpost enters tapped.
-When Mossy Outpost enters, you gain 1 life.
-{T}: Add {B} or {G}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/159.jpg" num="305">ASV</set>
+			<text>({T}: Add {B} or {G})
+Mossy Outpost enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/159.jpg" num="301">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2828,10 +2821,9 @@ When Mossy Outpost enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Alpine Stream</name>
-			<text>Alpine Stream enters tapped.
-When Alpine Stream enters, you gain 1 life.
-{T}: Add {G} or {U}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/160.jpg" num="291">ASV</set>
+			<text>({T}: Add {G} or {U})
+Alpine Stream enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/160.jpg" num="291">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2845,10 +2837,9 @@ When Alpine Stream enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Festive Shoreline</name>
-			<text>Festive Shoreline enters tapped.
-When Festive Shoreline enters, you gain 1 life.
-{T}: Add {U} or {R}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/161.jpg" num="298">ASV</set>
+			<text>({T}: Add {U} or {R})
+Festive Shoreline enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/161.jpg" num="295">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2862,10 +2853,9 @@ When Festive Shoreline enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Hulking Ruin</name>
-			<text>Hulking Ruin enters tapped.
-When Hulking Ruin enters, you gain 1 life.
-{T}: Add {R} or {W}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/162.jpg" num="301">ASV</set>
+			<text>({T}: Add {R} or {W})
+Hulking Ruin enters tapped.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/162.jpg" num="297">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2880,7 +2870,7 @@ When Hulking Ruin enters, you gain 1 life.
 		<card>
 			<name>Evolving Wilds</name>
 			<text>{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/163.jpg" num="296">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/163.jpg" num="294">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3369,7 +3359,7 @@ Draw a card.</text>
 		<card>
 			<name>Oripathy Outbreak</name>
 			<text>Each player sacrifices a creature, for each nontoken creature sacrificed this way, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/191.jpg" num="107">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/191.jpg" num="108">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3979,7 +3969,7 @@ Equip {2}</text>
 {T}: Add {B}
 As long as you control six or more lands, Wolumonde City has Crew 5.
 At the beginning of combat, if Chernobog City-Plate is a creature, then create an Originium token.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/226.jpg" num="294">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/226.jpg" num="293">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4078,85 +4068,10 @@ Machina creatures you control have flying.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Sprouting Barrenland</name>
-			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains or Forest card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/232.jpg" num="309">ASV</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Land</type>
-				<maintype>Land</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-			</prop>
-			<tablerow>0</tablerow>
-		</card>
-		<card>
-			<name>Crumbling Barrenland</name>
-			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Island or Swamp card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="295">ASV</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Land</type>
-				<maintype>Land</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-			</prop>
-			<tablerow>0</tablerow>
-		</card>
-		<card>
-			<name>Burning Barrenland</name>
-			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Mountain or Forest card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="292">ASV</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Land</type>
-				<maintype>Land</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-			</prop>
-			<tablerow>0</tablerow>
-		</card>
-		<card>
-			<name>Extracted Barrenland</name>
-			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Extracted Barrenland: Search your library for a Swamp or Mountain card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/235.jpg" num="297">ASV</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Land</type>
-				<maintype>Land</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-			</prop>
-			<tablerow>0</tablerow>
-		</card>
-		<card>
-			<name>Frozen Barrenland</name>
-			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Frozen Barrenland: Search your library for a Plains or Island card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="299">ASV</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Land</type>
-				<maintype>Land</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-			</prop>
-			<tablerow>0</tablerow>
-		</card>
-		<card>
 			<name>Elite Operator Ace</name>
 			<text>Elite Operator Ace enters with an indestructible counter.
 Remove an indestructible counter from Elite Operator Ace: Other creatures you control gain indestructible until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/237.jpg" num="8">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/232.jpg" num="8">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4175,7 +4090,7 @@ Remove an indestructible counter from Elite Operator Ace: Other creatures you co
 			<text>Lifelink
 Other ally creatures you control have lifelink.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a shield counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/238.jpg" num="30">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="30">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4195,7 +4110,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 • Destroy target attacking creature.
 • Return target creature you control to its owner&apos;s hand.
 • You gain 3 life.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/239.jpg" num="32">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="32">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4211,7 +4126,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		<card>
 			<name>Warehouse Ambush</name>
 			<text>Choose target creature you control. Return that creature to your hand and reveal a creature of mana value up to the mana value of the chosen creature plus 1. Put the revealed creature into play and attach up to one equipment you control to it.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/240.jpg" num="41">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/235.jpg" num="41">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4227,7 +4142,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		<card>
 			<name>Shadowless</name>
 			<text>Tap and put two stun counters on each creature you don&apos;t control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/241.jpg" num="29">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="29">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4245,7 +4160,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 			<text>Equip {2}
 Equipped creature get +0/+3
 All damage that would be dealt to you is dealt to equipped creature instead.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/242.jpg" num="10">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/237.jpg" num="10">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4263,7 +4178,7 @@ All damage that would be dealt to you is dealt to equipped creature instead.</te
 			<text>Choose one — 
 • Remove all counters from all permanents and exile all tokens.
 • Exile all nontoken nonland permanents.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/243.jpg" num="239">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/238.jpg" num="239">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4281,7 +4196,7 @@ All damage that would be dealt to you is dealt to equipped creature instead.</te
 			<text>Flash
 You may cast ally spells as though they had flash.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a +1/+1 counter on Elite Operator Squad.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/244.jpg" num="48">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/239.jpg" num="48">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4299,7 +4214,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 			<name>Trust your Eyes</name>
 			<text>Tap and put two stun counters on up to one target creature.
 Redistribute all counters on each creature on the battlefield.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/245.jpg" num="81">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/240.jpg" num="81">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4316,7 +4231,7 @@ Redistribute all counters on each creature on the battlefield.</text>
 			<name>Chernobog Sarcophagus</name>
 			<text>Whenever a non-Elder creature you control enters from exile, put a +1/+1 counter on it and it becomes a beast in addition to its other creature types.
 {T}, Put a stun counter on Chernobog Sarcophagus: Exile target creature you control with a time counter. If it doesn&apos;t have suspend, it gains suspend.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/246.jpg" num="44">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/241.jpg" num="44">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4334,7 +4249,7 @@ Redistribute all counters on each creature on the battlefield.</text>
 			<text>Enchant creature
 If a triggered ability of enchanted creature triggers, that ability triggers an additional time.
 Whenever enchanted creature attacks, scry 1.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/247.jpg" num="76">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/242.jpg" num="76">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4351,7 +4266,7 @@ Whenever enchanted creature attacks, scry 1.</text>
 			<name>Convolution</name>
 			<text>Tap each creature, then put a stun counter on each creature you don&apos;t control.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/248.jpg" num="45">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/243.jpg" num="45">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4371,7 +4286,7 @@ Draw a card.</text>
 • Draw a card.
 • Proliferate (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)
 • Tap target creature and put a stun counter on it.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/249.jpg" num="50">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/244.jpg" num="50">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4388,7 +4303,7 @@ Draw a card.</text>
 			<name>Lavender&apos;s Fragrance</name>
 			<text>If you would gain life, you gain twice that much life instead.
 {2}{G}{W}: Create a white 2/2 ally creature token with a lifelink counter.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/250.jpg" num="233">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/245.jpg" num="233">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4405,7 +4320,7 @@ Draw a card.</text>
 			<name>Lungmen Shadow Guard</name>
 			<text>First strike, deathtouch
 Whenever a creature you control deals combat damage to a player, draw a card.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/251.jpg" num="219">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/246.jpg" num="219">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4423,7 +4338,7 @@ Whenever a creature you control deals combat damage to a player, draw a card.</t
 			<name>Warfarin, Hematologist</name>
 			<text>Lifelink
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, target creature gains lifelink and gets +X/-X where X is half (rounded down) of the mana value of the spell cast until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/252.jpg" num="125">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/247.jpg" num="125">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4442,7 +4357,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, tar
 			<text>Zombies you control have lifelink.
 Whenever a creature you control dies, create an Originium token.
 Skill Activation — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/253.jpg" num="105">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/248.jpg" num="105">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4460,7 +4375,7 @@ Skill Activation — Whenever you cast a spell of mana value 4 or greater, you m
 			<name>Cruel Arts</name>
 			<text>Whenever a creature dies, create an Originium token.
 {1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/254.jpg" num="92">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/249.jpg" num="92">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4476,7 +4391,7 @@ Skill Activation — Whenever you cast a spell of mana value 4 or greater, you m
 		<card>
 			<name>Cover the Damages</name>
 			<text>Draw a card for each creature that left the battlefield this turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/255.jpg" num="91">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/250.jpg" num="91">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4493,7 +4408,7 @@ Skill Activation — Whenever you cast a spell of mana value 4 or greater, you m
 			<name>Separated Hearts</name>
 			<text>Enchant creature.
 When enchanted creature dies, you may return target creature card from your graveyard to the battlefield.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/256.jpg" num="124">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/251.jpg" num="124">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4510,7 +4425,7 @@ When enchanted creature dies, you may return target creature card from your grav
 			<name>Mudrock Colossus</name>
 			<text>Mudrock Colossus enters tapped with a stun counter and a shield counter.
 Revolt — If another permanent left the battlefield under your control this turn, you may cast Mudrock Colossus from your graveyard until end of turn. If you do then it enters with a finality counter.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/257.jpg" num="249">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/252.jpg" num="249">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4527,7 +4442,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 		<card>
 			<name>Pompeii, Heart of Surging Flame</name>
 			<text>Skill Activation — Whenever you cast a spell with mana value 4 or greater, deal 1 damage to up to three creatures you don&apos;t control. Those creatures cannot block until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/258.jpg" num="149">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/253.jpg" num="149">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4544,7 +4459,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 		<card>
 			<name>Explosive Entrance</name>
 			<text>Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield. It gains haste until end of turn. Put the first revealed equipment card onto the battlefield, then attach it to that creature. Put the rest on the bottom of your library in a random order.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/259.jpg" num="139">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/254.jpg" num="139">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4562,7 +4477,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 			<text>Lifelink
 At the beginning of each player&apos;s upkeep, Sarkaz Caster Leader deals 1 damage to target creature that player controls.
 If a source you control would deal damage to a permanent or player, it deals double that damage instead.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="272">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/255.jpg" num="272">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4583,7 +4498,7 @@ If a source you control would deal damage to a permanent or player, it deals dou
 • Create a black 1/1 mercenary creature token and put three +1/+1 counters on it.
 • Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
 • Sacrifice The Obsidian Festival</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/261.jpg" num="228">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/256.jpg" num="228">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4601,7 +4516,7 @@ If a source you control would deal damage to a permanent or player, it deals dou
 			<text>Recruitment — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
 Equip {2}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/262.jpg" num="99">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/257.jpg" num="99">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4619,7 +4534,7 @@ Equip {2}</text>
 			<text>When Ceobe&apos;s Fungimist enters, each player discards their hand.
 At the beginning of each player&apos;s upkeep and whenever they cast a spell with mana value 4 or greater, that player exiles the top two cards of their library.
 Whenever a player would draw a card, that player chooses a card exiled by Ceobe&apos;s Fungimist and puts it into their hand instead.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/263.jpg" num="265">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/258.jpg" num="265">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4637,7 +4552,7 @@ Whenever a player would draw a card, that player chooses a card exiled by Ceobe&
 			<text>Ward {2}
 Reach, deathtouch
 {2}{G}{G}, {T}: Destroy target artifact or enchantment with mana value 4 or less.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/264.jpg" num="183">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/259.jpg" num="183">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4656,7 +4571,7 @@ Reach, deathtouch
 			<text>Vigilance
 Other ally creatures you control have vigilance.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/265.jpg" num="198">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="198">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4674,7 +4589,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 			<name>Search for Safety</name>
 			<text>Search your library for a basic land card, reveal it, put it into your hand, then shuffle.
 Revolt — If a permanent left the battlefield under your control this turn, instead search your library for a creature or land card, reveal it, put it into your hand, then shuffle.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/266.jpg" num="195">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/261.jpg" num="195">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4690,7 +4605,7 @@ Revolt — If a permanent left the battlefield under your control this turn, ins
 		<card>
 			<name>Way of the Tiacauh</name>
 			<text>Whenever a creature you control enters, if it has 4 or more power draw a card. If not, put a +1/+1 counter on it.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/267.jpg" num="209">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/262.jpg" num="209">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4706,7 +4621,7 @@ Revolt — If a permanent left the battlefield under your control this turn, ins
 		<card>
 			<name>Inspiring Call</name>
 			<text>Draw a card for each creature you control with a +1/+1 counter on it. Those creatures gain indestructible until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/268.jpg" num="187">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/263.jpg" num="187">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4723,7 +4638,7 @@ Revolt — If a permanent left the battlefield under your control this turn, ins
 			<name>Ursus Imperial Striker</name>
 			<text>Trample
 Whenever Ursus Imperial Striker becomes blocked, double its power until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/269.jpg" num="229">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/264.jpg" num="229">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4743,7 +4658,7 @@ Whenever Ursus Imperial Striker becomes blocked, double its power until end of t
 Equipped creature gets +2/+2.
 Whenever equipped creature attacks, put a stun counter on target tapped creature you don&apos;t control.
 Equip {1}{W}{U}</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/270.jpg" num="215">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/265.jpg" num="215">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4761,7 +4676,7 @@ Equip {1}{W}{U}</text>
 			<text>Flash
 First strike, vigilance
 When Enciodes Silverash enters, destroy all tapped creatures you don&apos;t control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/271.jpg" num="214">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/266.jpg" num="214">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4780,7 +4695,7 @@ When Enciodes Silverash enters, destroy all tapped creatures you don&apos;t cont
 			<text>Ward {2}
 Sneak {2}{U}{B}
 Whenever Lin Grey, Rat King deals combat damage to a player, tap and put a stun counter on target creature that player controls with the greatest power or tied for the greatest power. Then destroy target creature that player controls with the least power or tied for the least power.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/272.jpg" num="218">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/267.jpg" num="218">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4798,7 +4713,7 @@ Whenever Lin Grey, Rat King deals combat damage to a player, tap and put a stun 
 			<name>Student of Kal&apos;tsit</name>
 			<text>Lifelink
 At the beginning of each end step, if you gained life this turn, put a +1/+1 counter on target creature you control. If you gained 5 or more life this turn, draw a card.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/273.jpg" num="236">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/268.jpg" num="236">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4817,7 +4732,7 @@ At the beginning of each end step, if you gained life this turn, put a +1/+1 cou
 			<text>Flash
 Trample
 Whenever Skadi, Abyssal Hunter attacks, put a +1/+1 counter on it then proliferate.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/274.jpg" num="259">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/269.jpg" num="259">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4835,7 +4750,7 @@ Whenever Skadi, Abyssal Hunter attacks, put a +1/+1 counter on it then prolifera
 			<name>Adele Naumann, Volcanologist</name>
 			<text>Skill Activation — Whenever you cast a spell with mana value 4 or greater, you may exile the top card of your library. You may play that card for as long as you control Adele Naumann, Volcanologist.
 Whenever you cast a noncreature spell, deal 1 damage to any target.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/275.jpg" num="243">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/270.jpg" num="243">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4853,7 +4768,7 @@ Whenever you cast a noncreature spell, deal 1 damage to any target.</text>
 			<name>Suzuran, Foxfire Child</name>
 			<text>Whenever an ally creature you control enters, put a +1/+1 counter on it, then you gain 1 life.
 Creatures you don&apos;t control enter the battlefield tapped.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/276.jpg" num="274">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/271.jpg" num="274">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4872,7 +4787,7 @@ Creatures you don&apos;t control enter the battlefield tapped.</text>
 			<text>{T}, Put a stun counter on Mr. Lee, Lungmen Detective: Creature cards in your hand gain Sneak {2}{U}{B} until end of turn.
 {2}{W}{U}, Remove a stun counter from a creature you control: Tap and put a stun counter on target creature you don&apos;t control.
 At the beginning of your end step, if a creature you control dealt damage to a player this turn, create a Clue token.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/277.jpg" num="269">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/272.jpg" num="269">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4890,7 +4805,7 @@ At the beginning of your end step, if a creature you control dealt damage to a p
 			<name>Lappland, Rogue Mafioso</name>
 			<text>Whenever another Mercenary creature enters or leaves under your control, put a +1/+1 counter on Lappland, Rogue Mafioso.
 Sacrifice a creature: Lappland, Rogue Mafioso gains lifelink, deathtouch, and trample until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/278.jpg" num="267">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/273.jpg" num="267">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4909,7 +4824,7 @@ Sacrifice a creature: Lappland, Rogue Mafioso gains lifelink, deathtouch, and tr
 			<text>Flying
 Skill Activation — Angelina Ajimu cannot attack or block unless you have cast a spell with mana value 4 or greater this turn.
 At the beginning of your second main phase, if you haven&apos;t attacked with Angelina Ajimu this turn, exile the top card of your library, you may play that card. If you don&apos;t, then put a +1/+1 counter on Angelina Ajimu.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/279.jpg" num="263">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/274.jpg" num="263">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4929,7 +4844,7 @@ At the beginning of your second main phase, if you haven&apos;t attacked with An
 Equipped creature has reach and trample.
 Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
 Equip {1}{U}{R}</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/280.jpg" num="245">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/275.jpg" num="245">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4946,7 +4861,7 @@ Equip {1}{U}{R}</text>
 			<name>Water of Life</name>
 			<text>Water of Life enters tapped.
 {2}, {T}, Sacrifice Water of Life: Gain 3 life. Spells you cast with mana value 4 or greater cost {2} less to cast until end of turn.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/281.jpg" num="208">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/276.jpg" num="208">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4964,7 +4879,7 @@ Equip {1}{U}{R}</text>
 			<text>Choose one — 
 • Exile target creature.
 • Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/282.jpg" num="222">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/277.jpg" num="222">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4980,7 +4895,7 @@ Equip {1}{U}{R}</text>
 		<card>
 			<name>Sword of the Present</name>
 			<text>Search your library for an equipment card, then put that card onto the battlefield equipped to target creature you control. Sacrifice that equipment at the beginning of your next end step.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/283.jpg" num="167">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/278.jpg" num="167">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4998,7 +4913,7 @@ Equip {1}{U}{R}</text>
 			<text>Equipped creature has haste and &quot;{T}: The next creature spell you cast this turn costs {1} less to cast&quot;
 Other creatures you control that share a creature type with equipped creature get +1/+1.
 Equip {1}</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/284.jpg" num="289">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/279.jpg" num="289">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5015,7 +4930,7 @@ Equip {1}</text>
 {10}: Equipped creature deals 5 damage to any target.
 Equip legendary creature {R}
 Equip {R}{R}</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/285.jpg" num="134">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/280.jpg" num="134">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5032,7 +4947,7 @@ Equip {R}{R}</text>
 			<name>Cheers of Celebration</name>
 			<text>Gain life equal to the number of creatures you control, then put that many +1/+1 counters on each creature you control.
 Creatures you control gain hexproof, vigilance and indestructible until end of turn.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/286.jpg" num="6">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/281.jpg" num="6">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5048,7 +4963,7 @@ Creatures you control gain hexproof, vigilance and indestructible until end of t
 		<card>
 			<name>Rescue from Stasis</name>
 			<text>Return target creature card from your graveyard or exile to the battlefield tapped.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/287.jpg" num="24">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/282.jpg" num="24">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5066,7 +4981,7 @@ Creatures you control gain hexproof, vigilance and indestructible until end of t
 			<text>Lifelink
 When Mephisto, the Singer enters, sacrifice all other creatures you control, then return all creature cards in your graveyard to the battlefield. Those creatures are zombies in addition to their other creature types.
 Zombie creatures you control have lifelink.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/288.jpg" num="237">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/283.jpg" num="237">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5084,7 +4999,7 @@ Zombie creatures you control have lifelink.</text>
 			<name>Anterior Vigilo</name>
 			<text>Look at the top seven cards of your library, you may put three of those cards into your hand and the rest onto the bottom of your library in any order.
 The next three spells you cast this turn may be cast without paying its mana cost.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/289.jpg" num="42">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/284.jpg" num="42">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5100,7 +5015,7 @@ The next three spells you cast this turn may be cast without paying its mana cos
 		<card>
 			<name>The Birth of Tragedy</name>
 			<text>Each opponent loses 3 life unless that player sacrifices a creature of their choice or discards a card. Repeat this for each creature card in your graveyard.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/290.jpg" num="87">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/285.jpg" num="87">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5120,7 +5035,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dra
 Whenever this creature attacks, you may pay {1}{B}{R}, if you do then flip Amiya, Idealistic Leader.
 ---
 (Back): Amiya, Cerulean Flame</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/291_front.jpg" num="262a">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/286_front.jpg" num="262a">ASV</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -5142,7 +5057,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, thi
 {G}{W}{U}: Flip Amiya, Cerulean Flame, you may only activate this ability as a sorcery
 ---
 (Front): Amiya, Idealistic Leader</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/291_back.jpg" num="262b">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/286_back.jpg" num="262b">ASV</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -5161,7 +5076,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, thi
 			<name>Roadblock</name>
 			<text>Flash
 At the beginning of each opponent&apos;s attack step, that player may only attack you with half the total number of creatures they control, rounded up.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/293.jpg" num="284">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/288.jpg" num="284">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5177,7 +5092,7 @@ At the beginning of each opponent&apos;s attack step, that player may only attac
 			<text>Nian, Sui Fragment enters with two shield counters on it.
 Creatures you control get +1/+0 for each shield counter on Nian, Sui Fragment.
 {R}{W}, Sacrifice an artifact you control: Put a shield counter on target creature you control. Activate only as a sorcery.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/294.jpg" num="256">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/289.jpg" num="256">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5194,7 +5109,7 @@ Creatures you control get +1/+0 for each shield counter on Nian, Sui Fragment.
 		<card>
 			<name>Roaring Flare</name>
 			<text>Choose a creature you control, then deal 7 damage to each other creature. The chosen creature gets +X/+0 until end of turn where X is the number of creatures that died this turn.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/295.jpg" num="162">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/290.jpg" num="162">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5210,7 +5125,7 @@ Creatures you control get +1/+0 for each shield counter on Nian, Sui Fragment.
 		<card>
 			<name>Assembled Movement</name>
 			<text>Reveal the top seven cards of your library, choose three of those cards and put the rest on the bottom of your library in a random order. If any of the chosen cards were creature cards, put them onto the battlefield. Otherwise put them into your hand.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/296.jpg" num="172">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/291.jpg" num="172">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5227,7 +5142,7 @@ Creatures you control get +1/+0 for each shield counter on Nian, Sui Fragment.
 			<name>Memories of Better Days</name>
 			<text>You may play an additional land on each of your turns.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, you may search your library for a basic land card and put it into your hand, then shuffle.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/297.jpg" num="188">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/292.jpg" num="188">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5245,7 +5160,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, you
 			<text>At the beginning of your upkeep, put a tide counter on Tidal Elegy. Then if there are four or more tide counters on Tidal Elegy, remove them.
 Creatures you control get +1/+1 for each tide counter on Tidal Elegy.
 At the beginning of each end step, if there are three or more tide counters on Tidal Elegy, untap all creatures you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/298.jpg" num="260">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/293.jpg" num="260">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5262,7 +5177,7 @@ At the beginning of each end step, if there are three or more tide counters on T
 			<name>Nightingale of the Followers</name>
 			<text>Whenever another permanent enters under your control, you gain 1 life.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, another target creature you control gains hexproof until the beginning of your next turn. Create a 0/3 wall artifact creature token with defender.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/299.jpg" num="235">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/294.jpg" num="235">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5280,7 +5195,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, ano
 			<name>Mr. Hellagur</name>
 			<text>First strike, lifelink
 Whenever another creature enters or leaves under your control, you gain 1 life and target opponent loses 1 life.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/300.jpg" num="238">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/295.jpg" num="238">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5297,7 +5212,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/301.jpg" num="314">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/296.jpg" num="308">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5312,7 +5227,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/302.jpg" num="317">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/297.jpg" num="311">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5327,7 +5242,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/303.jpg" num="320">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/298.jpg" num="314">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5342,7 +5257,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/304.jpg" num="322">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/299.jpg" num="316">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5357,7 +5272,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/305.jpg" num="324">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/300.jpg" num="321">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5372,7 +5287,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/306.jpg" num="312">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/301.jpg" num="309">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5387,7 +5302,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/307.jpg" num="315">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/302.jpg" num="312">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5402,7 +5317,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/308.jpg" num="318">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/303.jpg" num="315">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5417,7 +5332,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/309.jpg" num="321">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/304.jpg" num="317">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5432,7 +5347,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/310.jpg" num="325">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/305.jpg" num="319">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5447,7 +5362,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/311.jpg" num="313">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/306.jpg" num="307">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5462,7 +5377,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/312.jpg" num="316">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/307.jpg" num="310">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5477,7 +5392,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="319">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/308.jpg" num="313">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5492,7 +5407,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/314.jpg" num="323">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/309.jpg" num="318">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5507,7 +5422,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/315.jpg" num="326">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/310.jpg" num="320">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5527,7 +5442,7 @@ At the beginning of enchanted player&apos;s upkeep, choose one that hasn&apos;t 
 • Creatures enchanted player controls get -1/-1 until end of turn.
 • Enchanted player discards a card.
 • Sacrifice Contingency Contract.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/316.jpg" num="90">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/311.jpg" num="90">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5545,7 +5460,7 @@ At the beginning of enchanted player&apos;s upkeep, choose one that hasn&apos;t 
 			<text>Enchant player
 At the beginning of enchanted player&apos;s upkeep, each other player creates a black 1/1 Mercenary creature token then put a time counter on Annihilation Operation.
 At the beginning of enchanted player&apos;s end step, if Annihilation Operation has 5 or more time counters then sacrifice Annihilation Operation.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/317.jpg" num="128">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/312.jpg" num="128">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5562,7 +5477,7 @@ At the beginning of enchanted player&apos;s end step, if Annihilation Operation 
 			<name>Supply Operation</name>
 			<text>Whenever you attack with one or more creatures, create a Food token.
 {1}{G}, Sacrifice a Food token: Put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/318.jpg" num="199">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="199">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5579,7 +5494,7 @@ At the beginning of enchanted player&apos;s end step, if Annihilation Operation 
 			<name>Paradox Simulation</name>
 			<text>Enchant creature.
 Whenever enchanted creature deals combat damage to a player, draw a card, put a +1/+1 counter on enchanted creature then return this enchantment to your hand.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/319.jpg" num="67">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/314.jpg" num="67">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5596,7 +5511,7 @@ Whenever enchanted creature deals combat damage to a player, draw a card, put a 
 			<name>Vector Breakthrough</name>
 			<text>When Vector Breakthrough enters, exile target creature until Vector Breakthrough leaves the battlefield.
 If a creature you control was exiled with Vector Breakthrough, then creatures you control have +1/+1.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/320.jpg" num="39">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/315.jpg" num="39">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5612,7 +5527,7 @@ If a creature you control was exiled with Vector Breakthrough, then creatures yo
 		<card>
 			<name>Reunion Rally</name>
 			<text>Create two 1/1 red Rebel creature tokens with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/321.jpg" num="155">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/316.jpg" num="155">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5629,7 +5544,7 @@ If a creature you control was exiled with Vector Breakthrough, then creatures yo
 			<name>Out of Options</name>
 			<text>Target player discards two cards.
 Revolt — If a permanent you controlled left the battlefield this turn, that player loses two life.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/322.jpg" num="109">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/317.jpg" num="109">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5645,7 +5560,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Oripathy Outbreak</name>
 			<text>Each player sacrifices a creature, for each nontoken creature sacrificed this way, create a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/323.jpg" num="108">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/318.jpg" num="107">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5661,7 +5576,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Inspiring Call</name>
 			<text>Draw a card for each creature you control with a +1/+1 counter on it. Those creatures gain indestructible until end of turn.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/324.jpg" num="186">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/319.jpg" num="186">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5677,7 +5592,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Ice Nova</name>
 			<text>Tap and put two stun counters on target creature, then draw cards equal to the number of stun counters on that creature.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/325.jpg" num="57">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/320.jpg" num="56">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5693,7 +5608,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Inam Committee Chief</name>
 			<text>Sacrifice an artifact: Put a +1/+1 counter on target creature you control.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/326.jpg" num="58">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/321.jpg" num="58">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

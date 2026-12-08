@@ -1,4 +1,227 @@
-﻿VERSION 33 CHANGELOG
+﻿VERSION 34 CHANGELOG
+====================
+
+
+Sprouting Barrenland removed.
+Crumbling Barrenland removed.
+Burning Barrenland removed.
+Extracted Barrenland removed.
+Frozen Barrenland removed.
+
+Lungmen City-Plate
+
+Central Plate Skyline
+rules_text: Central Plate Skyline enters tapped.
+When Central Plate Skyline enters, you gain 1 life.
+{T}: Add {W} or {U} => [i]({T}: Add {W} or {U})[/i]
+Central Plate Skyline enters tapped.
+
+Sublayer Slum
+rules_text: Sublayer Slum enters tapped.
+When Sublayer Slum enters, you gain 1 life.
+{T}: Add {U} or {B} => [i]({T}: Add {U} or {B})[/i]
+Sublayer Slum enters tapped.
+
+Shattered Streets
+rules_text: Shattered Streets enters tapped.
+When Shattered Streets enters, you gain 1 life.
+{T}: Add {B} or {R} => [i]({T}: Add {B} or {R})[/i]
+Shattered Streets enters tapped.
+
+Jungle Scrapyard
+rules_text: Jungle Scrapyard enters tapped.
+When Jungle Scrapyard enters, you gain 1 life.
+{T}: Add {R} or {G} => [i]({T}: Add {R} or {G})[/i]
+Jungle Scrapyard enters tapped.
+
+Gladed Village
+rules_text: Gladed Village enters tapped.
+When Gladed Village enters, you gain 1 life.
+{T}: Add {G} or {W} => [i]({T}: Add {G} or {W})[/i]
+Gladed Village enters tapped.
+
+Hushed Settlement
+rules_text: Hushed Settlement enters tapped.
+When Hushed Settlement enters, you gain 1 life.
+{T}: Add {W} or {B} => [i]({T}: Add {W} or {B})[/i]
+Hushed Settlement enters tapped.
+
+Mossy Outpost
+rules_text: Mossy Outpost enters tapped.
+When Mossy Outpost enters, you gain 1 life.
+{T}: Add {B} or {G} => [i]({T}: Add {B} or {G})[/i]
+Mossy Outpost enters tapped.
+
+Alpine Stream
+rules_text: Alpine Stream enters tapped.
+When Alpine Stream enters, you gain 1 life.
+{T}: Add {G} or {U} => [i]({T}: Add {G} or {U})[/i]
+Alpine Stream enters tapped.
+
+Festive Shoreline
+rules_text: Festive Shoreline enters tapped.
+When Festive Shoreline enters, you gain 1 life.
+{T}: Add {U} or {R} => [i]({T}: Add {U} or {R})[/i]
+Festive Shoreline enters tapped.
+
+Hulking Ruin
+rules_text: Hulking Ruin enters tapped.
+When Hulking Ruin enters, you gain 1 life.
+{T}: Add {R} or {W} => [i]({T}: Add {R} or {W})[/i]
+Hulking Ruin enters tapped.
+
+Chernobog City-Plate
+
+Elite Operator Ace
+
+Shining, Confessor Exile
+
+Snowfield Rescue
+
+Warehouse Ambush
+
+Shadowless
+
+Hannya, Trusted Shield
+
+Necessary Solutions
+
+Elite Operator Squad
+
+Trust your Eyes
+
+Chernobog Sarcophagus
+
+Skill Aura
+
+Convolution
+
+Expanded Cognition
+
+Lavender's Fragrance
+
+Lungmen Shadow Guard
+
+Warfarin, Hematologist
+
+Mephisto, Reunion Captain
+
+Cruel Arts
+
+Cover the Damages
+
+Separated Hearts
+
+Mudrock Colossus
+
+Pompeii, Heart of Surging Flame
+
+Explosive Entrance
+
+Sarkaz Caster Leader
+
+The Obsidian Festival
+
+Flexible Camouflage
+
+Ceobe's Fungimist
+
+Faust, Phantom Sniper
+
+Spirited Messenger
+
+Search for Safety
+
+Way of the Tiacauh
+
+Inspiring Call
+
+Ursus Imperial Striker
+
+Raging Iron Fists
+
+Enciodes Silverash
+
+Lin Grey, Rat King
+
+Student of Kal'tsit
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Suzuran, Foxfire Child
+
+Mr. Lee, Lungmen Detective
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+
+Water of Life
+
+Foiled Fury
+
+Sword of the Present
+
+Vanguard's Standard
+
+Chi Xiao, Dragon-Slayer
+
+Cheers of Celebration
+
+Rescue from Stasis
+
+Mephisto, the Singer
+
+Anterior Vigilo
+
+The Birth of Tragedy
+
+Amiya, Idealistic Leader
+
+Roadblock
+
+Nian, Sui Fragment
+
+Roaring Flare
+
+Assembled Movement
+
+Memories of Better Days
+
+Tidal Elegy
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+Contingency Contract
+
+Annihilation Operation
+
+Supply Operation
+
+Paradox Simulation
+
+Vector Breakthrough
+
+Reunion Rally
+
+Out of Options
+
+Oripathy Outbreak
+
+Inspiring Call
+
+Ice Nova
+
+Inam Committee Chief
+
+
+VERSION 33 CHANGELOG
 ====================
 
 Extracted Barrenland added.
