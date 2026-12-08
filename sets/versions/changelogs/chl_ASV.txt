@@ -1,4 +1,55 @@
-﻿VERSION 32 CHANGELOG
+﻿VERSION 33 CHANGELOG
+====================
+
+Extracted Barrenland added.
+Frozen Barrenland added.
+
+Outback Barrenland removed.
+Primeval Barrenland removed.
+
+Central Plate Skyline
+
+Sublayer Slum
+
+Shattered Streets
+
+Jungle Scrapyard
+
+Gladed Village
+
+Hushed Settlement
+
+Mossy Outpost
+
+Alpine Stream
+
+Festive Shoreline
+
+Hulking Ruin
+
+Sprouting Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains, Island, or Forest card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains or Forest card, put it onto the battlefield tapped, then shuffle.
+
+Crumbling Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Plains, Island, or Swamp card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Island or Swamp card, put it onto the battlefield tapped, then shuffle.
+
+Burning Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Swamp, Mountain, or Forest card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Mountain or Forest card, put it onto the battlefield tapped, then shuffle.
+
+Explosive Entrance
+rules_text: Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order. => Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield. It gains haste until end of turn. Put the first revealed equipment card onto the battlefield, then attach it to that creature. Put the rest on the bottom of your library in a random order.
+
+Sarkaz Caster Leader
+pt: 4/5 => 4/3
+
+
+VERSION 32 CHANGELOG
 ====================
 
 Viral Videographer added.

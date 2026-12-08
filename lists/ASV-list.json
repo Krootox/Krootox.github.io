@@ -2458,7 +2458,7 @@
     },
     {
         "card_name": "Lungmen City-Plate",
-        "number": 302,
+        "number": 304,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2482,7 +2482,7 @@
     },
     {
         "card_name": "Overgrown City-Plate",
-        "number": 305,
+        "number": 306,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2529,7 +2529,7 @@
     },
     {
         "card_name": "Jungle Scrapyard",
-        "number": 301,
+        "number": 303,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2537,7 +2537,7 @@
     },
     {
         "card_name": "Gladed Village",
-        "number": 298,
+        "number": 300,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2560,7 +2560,7 @@
     },
     {
         "card_name": "Hushed Settlement",
-        "number": 300,
+        "number": 302,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2568,7 +2568,7 @@
     },
     {
         "card_name": "Festive Shoreline",
-        "number": 297,
+        "number": 298,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2576,7 +2576,7 @@
     },
     {
         "card_name": "Mossy Outpost",
-        "number": 303,
+        "number": 305,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2584,7 +2584,7 @@
     },
     {
         "card_name": "Hulking Ruin",
-        "number": 299,
+        "number": 301,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2630,16 +2630,24 @@
         "position": "233"
     },
     {
-        "card_name": "Outback Barrenland",
-        "number": 304,
+        "card_name": "Evolving Wilds",
+        "number": 296,
+        "shape": "normal",
+        "set": "ASV",
+        "rotated": false,
+        "position": "163"
+    },
+    {
+        "card_name": "Extracted Barrenland",
+        "number": 297,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
         "position": "235"
     },
     {
-        "card_name": "Primeval Barrenland",
-        "number": 306,
+        "card_name": "Frozen Barrenland",
+        "number": 299,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2652,14 +2660,6 @@
         "set": "ASV",
         "rotated": false,
         "position": "232"
-    },
-    {
-        "card_name": "Evolving Wilds",
-        "number": 296,
-        "shape": "normal",
-        "set": "ASV",
-        "rotated": false,
-        "position": "163"
     },
     {
         "card_name": "e"
@@ -2690,7 +2690,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 313,
+        "number": 314,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2722,7 +2722,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 326,
+        "number": 324,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2730,7 +2730,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 314,
+        "number": 312,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2762,7 +2762,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 324,
+        "number": 325,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2770,7 +2770,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 312,
+        "number": 313,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -2802,7 +2802,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 325,
+        "number": 326,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,

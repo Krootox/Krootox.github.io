@@ -2555,7 +2555,7 @@ Whenever enchanted land is tapped for mana, add {B}, {R}, or {G}.</text>
 {T}: Add {G}
 As long as you control six or more lands, Overgrown City-Plate has Crew 4.
 At the beginning of combat, if Overgrown City-Plate is a creature, then create two Food tokens.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/144.jpg" num="305">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/144.jpg" num="306">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2694,7 +2694,7 @@ At the beginning of combat, if Rogue City-Plate is a creature, target creature y
 {T}: Add {U}
 As long as you control six or more lands, Lungmen City-Plate has Crew 5.
 At the beginning of combat, if Lungmen City-Plate is a creature, then Scry 2.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/152.jpg" num="302">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/152.jpg" num="304">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2712,7 +2712,7 @@ At the beginning of combat, if Lungmen City-Plate is a creature, then Scry 2.</t
 			<text>Central Plate Skyline enters tapped.
 When Central Plate Skyline enters, you gain 1 life.
 {T}: Add {W} or {U}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/153.jpg" num="293">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/153.jpg" num="293">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2729,7 +2729,7 @@ When Central Plate Skyline enters, you gain 1 life.
 			<text>Sublayer Slum enters tapped.
 When Sublayer Slum enters, you gain 1 life.
 {T}: Add {U} or {B}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/154.jpg" num="310">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/154.jpg" num="310">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2746,7 +2746,7 @@ When Sublayer Slum enters, you gain 1 life.
 			<text>Shattered Streets enters tapped.
 When Shattered Streets enters, you gain 1 life.
 {T}: Add {B} or {R}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/155.jpg" num="308">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/155.jpg" num="308">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2763,7 +2763,7 @@ When Shattered Streets enters, you gain 1 life.
 			<text>Jungle Scrapyard enters tapped.
 When Jungle Scrapyard enters, you gain 1 life.
 {T}: Add {R} or {G}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/156.jpg" num="301">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/156.jpg" num="303">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2780,7 +2780,7 @@ When Jungle Scrapyard enters, you gain 1 life.
 			<text>Gladed Village enters tapped.
 When Gladed Village enters, you gain 1 life.
 {T}: Add {G} or {W}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/157.jpg" num="298">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/157.jpg" num="300">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2797,7 +2797,7 @@ When Gladed Village enters, you gain 1 life.
 			<text>Hushed Settlement enters tapped.
 When Hushed Settlement enters, you gain 1 life.
 {T}: Add {W} or {B}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/158.jpg" num="300">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/158.jpg" num="302">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2814,7 +2814,7 @@ When Hushed Settlement enters, you gain 1 life.
 			<text>Mossy Outpost enters tapped.
 When Mossy Outpost enters, you gain 1 life.
 {T}: Add {B} or {G}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/159.jpg" num="303">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/159.jpg" num="305">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2831,7 +2831,7 @@ When Mossy Outpost enters, you gain 1 life.
 			<text>Alpine Stream enters tapped.
 When Alpine Stream enters, you gain 1 life.
 {T}: Add {G} or {U}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/160.jpg" num="291">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/160.jpg" num="291">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2848,7 +2848,7 @@ When Alpine Stream enters, you gain 1 life.
 			<text>Festive Shoreline enters tapped.
 When Festive Shoreline enters, you gain 1 life.
 {T}: Add {U} or {R}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/161.jpg" num="297">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/161.jpg" num="298">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2865,7 +2865,7 @@ When Festive Shoreline enters, you gain 1 life.
 			<text>Hulking Ruin enters tapped.
 When Hulking Ruin enters, you gain 1 life.
 {T}: Add {R} or {W}</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/162.jpg" num="299">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/162.jpg" num="301">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4080,8 +4080,8 @@ Machina creatures you control have flying.
 		<card>
 			<name>Sprouting Barrenland</name>
 			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains, Island, or Forest card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/232.jpg" num="309">ASV</set>
+{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains or Forest card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/232.jpg" num="309">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4095,8 +4095,8 @@ Machina creatures you control have flying.
 		<card>
 			<name>Crumbling Barrenland</name>
 			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Plains, Island, or Swamp card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="295">ASV</set>
+{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Island or Swamp card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="295">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4110,8 +4110,8 @@ Machina creatures you control have flying.
 		<card>
 			<name>Burning Barrenland</name>
 			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Swamp, Mountain, or Forest card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="292">ASV</set>
+{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Mountain or Forest card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="292">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4123,10 +4123,10 @@ Machina creatures you control have flying.
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>Outback Barrenland</name>
+			<name>Extracted Barrenland</name>
 			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Outback Barrenland: Search your library for a Plains, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/235.jpg" num="304">ASV</set>
+{1}, {T}, Sacrifice Extracted Barrenland: Search your library for a Swamp or Mountain card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/235.jpg" num="297">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4138,10 +4138,10 @@ Machina creatures you control have flying.
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>Primeval Barrenland</name>
+			<name>Frozen Barrenland</name>
 			<text>{T}: Add {C}
-{1}, {T}, Sacrifice Primeval Barrenland: Search your library for a Island, Mountain, or Forest card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="306">ASV</set>
+{1}, {T}, Sacrifice Frozen Barrenland: Search your library for a Plains or Island card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="299">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4543,7 +4543,7 @@ Revolt — If another permanent left the battlefield under your control this tur
 		</card>
 		<card>
 			<name>Explosive Entrance</name>
-			<text>Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order.</text>
+			<text>Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield. It gains haste until end of turn. Put the first revealed equipment card onto the battlefield, then attach it to that creature. Put the rest on the bottom of your library in a random order.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/259.jpg" num="139">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4572,7 +4572,7 @@ If a source you control would deal damage to a permanent or player, it deals dou
 				<cmc>6</cmc>
 				<colors>WBR</colors>
 				<coloridentity>WBR</coloridentity>
-				<pt>4/5</pt>
+				<pt>4/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -5297,7 +5297,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/301.jpg" num="313">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/301.jpg" num="314">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5357,7 +5357,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/305.jpg" num="326">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/305.jpg" num="324">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5372,7 +5372,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/306.jpg" num="314">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/306.jpg" num="312">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5432,7 +5432,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/310.jpg" num="324">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/310.jpg" num="325">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5447,7 +5447,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/311.jpg" num="312">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/311.jpg" num="313">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5507,7 +5507,7 @@ Whenever another creature enters or leaves under your control, you gain 1 life a
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/315.jpg" num="325">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/315.jpg" num="326">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

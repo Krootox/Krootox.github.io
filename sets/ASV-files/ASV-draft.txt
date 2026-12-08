@@ -1445,7 +1445,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "305",
+			"collector_number": "306",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/144.jpg"
 			}
@@ -1525,14 +1525,14 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Artifact Land — Vehicle",
-			"collector_number": "302",
+			"collector_number": "304",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/152.jpg"
 			}
 		},
 		{
 			"name": "Central Plate Skyline",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Plains Island",
 			"collector_number": "293",
@@ -1542,7 +1542,7 @@
 		},
 		{
 			"name": "Sublayer Slum",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Island Swamp",
 			"collector_number": "310",
@@ -1552,7 +1552,7 @@
 		},
 		{
 			"name": "Shattered Streets",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Swamp Mountain",
 			"collector_number": "308",
@@ -1562,47 +1562,47 @@
 		},
 		{
 			"name": "Jungle Scrapyard",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Mountain Forest",
-			"collector_number": "301",
+			"collector_number": "303",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/156.jpg"
 			}
 		},
 		{
 			"name": "Gladed Village",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Forest Plains",
-			"collector_number": "298",
+			"collector_number": "300",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/157.jpg"
 			}
 		},
 		{
 			"name": "Hushed Settlement",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Plains Swamp",
-			"collector_number": "300",
+			"collector_number": "302",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/158.jpg"
 			}
 		},
 		{
 			"name": "Mossy Outpost",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Swamp Forest",
-			"collector_number": "303",
+			"collector_number": "305",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/159.jpg"
 			}
 		},
 		{
 			"name": "Alpine Stream",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Forest Island",
 			"collector_number": "291",
@@ -1612,20 +1612,20 @@
 		},
 		{
 			"name": "Festive Shoreline",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Island Mountain",
-			"collector_number": "297",
+			"collector_number": "298",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/161.jpg"
 			}
 		},
 		{
 			"name": "Hulking Ruin",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land — Mountain Plains",
-			"collector_number": "299",
+			"collector_number": "301",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/162.jpg"
 			}
@@ -2322,7 +2322,7 @@
 		},
 		{
 			"name": "Sprouting Barrenland",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "309",
@@ -2332,7 +2332,7 @@
 		},
 		{
 			"name": "Crumbling Barrenland",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "295",
@@ -2342,7 +2342,7 @@
 		},
 		{
 			"name": "Burning Barrenland",
-			"rarity": "uncommon",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "292",
@@ -2351,21 +2351,21 @@
 			}
 		},
 		{
-			"name": "Outback Barrenland",
-			"rarity": "uncommon",
+			"name": "Extracted Barrenland",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "304",
+			"collector_number": "297",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/235.jpg"
 			}
 		},
 		{
-			"name": "Primeval Barrenland",
-			"rarity": "uncommon",
+			"name": "Frozen Barrenland",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "306",
+			"collector_number": "299",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/236.jpg"
 			}
@@ -3012,7 +3012,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "313",
+			"collector_number": "314",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/301.jpg"
 			}
@@ -3052,7 +3052,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "326",
+			"collector_number": "324",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/305.jpg"
 			}
@@ -3062,7 +3062,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "314",
+			"collector_number": "312",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/306.jpg"
 			}
@@ -3102,7 +3102,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "324",
+			"collector_number": "325",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/310.jpg"
 			}
@@ -3112,7 +3112,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "312",
+			"collector_number": "313",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/311.jpg"
 			}
@@ -3152,7 +3152,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "325",
+			"collector_number": "326",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/315.jpg"
 			}
@@ -3390,6 +3390,16 @@
 	4 Guerilla Shieldguard
 	4 Committee Salvage
 	4 Spear of Ruination
+	4 Central Plate Skyline
+	4 Sublayer Slum
+	4 Shattered Streets
+	4 Jungle Scrapyard
+	4 Gladed Village
+	4 Hushed Settlement
+	4 Mossy Outpost
+	4 Alpine Stream
+	4 Festive Shoreline
+	4 Hulking Ruin
 	4 Steel City Escort
 	4 Hired Crossbow
 	4 Caladon Mounted Police
@@ -3454,11 +3464,6 @@
 	4 Hot Water Kettle
 	4 Infection Monitor Band
 	4 Mobile Tactical Hangar
-	4 Sprouting Barrenland
-	4 Crumbling Barrenland
-	4 Burning Barrenland
-	4 Outback Barrenland
-	4 Primeval Barrenland
 	4 Flexible Camouflage
 	4 Water of Life
 	4 Oripathy Outbreak
@@ -3569,18 +3574,13 @@
 	8 Surveyor Drone
 	8 Caster's Wand
 	8 Rusty Hammer
-	8 Central Plate Skyline
-	8 Sublayer Slum
-	8 Shattered Streets
-	8 Jungle Scrapyard
-	8 Gladed Village
-	8 Hushed Settlement
-	8 Mossy Outpost
-	8 Alpine Stream
-	8 Festive Shoreline
-	8 Hulking Ruin
 	8 Evolving Wilds
 	8 Rewinding Breeze
+	8 Sprouting Barrenland
+	8 Crumbling Barrenland
+	8 Burning Barrenland
+	8 Extracted Barrenland
+	8 Frozen Barrenland
 	8 Reunion Rally
 	8 Out of Options
 [common | masterpiece(1)]
@@ -3688,18 +3688,13 @@
 	8 Surveyor Drone
 	8 Caster's Wand
 	8 Rusty Hammer
-	8 Central Plate Skyline
-	8 Sublayer Slum
-	8 Shattered Streets
-	8 Jungle Scrapyard
-	8 Gladed Village
-	8 Hushed Settlement
-	8 Mossy Outpost
-	8 Alpine Stream
-	8 Festive Shoreline
-	8 Hulking Ruin
 	8 Evolving Wilds
 	8 Rewinding Breeze
+	8 Sprouting Barrenland
+	8 Crumbling Barrenland
+	8 Burning Barrenland
+	8 Extracted Barrenland
+	8 Frozen Barrenland
 	8 Reunion Rally
 	8 Out of Options
 [foil(1)]
@@ -3856,16 +3851,16 @@
 	12 Rusty Hammer
 	2 Rogue City-Plate
 	2 Lungmen City-Plate
-	12 Central Plate Skyline
-	12 Sublayer Slum
-	12 Shattered Streets
-	12 Jungle Scrapyard
-	12 Gladed Village
-	12 Hushed Settlement
-	12 Mossy Outpost
-	12 Alpine Stream
-	12 Festive Shoreline
-	12 Hulking Ruin
+	6 Central Plate Skyline
+	6 Sublayer Slum
+	6 Shattered Streets
+	6 Jungle Scrapyard
+	6 Gladed Village
+	6 Hushed Settlement
+	6 Mossy Outpost
+	6 Alpine Stream
+	6 Festive Shoreline
+	6 Hulking Ruin
 	12 Evolving Wilds
 	6 Steel City Escort
 	6 Hired Crossbow
@@ -3935,11 +3930,11 @@
 	6 Hot Water Kettle
 	6 Infection Monitor Band
 	6 Mobile Tactical Hangar
-	6 Sprouting Barrenland
-	6 Crumbling Barrenland
-	6 Burning Barrenland
-	6 Outback Barrenland
-	6 Primeval Barrenland
+	12 Sprouting Barrenland
+	12 Crumbling Barrenland
+	12 Burning Barrenland
+	12 Extracted Barrenland
+	12 Frozen Barrenland
 	2 Elite Operator Ace
 	2 Shining, Confessor Exile
 	2 Snowfield Rescue
@@ -4168,16 +4163,16 @@
 	6 Rusty Hammer
 	7 Rogue City-Plate
 	7 Lungmen City-Plate
-	6 Central Plate Skyline
-	6 Sublayer Slum
-	6 Shattered Streets
-	6 Jungle Scrapyard
-	6 Gladed Village
-	6 Hushed Settlement
-	6 Mossy Outpost
-	6 Alpine Stream
-	6 Festive Shoreline
-	6 Hulking Ruin
+	15 Central Plate Skyline
+	15 Sublayer Slum
+	15 Shattered Streets
+	15 Jungle Scrapyard
+	15 Gladed Village
+	15 Hushed Settlement
+	15 Mossy Outpost
+	15 Alpine Stream
+	15 Festive Shoreline
+	15 Hulking Ruin
 	6 Evolving Wilds
 	15 Steel City Escort
 	15 Hired Crossbow
@@ -4247,11 +4242,11 @@
 	15 Hot Water Kettle
 	15 Infection Monitor Band
 	15 Mobile Tactical Hangar
-	15 Sprouting Barrenland
-	15 Crumbling Barrenland
-	15 Burning Barrenland
-	15 Outback Barrenland
-	15 Primeval Barrenland
+	6 Sprouting Barrenland
+	6 Crumbling Barrenland
+	6 Burning Barrenland
+	6 Extracted Barrenland
+	6 Frozen Barrenland
 	7 Elite Operator Ace
 	7 Shining, Confessor Exile
 	7 Snowfield Rescue
