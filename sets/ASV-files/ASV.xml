@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-07</releasedate>
+			<releasedate>2026-12-09</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -320,15 +320,15 @@ When Sarkaz Bladeweaver enters, create two Originium tokens. (It&apos;s an artif
 		<card>
 			<name>Sarkaz Centurion</name>
 			<text>Menace, deathtouch
-When Sarkaz Centurion enters, create three Originium tokens, then up to two target creatures get -X/-X until end of turn where X is the number of Originium tokens you control.</text>
+When Sarkaz Centurion enters, create three Originium tokens, then up to one target creature gets -X/-X until end of turn where X is the number of Originium tokens you control.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/17.jpg" num="122">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Demon Mercenary</type>
 				<maintype>Creature</maintype>
-				<manacost>2BBB</manacost>
-				<cmc>5</cmc>
+				<manacost>2BBBB</manacost>
+				<cmc>6</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 				<pt>4/4</pt>
@@ -392,10 +392,9 @@ When Texas, Taciturn Messenger enters, tap up to two target creatures then put a
 		</card>
 		<card>
 			<name>Penguin Protector</name>
-			<text>Vigilance
-Penguin Protector enters with a shield counter on it. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
-Whenever another Mercenary enters under your control, put a shield counter on Penguin Protector.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/21.jpg" num="23">ASV</set>
+			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/21.jpg" num="24">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -413,7 +412,7 @@ Whenever another Mercenary enters under your control, put a shield counter on Pe
 			<name>Penguin Logistics Idol</name>
 			<text>Whenever another creature enters under your control, you gain 1 life.
 Whenever you gain life, Mercenaries you control get +1/+1 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/22.jpg" num="22">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/22.jpg" num="23">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -629,10 +628,9 @@ Whenever an artifact enters under your control, you may Scry 1.</text>
 		</card>
 		<card>
 			<name>Serviceman Hoshiguma</name>
-			<text>Vigilance
-Whenever an equipment enters, you may attach it to a creature you control.
+			<text>Whenever an Equipment you control enters, you may attach it to target creature you control.
 Equipped creatures you control have vigilance.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/34.jpg" num="28">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/34.jpg" num="29">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -973,9 +971,9 @@ Whenever Knight of the Followers attacks, you gain 1 life.</text>
 		<card>
 			<name>Chernobog Catastrophe</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — Create two 1/1 red Rebel creature tokens with &quot;When this creature dies, it deals 1 damage to any target.&quot;
-II — Each opponent loses life equal to the number of creatures they control.
-III — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.</text>
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with &quot;When this creature dies, it deals 1 damage to any target.&quot;</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/53.jpg" num="88">ASV</set>
 			<prop>
 				<layout>saga</layout>
@@ -1103,7 +1101,7 @@ At the beginning of each end step, Sarkaz Grudgebearer deals X damage to target 
 			<name>Reserve Operator Squad</name>
 			<text>Reach
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a +1/+1 counter on this creature.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/60.jpg" num="25">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/60.jpg" num="26">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1173,7 +1171,7 @@ When Agency Bodyguard enters, return a creature you control to its owner&apos;s 
 		<card>
 			<name>Surly Finchef</name>
 			<text>Lifelink</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/64.jpg" num="34">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/64.jpg" num="35">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1262,7 +1260,7 @@ Blacksteel Trainee gets +1/+1 and gains first strike so long as it&apos;s equipp
 		<card>
 			<name>Medic Operator</name>
 			<text>Whenever another creature enters under your control, you gain 1 life. If that creature is an ally, then you gain 2 life instead.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/69.jpg" num="20">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/69.jpg" num="21">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1476,16 +1474,17 @@ Equip {2}</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Swift Response</name>
-			<text>Destroy target tapped creature.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/81.jpg" num="35">ASV</set>
+			<name>Lungmen Response</name>
+			<text>Sneak {W} (You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
+Destroy target tapped creature.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/81.jpg" num="19">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>1W</manacost>
-				<cmc>2</cmc>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -1494,7 +1493,7 @@ Equip {2}</text>
 		<card>
 			<name>Material Recombination</name>
 			<text>Destroy target artifact or enchantment. It&apos;s controller creates a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/82.jpg" num="19">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/82.jpg" num="20">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1593,7 +1592,7 @@ Draw a card.</text>
 		<card>
 			<name>Scout Operator</name>
 			<text>When Scout Operator enters, draw a card.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/88.jpg" num="27">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/88.jpg" num="28">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2622,7 +2621,7 @@ When Surveyor Drone enters, search your library for a basic land card, put that 
 			<text>Wolumonde City enters tapped.
 {T}: Add {W}
 As long as you control six or more lands, Wolumonde City has Crew 5.
-At the beginning of combat, if Wolumonde City is a creature, then create a black 1/1 Mercenary creature token.</text>
+At the beginning of combat, if Wolumonde City is a creature, then create a 2/2 white Mercenary Ally creature token.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/148.jpg" num="306">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -2632,7 +2631,7 @@ At the beginning of combat, if Wolumonde City is a creature, then create a black
 				<manacost></manacost>
 				<cmc>0</cmc>
 				<coloridentity>W</coloridentity>
-				<pt>8/8</pt>
+				<pt>6/6</pt>
 			</prop>
 			<tablerow>0</tablerow>
 		</card>
@@ -2884,7 +2883,7 @@ Hulking Ruin enters tapped.</text>
 		<card>
 			<name>Steel City Escort</name>
 			<text>Whenever you gain life, target creature you control gains your choice of vigilance, first strike, or flying until end of turn.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/164.jpg" num="33">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/164.jpg" num="34">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2955,7 +2954,7 @@ Martial Arts Star gets +2/+0 for each Equipment attached to it.</text>
 		<card>
 			<name>Patriot&apos;s End</name>
 			<text>Destroy target creature with power 4 or greater, you gain 2 life.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/168.jpg" num="21">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/168.jpg" num="22">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2989,7 +2988,7 @@ Creatures you control gain vigilance and get +1/+1 until end of turn.</text>
 			<name>Rhodes Island Custody</name>
 			<text>This spells costs {1} less for each ally you control.
 When Rhodes Island Custody enters, exile target non-land permanent until Rhodes Island Custody leaves the battlefield.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/170.jpg" num="26">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/170.jpg" num="27">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3022,10 +3021,10 @@ When Rhodes Island Custody enters, exile target non-land permanent until Rhodes 
 		</card>
 		<card>
 			<name>Skyranger&apos;s Jetpack</name>
-			<text>Recruitment — When Skyranger&apos;s Jetpack enters, create a 2/2 white Ally creature token and attach this equipment to it.
+			<text>Recruitment — When Skyranger&apos;s Jetpack enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Whenever equipped creature attacks it gains first strike and flying until end of turn.
 Equip {2}</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/172.jpg" num="31">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/172.jpg" num="32">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3340,7 +3339,7 @@ Each player discards a card, then you make an Originium token for each land card
 		</card>
 		<card>
 			<name>Woven Shadow</name>
-			<text>This spell costs {2} less to cast if you control a mercenary.
+			<text>Sneak {1}{B}{B} (You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 Destroy target creature.
 Draw a card.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/190.jpg" num="127">ASV</set>
@@ -3724,7 +3723,8 @@ When Woodland Hunter enters, destroy target artifact or enchantment.</text>
 		</card>
 		<card>
 			<name>Campfire Festival</name>
-			<text>Whenever a nontoken creature enters under your control, you gain 1 life. If that creature enters with 4 or more power, also create a Food token.</text>
+			<text>Whenever a nontoken creature enters under your control, you gain 1 life.
+Whenever you gain life, target creature you control gets +X/+X until end of turn where X is the amount of life you gained.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/212.jpg" num="176">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3740,7 +3740,8 @@ When Woodland Hunter enters, destroy target artifact or enchantment.</text>
 		</card>
 		<card>
 			<name>Vanguard Operator</name>
-			<text>Equipped creatures you control have first strike.</text>
+			<text>Flash
+You may cast Equipment spells as though they had flash.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/213.jpg" num="38">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3840,7 +3841,7 @@ Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters
 				<cmc>3</cmc>
 				<colors>BR</colors>
 				<coloridentity>BR</coloridentity>
-				<pt>2/1</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -3978,7 +3979,7 @@ At the beginning of combat, if Chernobog City-Plate is a creature, then create a
 				<manacost></manacost>
 				<cmc>0</cmc>
 				<coloridentity>B</coloridentity>
-				<pt>8/8</pt>
+				<pt>7/7</pt>
 			</prop>
 			<tablerow>0</tablerow>
 		</card>
@@ -4090,7 +4091,7 @@ Remove an indestructible counter from Elite Operator Ace: Other creatures you co
 			<text>Lifelink
 Other ally creatures you control have lifelink.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a shield counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="30">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/233.jpg" num="31">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4110,7 +4111,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 • Destroy target attacking creature.
 • Return target creature you control to its owner&apos;s hand.
 • You gain 3 life.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="32">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/234.jpg" num="33">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4142,7 +4143,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		<card>
 			<name>Shadowless</name>
 			<text>Tap and put two stun counters on each creature you don&apos;t control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="29">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/236.jpg" num="30">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4302,7 +4303,7 @@ Draw a card.</text>
 		<card>
 			<name>Lavender&apos;s Fragrance</name>
 			<text>If you would gain life, you gain twice that much life instead.
-{2}{G}{W}: Create a white 2/2 ally creature token with a lifelink counter.</text>
+If you have 10 or more life than your starting life total, creatures you control get +2/+2.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/245.jpg" num="233">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4373,7 +4374,7 @@ Skill Activation — Whenever you cast a spell of mana value 4 or greater, you m
 		</card>
 		<card>
 			<name>Cruel Arts</name>
-			<text>Whenever a creature dies, create an Originium token.
+			<text>Whenever a creature you control dies, create an Originium token.
 {1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/249.jpg" num="92">ASV</set>
 			<prop>
@@ -4495,7 +4496,7 @@ If a source you control would deal damage to a permanent or player, it deals dou
 			<name>The Obsidian Festival</name>
 			<text>At the beginning of your upkeep, choose one that hasn&apos;t been chosen — 
 • Create two Originium tokens.
-• Create a black 1/1 mercenary creature token and put three +1/+1 counters on it.
+• Create a 2/2 white Mercenary Ally creature token and put two +1/+1 counters on it.
 • Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
 • Sacrifice The Obsidian Festival</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/256.jpg" num="228">ASV</set>
@@ -4963,7 +4964,7 @@ Creatures you control gain hexproof, vigilance and indestructible until end of t
 		<card>
 			<name>Rescue from Stasis</name>
 			<text>Return target creature card from your graveyard or exile to the battlefield tapped.</text>
-			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/282.jpg" num="24">ASV</set>
+			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/282.jpg" num="25">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

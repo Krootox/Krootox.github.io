@@ -1,4 +1,109 @@
-﻿VERSION 34 CHANGELOG
+﻿VERSION 35 CHANGELOG
+====================
+
+Lungmen Response added.
+
+Swift Response removed.
+
+Sarkaz Centurion
+cost: {2}{B}{B}{B} => {2}{B}{B}{B}{B}
+rules_text: Menace, deathtouch
+When Sarkaz Centurion enters, create three Originium tokens, then up to two target creatures get -X/-X until end of turn where X is the number of Originium tokens you control. => Menace, deathtouch
+When Sarkaz Centurion enters, create three Originium tokens, then up to one target creature gets -X/-X until end of turn where X is the number of Originium tokens you control.
+
+Penguin Protector
+rules_text: Vigilance
+Penguin Protector enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever another Mercenary enters under your control, put a shield counter on Penguin Protector. => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Serviceman Hoshiguma
+rules_text: Vigilance
+Whenever an equipment enters, you may attach it to a creature you control.
+Equipped creatures you control have vigilance. => Whenever an Equipment you control enters, you may attach it to target creature you control.
+Equipped creatures you control have vigilance.
+
+Chernobog Catastrophe
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+II — Each opponent loses life equal to the number of creatures they control.
+III — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+II — Each opponent loses life equal to the number of creatures they control.
+III — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+
+Wolumonde City
+rules_text: Wolumonde City enters tapped.
+{T}: Add {W}
+As long as you control six or more lands, Wolumonde City has Crew 5.
+At the beginning of combat, if Wolumonde City is a creature, then create a black 1/1 Mercenary creature token. => Wolumonde City enters tapped.
+{T}: Add {W}
+As long as you control six or more lands, Wolumonde City has Crew 5.
+At the beginning of combat, if Wolumonde City is a creature, then create a 2/2 white Mercenary Ally creature token.
+pt: 8/8 => 6/6
+
+Skyranger's Jetpack
+rules_text: [i]Recruitment[/i] — When Skyranger's Jetpack enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Whenever equipped creature attacks it gains first strike and flying until end of turn.
+Equip {2} => [i]Recruitment[/i] — When Skyranger's Jetpack enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Whenever equipped creature attacks it gains first strike and flying until end of turn.
+Equip {2}
+
+Reunion Senior Caster
+
+Woven Shadow
+rules_text: This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card.
+
+Stinging Shock
+
+Campfire Festival
+rules_text: Whenever a nontoken creature enters under your control, you gain 1 life. If that creature enters with 4 or more power, also create a Food token. => Whenever a nontoken creature enters under your control, you gain 1 life.
+Whenever you gain life, target creature you control gets +X/+X until end of turn where X is the amount of life you gained.
+
+Vanguard Operator
+rules_text: Equipped creatures you control have first strike. => Flash
+You may cast Equipment spells as though they had flash.
+
+Hateful Avenger
+pt: 2/1 => 2/2
+
+Chernobog City-Plate
+pt: 8/8 => 7/7
+
+Lavender's Fragrance
+rules_text: If you would gain life, you gain twice that much life instead.
+{2}{G}{W}: Create a white 2/2 ally creature token with a lifelink counter. => If you would gain life, you gain twice that much life instead.
+If you have 10 or more life than your starting life total, creatures you control get +2/+2.
+
+Cruel Arts
+rules_text: Whenever a creature dies, create an Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn. => Whenever a creature you control dies, create an Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn.
+
+The Obsidian Festival
+rules_text: At the beginning of your upkeep, choose one that hasn't been chosen — 
+• Create two Originium tokens.
+• Create a black 1/1 mercenary creature token and put three +1/+1 counters on it.
+• Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
+• Sacrifice The Obsidian Festival => At the beginning of your upkeep, choose one that hasn't been chosen — 
+• Create two Originium tokens.
+• Create a 2/2 white Mercenary Ally creature token and put two +1/+1 counters on it.
+• Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
+• Sacrifice The Obsidian Festival
+
+
+VERSION 34 CHANGELOG
 ====================
 
 
