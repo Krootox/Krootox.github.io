@@ -1,4 +1,44 @@
-﻿VERSION 35 CHANGELOG
+﻿VERSION 36 CHANGELOG
+====================
+
+Protective Gear added.
+Swift Response added.
+
+Infected Patrolman removed.
+Lungmen Response removed.
+
+Material Recombination
+cost: {1}{W} => {W}
+
+Inam Committee Chief
+pt: 2/2 => 1/1
+
+Vacationing Mercenary
+rules_text: First strike
+Whenever a creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+{1}{W}: Return target creature you control to its owner's hand. Use this ability only as a sorcery. => Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+When Vacationing Mercenary enters, you may return target creature you control to your hand.
+
+Woven Shadow
+rules_text: Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card. => This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card.
+
+Instructor's Whip
+rules_text: Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn”
+Equip {2} => Equipped creature gets +1/+1 and has “Whenever this creature attacks, target creature you control with lesser power gets +1/+1 until end of turn”
+Equip {3}
+
+Delivery Buggy
+cost: {4} => {3}
+
+Inam Committee Chief
+pt: 2/2 => 1/1
+
+
+VERSION 35 CHANGELOG
 ====================
 
 Lungmen Response added.
