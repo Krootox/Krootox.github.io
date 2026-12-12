@@ -162,7 +162,9 @@ if (export_as == "export-cod") {
 if (export_as != "clipboard") {
     let downloadableLink = document.createElement('a');
     downloadableLink.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(deck_text));
-    downloadableLink.download = deck_name + ("." + export_as.split("-")[1]);
+    let export_type = export_as.split("-")[1];
+    if(export_type == "tts") { export_type = "json"; }
+    downloadableLink.download = deck_name + ("." + export_type);
     document.body.appendChild(downloadableLink);
     downloadableLink.click();
     document.body.removeChild(downloadableLink);
