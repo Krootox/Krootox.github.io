@@ -1,4 +1,21 @@
-﻿VERSION 36 CHANGELOG
+﻿VERSION 37 CHANGELOG
+====================
+
+Lungmen Response added.
+
+Swift Response removed.
+
+Certainty in Cinders
+
+Woven Shadow
+rules_text: This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card.
+
+
+VERSION 36 CHANGELOG
 ====================
 
 Protective Gear added.

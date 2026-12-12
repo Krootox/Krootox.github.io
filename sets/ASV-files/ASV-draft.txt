@@ -215,7 +215,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Ox Mercenary",
-			"collector_number": "22",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/21.jpg"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{W}",
 			"type": "Creature — Cat Bard Mercenary",
-			"collector_number": "21",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/22.jpg"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Legendary Creature — Ogre Soldier",
-			"collector_number": "28",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/34.jpg"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Warrior Wizard Ally",
-			"collector_number": "25",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/60.jpg"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Bear Citizen",
-			"collector_number": "34",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/64.jpg"
 			}
@@ -665,7 +665,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "23",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/66.jpg"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Fox Cleric Ally",
-			"collector_number": "19",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/69.jpg"
 			}
@@ -811,11 +811,11 @@
 			}
 		},
 		{
-			"name": "Swift Response",
+			"name": "Lungmen Response",
 			"rarity": "common",
-			"mana_cost": "{1}{W}",
+			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "35",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/81.jpg"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Sorcery",
-			"collector_number": "18",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/82.jpg"
 			}
@@ -885,7 +885,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Demon Scout Ally",
-			"collector_number": "27",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/88.jpg"
 			}
@@ -1645,7 +1645,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Creature — Rabbit Ranger Ally",
-			"collector_number": "33",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/164.jpg"
 			}
@@ -1685,7 +1685,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "20",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/168.jpg"
 			}
@@ -1705,7 +1705,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Enchantment",
-			"collector_number": "26",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/170.jpg"
 			}
@@ -1725,7 +1725,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "31",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/172.jpg"
 			}
@@ -2335,7 +2335,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Legendary Creature — Demon Cleric Ally",
-			"collector_number": "30",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/233.jpg"
 			}
@@ -2345,7 +2345,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "32",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/234.jpg"
 			}
@@ -2365,7 +2365,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "29",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/236.jpg"
 			}
@@ -2825,7 +2825,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Instant",
-			"collector_number": "24",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/282.jpg"
 			}
@@ -3448,7 +3448,7 @@
 	8 Lungmen Pickpocket
 	8 S.W.E.E.P. Scavenger
 	8 Hookmaster's Tools
-	8 Swift Response
+	8 Lungmen Response
 	8 Material Recombination
 	8 Swift Strike
 	8 Expedited Delivery
@@ -3567,7 +3567,7 @@
 	8 Lungmen Pickpocket
 	8 S.W.E.E.P. Scavenger
 	8 Hookmaster's Tools
-	8 Swift Response
+	8 Lungmen Response
 	8 Material Recombination
 	8 Swift Strike
 	8 Expedited Delivery
@@ -3729,7 +3729,7 @@
 	2 Surtr, Twilight Blade
 	2 Elite Operator Rosmontis
 	12 Hookmaster's Tools
-	12 Swift Response
+	12 Lungmen Response
 	12 Material Recombination
 	12 Swift Strike
 	12 Expedited Delivery
@@ -4036,7 +4036,7 @@
 	7 Surtr, Twilight Blade
 	7 Elite Operator Rosmontis
 	6 Hookmaster's Tools
-	6 Swift Response
+	6 Lungmen Response
 	6 Material Recombination
 	6 Swift Strike
 	6 Expedited Delivery
