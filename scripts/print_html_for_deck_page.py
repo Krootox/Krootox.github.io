@@ -346,6 +346,7 @@ def generateHTML(codes):
 							<option value="export-dek">Export .dek</option>
 							<option value="export-txt">Export .txt</option>
 							<option value="export-cod">Export .cod</option>
+							<option value="export-tts">Export for TTS</option>
 						</select>
 					</div>
 				</div>
@@ -586,7 +587,6 @@ def generateHTML(codes):
 		}
 
 		async function exportFile(export_as) {
-			let deck_text = "";
 			let deck_name = currentDeck.name || "Untitled Deck";
 
 			if (export_as == "deck-image") {
@@ -660,51 +660,35 @@ def generateHTML(codes):
 				return;
 			}
 
-			let export_cod = (export_as == "export-cod");
-
-			if (export_cod) {
-				deck_text += `<?xml version="1.0" encoding="UTF-8"?>\\n<cockatrice_deck version="1">\\n\\t<deckname>${deck_name}</deckname>\\n\\t<zone name="main">\\n`;
-			}
-
 			const mainCards = lookupCards(currentDeck.main);
-			for (const card of mainCards) {
-				if (export_cod) {
-					deck_text += `\\t\\t<card number="${card.count}" name="${card.stats.card_name}"/>\\n`;
-				} else {
-					deck_text += `${card.count} ${export_as == "export-dek" ? JSON.stringify(card.stats) : card.stats.card_name}\\n`;
-				}
-			}
-
 			const sideCards = lookupCards(currentDeck.side);
-			if (sideCards.length > 0) {
-				if (export_cod) {
-					deck_text += `\\t</zone>\\n\\t<zone name="side">\\n`;
-				} else {
-					deck_text += "sideboard\\n";
-				}
-				for (const card of sideCards) {
-					if (export_cod) {
-						deck_text += `\\t\\t<card number="${card.count}" name="${card.stats.card_name}"/>\\n`;
-					} else {
-						deck_text += `${card.count} ${export_as == "export-dek" ? JSON.stringify(card.stats) : card.stats.card_name}\\n`;
-					}
-				}
-			}
 
-			if (export_cod) {
-				deck_text += "\\t</zone>\\n</cockatrice_deck>";
+			let export_object = {
+				deck_name: deck_name,
+				maindeck: Array.from(
+					mainCards.map((e) => {
+						return {
+							count: e.count,
+							stats: e.stats
+						};
+					})
+				),
+				sideboard:  Array.from(
+					sideCards.map((e) => {
+						return {
+							count: e.count,
+							stats: e.stats
+						};
+					})
+				),
 			}
+'''
 
-			if (export_as != "clipboard") {
-				let downloadableLink = document.createElement('a');
-				downloadableLink.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(deck_text));
-				downloadableLink.download = deck_name + ("." + export_as.split("-")[1]);
-				document.body.appendChild(downloadableLink);
-				downloadableLink.click();
-				document.body.removeChild(downloadableLink);
-			} else {
-				navigator.clipboard.writeText(deck_text);
-			}
+	with open(os.path.join('scripts', 'snippets', 'export-function.js'), encoding='utf-8-sig') as f:
+		snippet = f.read()
+		html_content += snippet
+
+	html_content += '''
 
 			document.getElementById("export-menu").value = "default";
 		}

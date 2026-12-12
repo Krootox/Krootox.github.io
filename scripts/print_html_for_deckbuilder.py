@@ -776,6 +776,7 @@ def generateHTML(codes):
 					<option value="export-dek">Export .dek</option>
 					<option value="export-txt">Export .txt</option>
 					<option value="export-cod">Export .cod</option>
+					<option value="export-tts">Export for TTS</option>
 					<option disabled>─── ADMIN ───</option>
 					<option value="admin" id="admin-toggle-option">Admin mode</option>
 					<option value="load-db" class="admin-only hidden">Load from database</option>
@@ -2254,13 +2255,7 @@ def generateHTML(codes):
 		}
 
 		async function exportFile(export_as) {
-			let deck_text = "";
 			let deck_name = document.getElementById("deck-name").value;
-			let export_cod = (export_as == "export-cod");
-
-			if (export_cod) {
-				deck_text += `<?xml version="1.0" encoding="UTF-8"?>\\n<cockatrice_deck version="1">\\n\\t<deckname>${deck_name}</deckname>\\n\\t<zone name="main">\\n`;
-			}
 
 			let map = new Map([]);
 			for (const card of deck)
@@ -2274,58 +2269,46 @@ def generateHTML(codes):
 					map.set(card, 1);
 				}
 			}
-			for (const card_map of Array.from(map.keys()))
+
+			let mapSideboard = new Map([]);
+			for (const card of sideboard)
 			{
-				let card_number = map.get(card_map);
-				if (export_cod) {
-					deck_text += `\\t\\t<card number="${card_number}" name="${JSON.parse(card_map).card_name}"/>\\n`;
-					continue; // continue instead of writing else
-				}
-				deck_text += card_number + " " + (export_as == "export-dek" ? card_map : JSON.parse(card_map).card_name + "\\n");
-			}
-			if (sideboard.length != 0)
-			{
-				deck_text += export_cod ? '\\t</zone>\\n\\t<zone name="side">\\n' : "sideboard\\n";
-				map = new Map([]);
-				for (const card of sideboard)
+				if (mapSideboard.has(card))
 				{
-					if (map.has(card))
-					{
-						map.set(card, map.get(card) + 1);
-					}
-					else
-					{
-						map.set(card, 1);
-					}
+					mapSideboard.set(card, mapSideboard.get(card) + 1);
 				}
-				for (const card_map of Array.from(map.keys()))
+				else
 				{
-					let card_number = map.get(card_map);
-					if (export_cod) {
-						deck_text += `\\t\\t<card number="${card_number}" name="${JSON.parse(card_map).card_name}"/>\\n`;
-						continue; // continue instead of writing else
-					}
-					deck_text += card_number + " " + (export_as == "export-dek" ? card_map : JSON.parse(card_map).card_name + "\\n");
+					mapSideboard.set(card, 1);
 				}
 			}
 
-			if (export_cod) {
-				deck_text += "\\t</zone>\\n</cockatrice_deck>";
+			let export_object = {
+				deck_name: deck_name,
+				maindeck: Array.from(
+					map.entries().map((e) => {
+						return {
+							count: e[1],
+							stats: JSON.parse(e[0])
+						};
+					})
+				),
+				sideboard: Array.from(
+					mapSideboard.entries().map((e) => {
+						return {
+							count: e[1],
+							stats: JSON.parse(e[0])
+						};
+					})
+				)
 			}
+'''
 
-			if (export_as != "clipboard")
-			{
-				let downloadableLink = document.createElement('a');
-				downloadableLink.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(deck_text));
-				downloadableLink.download = deck_name + ("." + export_as.split("-")[1]);
-				document.body.appendChild(downloadableLink);
-				downloadableLink.click();
-				document.body.removeChild(downloadableLink);
-			}
-			else
-			{
-				navigator.clipboard.writeText(deck_text);
-			}
+	with open(os.path.join('scripts', 'snippets', 'export-function.js'), encoding='utf-8-sig') as f:
+		snippet = f.read()
+		html_content += snippet
+
+	html_content += '''
 
 			document.getElementById("file-menu").value = "default";
 		}
