@@ -3722,53 +3722,60 @@ if (export_as == "export-cod") {
 
     for (var card of export_object.maindeck) {
         for(let i = 0; i < card.count; i++) {
+            function addCard(card_name, image_url) {
+                // Create CustomDeck entry for a new image
+                let custom_number = 0;
+                if( !image_to_custom_number.has(image_url)){
 
-            let card_name = card.stats.card_name;
+                    custom_number = custom_deck.size + 1
 
-            //get the image url
-            let image_url = `${window.location.host}/sets/${card.stats.set}-files/img/${card.stats.position}.${card.stats.image_type}`
+                    image_to_custom_number.set(image_url, custom_number);
 
-            // Create CustomDeck entry for a new image
-            let custom_number = 0;
-            if( !image_to_custom_number.has(image_url)){
+                    // Use the first CustomDeck entry from the tts_out base template
+                    // as the template for the image settings.
+                    first_custom_entry = deck["CustomDeck"][Object.keys(deck["CustomDeck"])[0]]
 
-                custom_number = custom_deck.size + 1
+                    let custom_entry = structuredClone(first_custom_entry)
 
-                image_to_custom_number.set(image_url, custom_number);
+                    // The only thing that changes is the front image.
+                    custom_entry["FaceURL"] = image_url
 
-                // Use the first CustomDeck entry from the tts_out base template
-                // as the template for the image settings.
-                first_custom_entry = deck["CustomDeck"][Object.keys(deck["CustomDeck"])[0]]
+                    custom_deck.set(custom_number, custom_entry)
 
-                let custom_entry = structuredClone(first_custom_entry)
+                } else {
+                    custom_number = image_to_custom_number.get(image_url)
+                }
 
-                // The only thing that changes is the front image.
-                custom_entry["FaceURL"] = image_url
+                /* ---------------------------------------------------------------
+                # Tabletop Simulator CardID
+                #
+                # CustomDeck 1 -> CardID 100
+                # CustomDeck 2 -> CardID 200
+                # etc.
+                # ---------------------------------------------------------------*/
 
-                custom_deck.set(custom_number, custom_entry)
+                let card_id = custom_number * 100
 
-            } else {
-                custom_number = image_to_custom_number.get(image_url)
+                // Copy the sample card from output-format.json.
+                let card_object = structuredClone(card_template)
+
+                card_object["CardID"] = card_id
+                card_object["Nickname"] = card_name
+
+                contained_objects.push(card_object)
+                deck_ids.push(card_id)
             }
 
-            /* ---------------------------------------------------------------
-            # Tabletop Simulator CardID
-            #
-            # CustomDeck 1 -> CardID 100
-            # CustomDeck 2 -> CardID 200
-            # etc.
-            # ---------------------------------------------------------------*/
-
-            let card_id = custom_number * 100
-
-            // Copy the sample card from output-format.json.
-            let card_object = structuredClone(card_template)
-
-            card_object["CardID"] = card_id
-            card_object["Nickname"] = card_name
-
-            contained_objects.push(card_object)
-            deck_ids.push(card_id)
+            let card_name = card.stats.card_name;
+            if(card.stats.shape.includes("double faced")) {
+                let image_url_front = `${window.location.host}/sets/${card.stats.set}-files/img/${card.stats.position}_front.${card.stats.image_type}`
+                addCard(card_name, image_url_front)
+                let image_url_back = `${window.location.host}/sets/${card.stats.set}-files/img/${card.stats.position}_back.${card.stats.image_type}`
+                addCard(card_name, image_url_back)
+            } else {
+                let image_url = `${window.location.host}/sets/${card.stats.set}-files/img/${card.stats.position}.${card.stats.image_type}`
+                addCard(card_name, image_url)
+            }
         }
     }
 
