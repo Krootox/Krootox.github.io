@@ -1,0 +1,27 @@
+It's pretty simple - just taking the card list and outputting it in different
+    ways depending on the format. We can and should generalize and externalize
+    this code, such that it's only written once and is in a JS file that code
+    editors can treat nicely.
+We can use the already existing type of 'template' code
+    avoids adding new dependencies
+    ...mustache would be sooo nice though
+
+
+Documenting behavior
+On the Deckbuilder page
+    the deck is stored as a list of cards, where each card is a JSON STRING like this
+        `{"card_name":"Acidic Originium Slug","color":"G","rarity":"common","type":"Creature – Slug","number":170,"color_identity":"G","cost":"{1}{G}","rules_text":"Deathtouch\\nWhen Acidic Originium Slug dies, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]","flavor_text":"[i]An infected wild creature that can secrete corrosive fluids strong enough to dissolve armor.[/i]","pt":"1/2","special_text":"","shape":"normal","set":"ASV","loyalty":"","artist":"Hypergryph","alias":"","position":"128","rotated":false,"notes":"","image_type":"jpg","v_mana":""}`
+    the map is that string mapped to the number of that card in the deck
+On the Deck page
+    the deck is stored as an object with the name and format as well as card lists
+    each list contains card objects that only have the set, set number, count, and name
+this is why the Deck page looks up the cards while the Deckbuilder just. has them.
+    we can convert pretty easily in either direction, but I think what we should do is this
+        in both cases, convert it to a list of objects, each of which is
+            {
+                count: number in deck
+                stats: card object
+                    parse from the string in the deckbuilder
+                    loaded via lookupCards() in the deck page
+            }
+        then pass that list to a unified export function
