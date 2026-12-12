@@ -1,4 +1,1320 @@
-﻿VERSION 27 CHANGELOG
+﻿VERSION 37 CHANGELOG
+====================
+
+Lungmen Response added.
+
+Swift Response removed.
+
+Certainty in Cinders
+
+Woven Shadow
+rules_text: This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card.
+
+
+VERSION 36 CHANGELOG
+====================
+
+Protective Gear added.
+Swift Response added.
+
+Infected Patrolman removed.
+Lungmen Response removed.
+
+Material Recombination
+cost: {1}{W} => {W}
+
+Inam Committee Chief
+pt: 2/2 => 1/1
+
+Vacationing Mercenary
+rules_text: First strike
+Whenever a creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+{1}{W}: Return target creature you control to its owner's hand. Use this ability only as a sorcery. => Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+When Vacationing Mercenary enters, you may return target creature you control to your hand.
+
+Woven Shadow
+rules_text: Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card. => This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card.
+
+Instructor's Whip
+rules_text: Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn”
+Equip {2} => Equipped creature gets +1/+1 and has “Whenever this creature attacks, target creature you control with lesser power gets +1/+1 until end of turn”
+Equip {3}
+
+Delivery Buggy
+cost: {4} => {3}
+
+Inam Committee Chief
+pt: 2/2 => 1/1
+
+
+VERSION 35 CHANGELOG
+====================
+
+Lungmen Response added.
+
+Swift Response removed.
+
+Sarkaz Centurion
+cost: {2}{B}{B}{B} => {2}{B}{B}{B}{B}
+rules_text: Menace, deathtouch
+When Sarkaz Centurion enters, create three Originium tokens, then up to two target creatures get -X/-X until end of turn where X is the number of Originium tokens you control. => Menace, deathtouch
+When Sarkaz Centurion enters, create three Originium tokens, then up to one target creature gets -X/-X until end of turn where X is the number of Originium tokens you control.
+
+Penguin Protector
+rules_text: Vigilance
+Penguin Protector enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever another Mercenary enters under your control, put a shield counter on Penguin Protector. => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Serviceman Hoshiguma
+rules_text: Vigilance
+Whenever an equipment enters, you may attach it to a creature you control.
+Equipped creatures you control have vigilance. => Whenever an Equipment you control enters, you may attach it to target creature you control.
+Equipped creatures you control have vigilance.
+
+Chernobog Catastrophe
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+II — Each opponent loses life equal to the number of creatures they control.
+III — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+II — Each opponent loses life equal to the number of creatures they control.
+III — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+
+Wolumonde City
+rules_text: Wolumonde City enters tapped.
+{T}: Add {W}
+As long as you control six or more lands, Wolumonde City has Crew 5.
+At the beginning of combat, if Wolumonde City is a creature, then create a black 1/1 Mercenary creature token. => Wolumonde City enters tapped.
+{T}: Add {W}
+As long as you control six or more lands, Wolumonde City has Crew 5.
+At the beginning of combat, if Wolumonde City is a creature, then create a 2/2 white Mercenary Ally creature token.
+pt: 8/8 => 6/6
+
+Skyranger's Jetpack
+rules_text: [i]Recruitment[/i] — When Skyranger's Jetpack enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Whenever equipped creature attacks it gains first strike and flying until end of turn.
+Equip {2} => [i]Recruitment[/i] — When Skyranger's Jetpack enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Whenever equipped creature attacks it gains first strike and flying until end of turn.
+Equip {2}
+
+Reunion Senior Caster
+
+Woven Shadow
+rules_text: This spell costs {2} less to cast if you control a mercenary.
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card.
+
+Stinging Shock
+
+Campfire Festival
+rules_text: Whenever a nontoken creature enters under your control, you gain 1 life. If that creature enters with 4 or more power, also create a Food token. => Whenever a nontoken creature enters under your control, you gain 1 life.
+Whenever you gain life, target creature you control gets +X/+X until end of turn where X is the amount of life you gained.
+
+Vanguard Operator
+rules_text: Equipped creatures you control have first strike. => Flash
+You may cast Equipment spells as though they had flash.
+
+Hateful Avenger
+pt: 2/1 => 2/2
+
+Chernobog City-Plate
+pt: 8/8 => 7/7
+
+Lavender's Fragrance
+rules_text: If you would gain life, you gain twice that much life instead.
+{2}{G}{W}: Create a white 2/2 ally creature token with a lifelink counter. => If you would gain life, you gain twice that much life instead.
+If you have 10 or more life than your starting life total, creatures you control get +2/+2.
+
+Cruel Arts
+rules_text: Whenever a creature dies, create an Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn. => Whenever a creature you control dies, create an Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn.
+
+The Obsidian Festival
+rules_text: At the beginning of your upkeep, choose one that hasn't been chosen — 
+• Create two Originium tokens.
+• Create a black 1/1 mercenary creature token and put three +1/+1 counters on it.
+• Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
+• Sacrifice The Obsidian Festival => At the beginning of your upkeep, choose one that hasn't been chosen — 
+• Create two Originium tokens.
+• Create a 2/2 white Mercenary Ally creature token and put two +1/+1 counters on it.
+• Exile cards from the top of your deck equal to the number of creatures you control with power 4 or greater. You may play these cards until the end of your next turn.
+• Sacrifice The Obsidian Festival
+
+
+VERSION 34 CHANGELOG
+====================
+
+
+Sprouting Barrenland removed.
+Crumbling Barrenland removed.
+Burning Barrenland removed.
+Extracted Barrenland removed.
+Frozen Barrenland removed.
+
+Lungmen City-Plate
+
+Central Plate Skyline
+rules_text: Central Plate Skyline enters tapped.
+When Central Plate Skyline enters, you gain 1 life.
+{T}: Add {W} or {U} => [i]({T}: Add {W} or {U})[/i]
+Central Plate Skyline enters tapped.
+
+Sublayer Slum
+rules_text: Sublayer Slum enters tapped.
+When Sublayer Slum enters, you gain 1 life.
+{T}: Add {U} or {B} => [i]({T}: Add {U} or {B})[/i]
+Sublayer Slum enters tapped.
+
+Shattered Streets
+rules_text: Shattered Streets enters tapped.
+When Shattered Streets enters, you gain 1 life.
+{T}: Add {B} or {R} => [i]({T}: Add {B} or {R})[/i]
+Shattered Streets enters tapped.
+
+Jungle Scrapyard
+rules_text: Jungle Scrapyard enters tapped.
+When Jungle Scrapyard enters, you gain 1 life.
+{T}: Add {R} or {G} => [i]({T}: Add {R} or {G})[/i]
+Jungle Scrapyard enters tapped.
+
+Gladed Village
+rules_text: Gladed Village enters tapped.
+When Gladed Village enters, you gain 1 life.
+{T}: Add {G} or {W} => [i]({T}: Add {G} or {W})[/i]
+Gladed Village enters tapped.
+
+Hushed Settlement
+rules_text: Hushed Settlement enters tapped.
+When Hushed Settlement enters, you gain 1 life.
+{T}: Add {W} or {B} => [i]({T}: Add {W} or {B})[/i]
+Hushed Settlement enters tapped.
+
+Mossy Outpost
+rules_text: Mossy Outpost enters tapped.
+When Mossy Outpost enters, you gain 1 life.
+{T}: Add {B} or {G} => [i]({T}: Add {B} or {G})[/i]
+Mossy Outpost enters tapped.
+
+Alpine Stream
+rules_text: Alpine Stream enters tapped.
+When Alpine Stream enters, you gain 1 life.
+{T}: Add {G} or {U} => [i]({T}: Add {G} or {U})[/i]
+Alpine Stream enters tapped.
+
+Festive Shoreline
+rules_text: Festive Shoreline enters tapped.
+When Festive Shoreline enters, you gain 1 life.
+{T}: Add {U} or {R} => [i]({T}: Add {U} or {R})[/i]
+Festive Shoreline enters tapped.
+
+Hulking Ruin
+rules_text: Hulking Ruin enters tapped.
+When Hulking Ruin enters, you gain 1 life.
+{T}: Add {R} or {W} => [i]({T}: Add {R} or {W})[/i]
+Hulking Ruin enters tapped.
+
+Chernobog City-Plate
+
+Elite Operator Ace
+
+Shining, Confessor Exile
+
+Snowfield Rescue
+
+Warehouse Ambush
+
+Shadowless
+
+Hannya, Trusted Shield
+
+Necessary Solutions
+
+Elite Operator Squad
+
+Trust your Eyes
+
+Chernobog Sarcophagus
+
+Skill Aura
+
+Convolution
+
+Expanded Cognition
+
+Lavender's Fragrance
+
+Lungmen Shadow Guard
+
+Warfarin, Hematologist
+
+Mephisto, Reunion Captain
+
+Cruel Arts
+
+Cover the Damages
+
+Separated Hearts
+
+Mudrock Colossus
+
+Pompeii, Heart of Surging Flame
+
+Explosive Entrance
+
+Sarkaz Caster Leader
+
+The Obsidian Festival
+
+Flexible Camouflage
+
+Ceobe's Fungimist
+
+Faust, Phantom Sniper
+
+Spirited Messenger
+
+Search for Safety
+
+Way of the Tiacauh
+
+Inspiring Call
+
+Ursus Imperial Striker
+
+Raging Iron Fists
+
+Enciodes Silverash
+
+Lin Grey, Rat King
+
+Student of Kal'tsit
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Suzuran, Foxfire Child
+
+Mr. Lee, Lungmen Detective
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+
+Water of Life
+
+Foiled Fury
+
+Sword of the Present
+
+Vanguard's Standard
+
+Chi Xiao, Dragon-Slayer
+
+Cheers of Celebration
+
+Rescue from Stasis
+
+Mephisto, the Singer
+
+Anterior Vigilo
+
+The Birth of Tragedy
+
+Amiya, Idealistic Leader
+
+Roadblock
+
+Nian, Sui Fragment
+
+Roaring Flare
+
+Assembled Movement
+
+Memories of Better Days
+
+Tidal Elegy
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+Contingency Contract
+
+Annihilation Operation
+
+Supply Operation
+
+Paradox Simulation
+
+Vector Breakthrough
+
+Reunion Rally
+
+Out of Options
+
+Oripathy Outbreak
+
+Inspiring Call
+
+Ice Nova
+
+Inam Committee Chief
+
+
+VERSION 33 CHANGELOG
+====================
+
+Extracted Barrenland added.
+Frozen Barrenland added.
+
+Outback Barrenland removed.
+Primeval Barrenland removed.
+
+Central Plate Skyline
+
+Sublayer Slum
+
+Shattered Streets
+
+Jungle Scrapyard
+
+Gladed Village
+
+Hushed Settlement
+
+Mossy Outpost
+
+Alpine Stream
+
+Festive Shoreline
+
+Hulking Ruin
+
+Sprouting Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains, Island, or Forest card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Sprouting Barrenland: Search your library for a Plains or Forest card, put it onto the battlefield tapped, then shuffle.
+
+Crumbling Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Plains, Island, or Swamp card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Crumbling Barrenland: Search your library for a Island or Swamp card, put it onto the battlefield tapped, then shuffle.
+
+Burning Barrenland
+rules_text: {T}: Add {C}
+{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Swamp, Mountain, or Forest card, put it onto the battlefield tapped, then shuffle. => {T}: Add {C}
+{1}, {T}, Sacrifice Burning Barrenland: Search your library for a Mountain or Forest card, put it onto the battlefield tapped, then shuffle.
+
+Explosive Entrance
+rules_text: Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order. => Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield. It gains haste until end of turn. Put the first revealed equipment card onto the battlefield, then attach it to that creature. Put the rest on the bottom of your library in a random order.
+
+Sarkaz Caster Leader
+pt: 4/5 => 4/3
+
+
+VERSION 32 CHANGELOG
+====================
+
+Viral Videographer added.
+
+Leithanian Officer removed.
+
+Penguin Protector
+rules_text: Vigilance
+Penguin Protector enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever another mercenary creature enters under your control, put a shield counter on Penguin Protector. => Vigilance
+Penguin Protector enters with a shield counter on it. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+Whenever another Mercenary enters under your control, put a shield counter on Penguin Protector.
+
+Penguin Logistics Idol
+rules_text: Whenever another creature enters under your control, you gain 1 life.
+Whenever you gain life, other creatures you control get +1/+1 until end of turn. => Whenever another creature enters under your control, you gain 1 life.
+Whenever you gain life, Mercenaries you control get +1/+1 until end of turn.
+
+Garden Perfumer
+rules_text: At the beginning of your upkeep, you gain 1 life.
+{G}{W}, {T}: Create a white 2/2 Ally creature token. You may only use this ability if you have gained 2 or more life this turn. => At the beginning of your upkeep, you gain 1 life.
+{G}{W}, {T}: Create a white 2/2 Mercenary Ally creature token. You may only use this ability if you have gained 2 or more life this turn.
+
+Doctor Kal'tsit
+rules_text: When Doctor Kal'tsit enters, create a colorless 1/1 Drone artifact creature token and put X +1/+1 counters on it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, gain 1 life and put a +1/+1 counter on a creature you control.
+At the beginning of your end step, you may tap and remove a counter from an untapped creature you control, if you do then draw a card. => When Doctor Kal'tsit enters, create a colorless 1/1 Machina artifact creature token and put X +1/+1 counters on it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, gain 1 life and put a +1/+1 counter on a creature you control.
+At the beginning of your end step, you may tap and remove a counter from an untapped creature you control, if you do then draw a card.
+
+Rhodes Island Landship
+type: Legendary Artifact — Landship => Legendary Artifact — Vehicle
+cost: {2}{G}{W}{U} => {1}{G}{W}{U}
+rules_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6] => When Rhodes Island Landship enters, search your library for a creature with mana value 4 or greater, reveal it, then put it into your hand. Shuffle your library.
+Whenever Rhodes Island Landship attacks, create a 2/2 white Mercenary Ally creature token.
+Crew 4
+special_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6] => 
+
+Guardian Ninja
+rules_text: Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Scout Operator
+cost: {3}{W} => {1}{W}
+rules_text: {1}{W}: Untap target creature. Activate only as a sorcery and only once each turn. => When Scout Operator enters, draw a card.
+pt: 3/4 => 1/1
+
+Rhine Labs Roboticist
+rules_text: When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless drone artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target. => When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless Machina artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target.
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Scientific Investigator
+rules_text: When Scientific Investigator enters, create a 1/1 colorless drone artifact creature token.
+Artifact creatures you control have flying.
+Whenever a nontoken artifact enters under your control, you may draw a card. => When Scientific Investigator enters, create a 1/1 colorless Machina artifact creature token.
+Artifact creatures you control have flying.
+Whenever a nontoken artifact enters under your control, you may draw a card.
+
+Sarkaz Sentinel
+cost: {1}{B}{R} => {2}{B}{R}
+
+Vanguard Operator
+
+Bionics Engineer
+rules_text: When Bionics Engineer enters, create a 1/1 colorless drone artifact creature token.
+{2}{W}{U}, {T}, Tap an artifact creature you control: Tap and put a stun counter on target creature. => When Bionics Engineer enters, create a 1/1 colorless Machina artifact creature token.
+{2}{W}{U}, {T}, Tap an artifact creature you control: Tap and put a stun counter on target creature.
+
+Mobile Tactical Hangar
+rules_text: When Mobile Tactical Hangar enters, create two 1/1 colorless drone artifact creature tokens.
+Drone creatures you control have flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token. => When Mobile Tactical Hangar enters, create two 1/1 colorless Machina artifact creature tokens.
+Machina creatures you control have flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token.
+
+
+VERSION 31 CHANGELOG
+====================
+
+
+
+Zumama, Chief of the Eunectes
+
+Talulah, Tyrant of Reunion
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Skullshatterer
+
+Rhodes Island Landship
+cost: {4} => {2}{G}{W}{U}
+rules_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.
+[level 8+] Vigilance [10/10] => Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]
+special_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap a creature you control: Remove a counter from a creature you control or put a +1/+1 counter on a creature you control. Then you gain 1 life.
+[level 8+] Vigilance [10/10] => Station [i](Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery.)[/i]
+[level 4+] Tap and Remove a counter from a creature you control: Create a Clue token.
+[level 8+] Whenever you gain life, target creature you control gains +X/+X until end of turn where X is the amount of life gained. [6/6]
+
+Guardian Ninja
+rules_text: Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Guerilla Shieldguard
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Overgrown City-Plate
+
+Wolumonde City
+
+Rogue City-Plate
+
+Lungmen City-Plate
+
+Chernobog City-Plate
+
+Enciodes Silverash
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Amiya, Idealistic Leader
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+
+VERSION 30 CHANGELOG
+====================
+
+
+
+Zumama, Chief of the Eunectes
+
+Talulah, Tyrant of Reunion
+
+Penguin Protector
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Skullshatterer
+
+Emergency Inhibitor
+rules_text: {2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card. => When Emergency Inhibitor enters, draw a card.
+{2}, {T}, Sacrifice this artifact: You gain 3 life.
+
+Knight of the Followers
+
+Karlan Guardian
+pt: 2/2 => 3/2
+
+Leithanian Officer
+
+Blacksteel Trainee
+
+Medic Operator
+
+Guardian Ninja
+
+Hookmaster's Tools
+rules_text: Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.”
+Equip {2} => Equipped creature has flying.
+Equipped creature gains “{1}{W}, {T}: Tap target creature.”
+Equip {2}
+
+Material Recombination
+
+Precious Money Bank
+rules_text: {1}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => {2}, {T}, sacrifice this artifact: Create two originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Reunion Standard
+rules_text: [i]Recruitment[/i] — When Reunion Standard enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature has menace.
+Equip {3} => When Reunion Standard enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature has menace.
+Equip {3}
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R} => When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R}
+
+Overgrown City-Plate
+
+Wolumonde City
+
+Caster's Wand
+cost: {2} => {3}
+rules_text: [i]Recruitment[/i] — When Caster's Wand enters, create a black 1/1 Mercenary creature token and attach this equipment to it.
+Equipped creature gets +1/+0
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
+Equip {2} => [i]Recruitment[/i] — When Caster's Wand enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature gets +1/+0
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you may have equipped creature deal 1 damage to target player.
+Equip {2}
+
+Rusty Hammer
+rules_text: When Rusty Hammer enters, you may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3} => When Rusty Hammer enters, it may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3}
+
+Rogue City-Plate
+
+Lungmen City-Plate
+
+Rhodes Island Custody
+
+Warcaster Agent
+rules_text: Equipped creatures you control have haste.
+Whenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn. => Equipped creatures you control have haste.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you don't control cannot block until end of turn.
+
+Hateful Avenger
+rules_text: Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn. => Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.
+
+Chernobog City-Plate
+
+Mephisto, Reunion Captain
+rules_text: Zombies you control have lifelink.
+Whenever a creature you control dies, create an Originium token.
+Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types. => Zombies you control have lifelink.
+Whenever a creature you control dies, create an Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types.
+
+Explosive Entrance
+rules_text: Reveal the top four cards of your library. Put each creature card and each equipment card revealed this way onto the battlefield. They gain haste. Shuffle your library. => Reveal cards from the top of your library until you reveal a creature card and an equipment card. Put the first revealed creature card onto the battlefield, it gains haste until end of turn. Put the first revealed equipment card onto the battlefield attached to that creature. Put the rest on the bottom of your library in a random order.
+
+Flexible Camouflage
+rules_text: [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {1} => [i]Recruitment[/i] — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {2}
+
+Enciodes Silverash
+
+Skadi, Abyssal Hunter
+type: Legendary Creature — Shark Mercenary Ally => Legendary Creature — Shark Mercenary
+
+Adele Naumann, Volcanologist
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+rules_text: [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {U}{R} => [i]Recruitment[/i] — When Modified Starflail enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {1}{U}{R}
+
+Amiya, Idealistic Leader
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+
+VERSION 29 CHANGELOG
+====================
+
+Vanguard Operator added.
+
+Unshakable Solidarity removed.
+
+Durin Flagbearer
+cost: {W} => {G}
+rules_text: The first creature spell you cast each turn costs {W} less to cast. => The first creature spell you cast each turn costs {1} less to cast.
+
+Zumama, Chief of the Eunectes
+rules_text: {T}: Add {R}{G}. Spend this mana only to cast an artifact or creature spell or activate the ability of an artifact or creature.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature or vehicle you control gets +2/+2 and gains menace until end of turn. => At the beginning of combat on your turn, target creature you control gets +X/+X until end of turn where X is that creature's power.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, another target creature you control may fight up to one target creature you don't control.
+
+Mudrock, Reunion Captain
+
+Operational Intelligence
+rules_text: This spell costs {1} less to cast if you control an Ally.
+Draw 2 cards. => This spell costs {1} less to cast if you control an Ally.
+Draw two cards.
+
+Communications Operator
+type: Creature — Bird Snake Ally => Creature — Bird Scout Ally
+rules_text: {T}, Add one mana of any color.
+{T}, put a stun counter on Communications Operator: Add two mana in any combination of colors.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gains reach until end of turn. => {T}: Add one mana of any color.
+{T}: Add two mana in any combination of colors. Put a stun counter on Communications Operator
+
+Emergency Inhibitor
+cost: {1} => {2}
+rules_text: {1}, {T}, Sacrifice this artifact: You gain 3 life and draw a card. => {2}, {T}, Sacrifice this artifact: You gain 3 life and draw a card.
+
+Sarkaz Grudgebearer
+rules_text: Trample.
+Whenever Sarkaz Grudgebearer takes damage it deals 3 damage on up to two target creatures you don't control. => Trample
+At the beginning of each end step, Sarkaz Grudgebearer deals X damage to target creature an opponent controls where X is the amount of life you lost this turn.
+
+Guardian Ninja
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja deals combat damage to a player, you may tap and put a stun counter on target creature that player controls. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Hookmaster's Tools
+rules_text: Equip {2}
+Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.” => Equipped creature has flying.
+Equipped creature gains “{3}{W}{W}, {T}: Tap target creature and put a stun counter on it.”
+Equip {2}
+
+Instigate the Masses
+type: Instant => Sorcery
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}{R}
+Equipped creature gets +2/+1. => [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equipped creature gets +2/+1.
+Equip {2}{R}
+
+Medic's Staff
+rules_text: [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {1}
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain life equal to equipped creature's power. => [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature has lifelink.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Equip {3}
+
+Spear of Ruination
+rules_text: When this artifact enters, destroy target nonland permanent an opponent controls.
+Equip {3}
+Equipped creature gets +2/+0 and has first strike. => When this artifact enters, destroy target nonland permanent an opponent controls.
+Equipped creature gets +2/+0 and has first strike.
+Equip {3}
+
+Rusty Hammer
+rules_text: When Rusty Hammer enters, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Equip {1}
+Equipped creature gets +2/+0 and has trample. => When Rusty Hammer enters, you may deal 2 damage to any target.
+Equipped creature gets +3/+0 and has trample.
+Equip {3}
+
+Sarkaz Battlechaser
+rules_text: Sarkaz Battlechaser doesn't untap during your untap step.
+At the beginning of each end step, if an opponent controls a creature with power 4 or greater, untap this creature. => Sarkaz Battlechaser doesn't untap during your untap step.
+At the beginning of each end step, if an opponent controls a creature with mana value 4 or greater, untap this creature.
+
+Ignis Hammer
+rules_text: Equip {R}{W}
+Equipped creature gets +1/+1 for each artifact you control. => Equipped creature gets +1/+1 for each artifact you control.
+Equip {R}{W}
+
+Hateful Avenger
+rules_text: [i]Revolt[/i] — The first time a permanent leaves the battlefield under your control each turn, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn. => Whenever you sacrifice a permanent, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.
+
+Thermite Blade
+rules_text: Equip {3}
+Equipped creature gets +1/+1 and has deathtouch. => Equipped creature gets +1/+1 and has deathtouch.
+Equip {3}
+
+Water Cannon
+rules_text: Equip {2}
+Equipped creature gets +1/+2 and has “{1}, {T}: Tap target creature you don't control” => Equipped creature gets +1/+2 and has “{1}, {T}: Tap target creature you don't control”
+Equip {2}
+
+Instructor's Whip
+rules_text: Equip {2}
+Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn” => Equipped creature gets +1/+1 and has “Whenever this creature attacks, creatures you control with lesser power get +1/+1 until end of turn”
+Equip {2}
+
+Avenger's Katana
+rules_text: Equip {2}
+Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and double strike. => Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and double strike.
+Equip {2}
+
+Delivery Buggy
+rules_text: Crew 2
+Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.
+Whenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature's mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy. => Whenever Delivery Buggy attacks or deals combat damage to a player, create an Originium token.
+Whenever Delivery Buggy becomes blocked you may reveal a creature card from your hand and pay X where X is that creature's mana value. If you do, return Delivery Buggy to your hand, and put the revealed creature into play tapped and attacking, and it is blocked by all creatures which were blocking Delivery Buggy.
+Crew 2
+
+Infection Monitor Band
+rules_text: [i]Recruitment[/i] — When Infection Monitor Band enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {2}
+Equipped creature gets +1/+1 and has “at the beginning of your upkeep, gain 1 life.” => [i]Recruitment[/i] — When Infection Monitor Band enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature gets +1/+1 and has “at the beginning of your upkeep, gain 1 life.”
+Equip {2}
+
+Flexible Camouflage
+rules_text: [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equip {1}
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn. => [i]Recruitment[/i] — When Flexible Camouflage enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {1}
+
+Raging Iron Fists
+rules_text: [i]Recruitment[/i] — When Raging Iron Fists enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equip {1}{W}{U}
+Equipped creature gets +2/+2.
+Whenever equipped creature attacks, put a stun counter on target tapped creature you don't control. => [i]Recruitment[/i] — When Raging Iron Fists enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature gets +2/+2.
+Whenever equipped creature attacks, put a stun counter on target tapped creature you don't control.
+Equip {1}{W}{U}
+
+Modified Starflail
+rules_text: [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equip {U}{R}
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature. => [i]Recruitment[/i] — When Modified Starflail enters, create a 1/1 black Mercenary creature token and attach this equipment to it.
+Equipped creature has reach and trample.
+Whenever an artifact enters under your control, put a +1/+1 counter on equipped creature.
+Equip {U}{R}
+
+Water of Life
+rules_text: Water of Life enters tapped.
+{T}, Sacrifice Water of Life: Gain 3 life. Spells you cast with mana value 4 or greater cost {2} less to cast until end of turn. => Water of Life enters tapped.
+{2}, {T}, Sacrifice Water of Life: Gain 3 life. Spells you cast with mana value 4 or greater cost {2} less to cast until end of turn.
+
+Vanguard's Standard
+rules_text: Equip {1}
+Equipped creature has haste and “{T}: The next creature spell you cast this turn costs {1} less to cast”
+Other creatures you control that share a creature type with equipped creature get +1/+1. => Equipped creature has haste and “{T}: The next creature spell you cast this turn costs {1} less to cast”
+Other creatures you control that share a creature type with equipped creature get +1/+1.
+Equip {1}
+
+
+VERSION 28 CHANGELOG
+====================
+
+Inam Committee Chief added.
+
+
+Tiacauh Healer
+rules_text: When Tiacauh Healer enters you gain life 3 life. If you control a creature with 4 or more power, you gain 6 life instead. => When Tiacauh Healer enters you gain life 1 life. If you control a creature with 4 or more power, you gain 3 life instead.
+
+Zumama, Chief of the Eunectes
+
+Ceobe, Perplexed Traveller
+
+Flint Tribe Fanatic
+rules_text: Double strike. => If you control a creature with power 4 or greater, Flint Tribe Fanatic has double strike.
+
+The High Priest of Achualla
+
+Rabid Hound
+rules_text: Haste
+This creature must attack each turn if able. => Haste
+Rabid Hound cannot attack or block alone.
+
+Reunion Airborne Soldier
+
+The Big Ugly Thing
+
+Talulah, Tyrant of Reunion
+
+W, the Renegade
+
+Emperor, Logistics Kingpin
+
+Exusiai, Cheerful Courier
+
+Texas, Taciturn Messenger
+
+Street Punk Rocker
+
+Gavial's Might
+
+Ursine Gourmand
+pt: 2/6 => 2/5
+
+Blacksteel Duo
+
+Garden Perfumer
+
+Mudrock, Reunion Captain
+
+Frostnova, Winter's Scar
+
+Reclusive Bookworm
+
+Wei Yenwu
+
+Ch'en Hui-chieh
+
+Beatrix Schwire
+
+Duke Kashchey
+
+Patriot, The Last Wendigo
+
+Skullshatterer
+
+Ice Nova
+
+Operational Intelligence
+
+Crownslayer, Reunion Infiltrator
+
+Lungmen Firefighter
+
+Final Vengeance
+
+Mostima, Key of Chronology
+
+Blacksteel Slugkeeper
+
+Doctor, Strategic Mastermind
+
+Doctor Kal'tsit
+
+Elite Operator Blaze
+
+Communications Operator
+
+Big Bob
+
+Strict Instructor
+
+Chernobog Delinquent
+
+Siestan Therapist
+
+Studied Martial Artist
+
+Unlucky Inventor
+
+Streetwise Trickster
+
+Junior Army Veteran
+
+Guardian Ninja
+
+Lungmen Pickpocket
+
+S.W.E.E.P. Scavenger
+pt: 1/2 => 1/1
+
+Surtr, Twilight Blade
+
+Elite Operator Rosmontis
+
+Disdainful Stroke
+
+Rat King's Guile
+
+Literature Storm
+
+Become Anew
+
+Partial Necrosis
+
+Entwined
+
+Kazdelian Artilleryman
+rules_text: Whenever a creature enters under your control, Kazdelian Artilleryman gains first strike and menace until end of turn. => Whenever a creature enters under your control, Kazdelian Artilleryman gains menace until end of turn. If that creature is a Mercenary, Kazdelian Artilleryman gains first strike until end of turn as well.
+
+Chernobog Survivor
+
+Grim Discovery
+rules_text: Draw two cards, create a tapped Originium token, then you lose two life. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Draw two cards and create a tapped Originium token. You lose two life. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Plunge
+
+Whispers of the Night
+cost: {1}{B} => {B}
+
+Dodge Death
+rules_text: Target creature gains deathtouch until end of turn.
+When that creature dies this turn, return it to the battlefield tapped. => Until end of turn, target creature gains deathtouch and “When this creature dies, return it to the battlefield tapped under its owner's control.”
+
+Phantom Crossbowman
+rules_text: Flash
+When Phantom Crossbowman enters, if a permanent you controlled left the battlefield this turn, then you may deal 2 damage to target creature. => [i]Revolt[/i] — When Phantom Crossbowman enters, if a permanent you controlled left the battlefield this turn, then you may deal 2 damage to target creature.
+
+Rhine Labs Roboticist
+rules_text: When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless drone artifact creature token.
+• Sacrifice an artifact you control, then deal 2 damage to any target. => When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless drone artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target.
+
+Gavial Tribe Ritualist
+
+Columbian Cutter
+rules_text: [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, deal 1 damage to any target. If Columbian Cutter is equipped, then deal 2 damage instead. => [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, this creature deals 1 damage to any target. If this creature is equipped, it deals 2 damage to any target instead.
+
+Higashi Defector
+
+Reunion Rally
+
+Talulah's Immolation
+type: Instant => Sorcery
+
+Grind for Parts
+cost: {R} => {1}{R}
+
+Instigate the Masses
+type: Sorcery => Instant
+
+Reckless Plunder
+rules_text: As an additional cost to play this spell, sacrifice a creature you control, or discard a card.
+Draw two cards and make two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => As an additional cost to play this spell, sacrifice a nonland permanent you control.
+Draw two cards and make two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Arts of the Wilds
+
+Laser Mining Assistance
+rules_text: Create two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control. => Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control.
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You choose a card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Butcher's Waraxe
+rules_text: [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}
+Equipped creature gets +2/+2, has haste, and can't block. => [i]Recruitment[/i] — When Butcher's Waraxe enters, create a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target.” and attach this equipment to it.
+Equip {2}{R}
+Equipped creature gets +2/+1.
+
+Acidic Originium Slug
+cost: {1}{G} => {2}{G}
+pt: 1/2 => 2/2
+
+Guerrilla Herald
+rules_text: {2}{G}: Target creature gets +3/+0 and has trample until end of turn. => {5}{G}: Target creature gets +3/+3 and has trample until end of turn.
+
+Wayward Archausauria
+rules_text: Trample
+[i]Revolt[/i] — Wayward Archausauria enters with two +1/+1 counters on it if a permanent left the battlefield under your control this turn.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, create a Food token. => Trample
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, create a Food token.
+pt: 4/4 => 5/4
+
+Catastrophe Messenger
+
+Deadeye Operator
+
+Ursus Mangler
+rules_text: Sacrifice another creature or an artifact: Ursus Mangler gains trample until end of turn.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i] => Sacrifice an artifact: Ursus Mangler gains trample until end of turn.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Shoot Down
+
+Shieldguard's Protection
+
+Committee Salvage
+
+Bone Fracture
+
+Unified Charge
+rules_text: Put a +1/+1 counter on each creature you control. Each creature you control has trample until end of turn. => Put a +1/+1 counter on up to three creatures you control.
+[i]Revolt[/i] — If a permanent left the battlefield under your control this turn, creatures you control with +1/+1 counters have trample until end of turn.
+
+Display of Might
+rules_text: [i]Revolt[/i] — If a permanent left the battlefield under your control this turn, target creature you control gets +2/+2 until end of turn, then that creature fights target creature you don't control.
+Otherwise, target creature you control fights target creature you don't control. => [i]Revolt[/i] — Target creature you control fights target creature you don't control. If a permanent left the battlefield under your control this turn, instead target creature you control gets +2/+2 until end of turn then fights target creature you don't control.
+
+Reunion Camp
+
+Spear of Ruination
+
+Surveyor Drone
+
+Caster's Wand
+
+Martial Arts Star
+
+Stable Esthesia
+
+Scientific Investigator
+
+Karlan Climber
+
+Inam Committee Chief
+
+Tinker
+
+Perfect Operation
+
+Medical Experimenter
+
+S.W.E.E.P. Assassin
+
+Vacationing Mercenary
+
+Abyssal Patient
+
+Fatal Push
+
+Devastating Loss
+
+Woven Shadow
+
+Scrounge for Scraps
+
+Impatient Tianshi
+
+Rhodes Island Forgemaster
+rules_text: Artifact spells you cast cost {1} less to cast.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gets +1/+1 for each artifact you control and gains first strike until end of turn. => Artifact spells you cast cost {1} less to cast.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, target creature you control gets +1/+1 for each artifact you control until end of turn.
+
+Sarkaz Battlechaser
+
+Warcaster Agent
+
+Revealing Accusation
+
+Pyrrhic Blast
+
+Diligent Tinkering
+
+Ignis Hammer
+
+Ursus Scion
+
+Woodland Hunter
+
+Unshakable Solidarity
+
+Abyssal Strike
+
+Wander the Tundra
+
+Bionics Engineer
+
+Rim Billiton Messengers
+
+Travelling Scholar
+
+Thermite Blade
+
+Water Cannon
+
+Instructor's Whip
+
+Imperial Artillery Targeter
+
+Trust your Eyes
+
+Convolution
+
+Expanded Cognition
+
+Lavender's Fragrance
+
+Warfarin, Hematologist
+
+Mephisto, Reunion Captain
+
+Cover the Damages
+
+Separated Hearts
+
+Mudrock Colossus
+
+Pompeii, Heart of Surging Flame
+
+Explosive Entrance
+
+The Obsidian Festival
+
+Faust, Phantom Sniper
+
+Spirited Messenger
+
+Search for Safety
+
+Inspiring Call
+
+Raging Iron Fists
+
+Enciodes Silverash
+
+Lin Grey, Rat King
+
+Student of Kal'tsit
+
+Skadi, Abyssal Hunter
+
+Adele Naumann, Volcanologist
+
+Suzuran, Foxfire Child
+
+Mr. Lee, Lungmen Detective
+
+Lappland, Rogue Mafioso
+
+Angelina Ajimu
+
+Modified Starflail
+
+Foiled Fury
+
+Mephisto, the Singer
+
+Anterior Vigilo
+
+The Birth of Tragedy
+
+Amiya, Idealistic Leader
+
+Nian, Sui Fragment
+
+Roaring Flare
+
+Assembled Movement
+
+Memories of Better Days
+
+Tidal Elegy
+
+Nightingale of the Followers
+
+Mr. Hellagur
+
+Out of Options
+
+Ice Nova
+
+
+VERSION 27 CHANGELOG
 ====================
 
 Reunion Soldier added.
