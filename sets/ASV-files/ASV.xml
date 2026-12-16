@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-11</releasedate>
+			<releasedate>2026-12-15</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -266,7 +266,7 @@ When Talulah, Tyrant of Reunion attacks you may sacrifice a nontoken creature yo
 		</card>
 		<card>
 			<name>W, the Renegade</name>
-			<text>At the beginning of your upkeep, create a Bomb artifact token with &quot;{2B}{2R}, {T}, Sacrifice this artifact: Deal 2 damage to target creature, if that creature is tapped then remove it from combat and put a stun counter on it.&quot;
+			<text>At the beginning of your upkeep, create a Bomb artifact token with &quot;{2B}{2R}, {T}, Sacrifice this artifact: Deal 1 damage to any target.&quot;
 If W, the Renegade would die, instead sacrifice all artifact tokens you control. W deals damage to you equal to the number of artifacts sacrificed this way, then target opponent gains control of W, the Renegade</text>
 			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/14.jpg" num="226">ASV</set>
 			<prop>
@@ -715,8 +715,8 @@ When Skullshatterer dies, if it had no +1/+1 counters on it, return it to the ba
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>3UU</manacost>
-				<cmc>5</cmc>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 			</prop>
@@ -1982,7 +1982,7 @@ Equip {3}</text>
 		<card>
 			<name>Rhine Labs Roboticist</name>
 			<text>When Rhine Labs Roboticist enters, choose one — 
-• Create a 1/1 colorless Machina artifact creature token.
+• Create a 1/1 colorless Construct artifact creature token.
 • Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/111.jpg" num="160">ASV</set>
 			<prop>
@@ -2569,7 +2569,7 @@ At the beginning of combat, if Overgrown City-Plate is a creature, then create t
 		</card>
 		<card>
 			<name>Medic&apos;s Staff</name>
-			<text>Recruitment — When Medic&apos;s Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+			<text>Recruitment — When Medic&apos;s Staff enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
 Equipped creature has lifelink.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
 Equip {3}</text>
@@ -3004,8 +3004,8 @@ When Rhodes Island Custody enters, exile target non-land permanent until Rhodes 
 		<card>
 			<name>Stable Esthesia</name>
 			<text>Skill Activation — Whenever you cast a spell with mana value 4 or greater, choose one — 
-• Untap target creature, it gains vigilance until end of turn.
-• Tap and put a stun counter on target creature.</text>
+• Tap and put a stun counter on target creature.
+• Scry 1</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/171.jpg" num="216">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3039,8 +3039,7 @@ Equip {2}</text>
 		</card>
 		<card>
 			<name>Scientific Investigator</name>
-			<text>When Scientific Investigator enters, create a 1/1 colorless Machina artifact creature token.
-Artifact creatures you control have flying.
+			<text>When Scientific Investigator enters, create a 1/1 colorless Drone artifact creature token with flying.
 Whenever a nontoken artifact enters under your control, you may draw a card.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/173.jpg" num="75">ASV</set>
 			<prop>
@@ -3234,7 +3233,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, ano
 		<card>
 			<name>S.W.E.E.P. Assassin</name>
 			<text>Flash
-When S.W.E.E.P. Assassin enters, destroy target creature an opponent controls.</text>
+When S.W.E.E.P. Assassin enters, you may destroy target creature with power 3 or less.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/184.jpg" num="119">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3566,7 +3565,7 @@ Pyrrhic Blast deals damage equal to the sacrificed creature&apos;s power to any 
 		<card>
 			<name>Diligent Tinkering</name>
 			<text>Exile the top three cards of your library. Until the end of your next turn, you may play those cards.
-Create four Originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+Create four tapped Originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/203.jpg" num="137">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3582,7 +3581,7 @@ Create four Originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life,
 		</card>
 		<card>
 			<name>Sarkaz Sentinel</name>
-			<text>Whenever you attack with one or more creatures, create an Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)
+			<text>Whenever you attack with one or more creatures, create a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)
 Whenever you sacrifice a permanent, creatures you control get +1/+0 until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/204.jpg" num="224">ASV</set>
 			<prop>
@@ -3740,7 +3739,7 @@ Whenever you gain life, target creature you control gets +X/+X until end of turn
 		<card>
 			<name>Vanguard Operator</name>
 			<text>Flash
-You may cast Equipment spells as though they had flash.</text>
+When Vanguard Operator enters, you may attach target Equipment you control to target creature you control.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/213.jpg" num="38">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3792,7 +3791,7 @@ Revolt — If a permanent left the battlefield under your control this turn, you
 		</card>
 		<card>
 			<name>Bionics Engineer</name>
-			<text>When Bionics Engineer enters, create a 1/1 colorless Machina artifact creature token.
+			<text>When Bionics Engineer enters, create a 1/1 colorless Construct artifact creature token.
 {2}{W}{U}, {T}, Tap an artifact creature you control: Tap and put a stun counter on target creature.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/216.jpg" num="212">ASV</set>
 			<prop>
@@ -3829,7 +3828,7 @@ Whenever Yeti Icecleaver deals combat damage to a player, destroy target creatur
 		<card>
 			<name>Hateful Avenger</name>
 			<text>Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
-Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn.</text>
+Whenever you attack with Hateful Avenger, if it has two or more +1/+1 counters on it then it gains double strike until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/218.jpg" num="223">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4051,8 +4050,7 @@ Equip {2}</text>
 		</card>
 		<card>
 			<name>Mobile Tactical Hangar</name>
-			<text>When Mobile Tactical Hangar enters, create two 1/1 colorless Machina artifact creature tokens.
-Machina creatures you control have flying.
+			<text>When Mobile Tactical Hangar enters, create two 1/1 colorless Drone artifact creature tokens with flying.
 {1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/231.jpg" num="65">ASV</set>
 			<prop>
@@ -4926,10 +4924,9 @@ Equip {1}</text>
 		</card>
 		<card>
 			<name>Chi Xiao, Dragon-Slayer</name>
-			<text>Whenever equipped creature attacks, add {R} equal to the power of equipped creature. Until end of turn, you don&apos;t lose mana as steps and phases end.
-{10}: Equipped creature deals 5 damage to any target.
-Equip legendary creature {R}
-Equip {R}{R}</text>
+			<text>Whenever equipped creature attacks, until end of turn equipped creature has base power and toughness 4/4 gains flying and becomes a Dragon in addition to its other creature types.
+Equip legendary creature {1}{R}
+Equip {1}{R}{R}</text>
 			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/280.jpg" num="134">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -5176,7 +5173,7 @@ At the beginning of each end step, if there are three or more tide counters on T
 		<card>
 			<name>Nightingale of the Followers</name>
 			<text>Whenever another permanent enters under your control, you gain 1 life.
-Skill Activation — Whenever you cast a spell with mana value 4 or greater, another target creature you control gains hexproof until the beginning of your next turn. Create a 0/3 wall artifact creature token with defender.</text>
+Skill Activation — Whenever you cast a spell with mana value 4 or greater, another target creature you control gains hexproof until the beginning of your next turn. Create a 0/3 colorless Wall artifact creature token with defender.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/294.jpg" num="235">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -5598,8 +5595,8 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>3UU</manacost>
-				<cmc>5</cmc>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 			</prop>
@@ -5621,6 +5618,183 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mercenary Ally ASV</name>
+			<text></text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/322.jpg" num="1">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Mercenary Ally</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Bomb ASV</name>
+			<text>{2B}{2R}, Sacrifice this artifact: Deal 1 damage to target creature.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/323.jpg" num="2">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Bomb</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Rebel ASV</name>
+			<text>When this creature dies, it deals 1 damage to any target.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/324.jpg" num="3">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Rebel</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Clue ASV</name>
+			<text>{2}, Sacrifice this token: Draw a card.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/325.jpg" num="4">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Clue</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Food ASV</name>
+			<text>{2}, {T}, Sacrifice this token: You gain 3 life.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/326.jpg" num="7">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Food</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Golem ASV</name>
+			<text></text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/327.jpg" num="8">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Contruct ASV</name>
+			<text></text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/328.jpg" num="5">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Originium ASV</name>
+			<text>{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/329.jpg" num="9">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Originium</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Treasure ASV</name>
+			<text>{T}, Sacrifice this token: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/330.jpg" num="10">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Wall ASV</name>
+			<text>Defender</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/331.jpg" num="11">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Wall</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Drone ASV</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/332.jpg" num="6">ASV</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
 		</card>
 	</cards>
 </cockatrice_carddatabase>

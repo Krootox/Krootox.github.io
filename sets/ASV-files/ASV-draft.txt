@@ -383,7 +383,7 @@
 		{
 			"name": "Ice Nova",
 			"rarity": "uncommon",
-			"mana_cost": "{3}{U}{U}",
+			"mana_cost": "{4}{U}{U}",
 			"type": "Sorcery",
 			"collector_number": "57",
 			"image_uris": {
@@ -3200,7 +3200,7 @@
 		{
 			"name": "Ice Nova",
 			"rarity": "uncommon",
-			"mana_cost": "{3}{U}{U}",
+			"mana_cost": "{4}{U}{U}",
 			"type": "Sorcery",
 			"collector_number": "56",
 			"image_uris": {
@@ -3215,6 +3215,116 @@
 			"collector_number": "58",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/321.jpg"
+			}
+		},
+		{
+			"name": "Mercenary Ally",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Mercenary Ally",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/322.jpg"
+			}
+		},
+		{
+			"name": "Bomb",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Bomb",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/323.jpg"
+			}
+		},
+		{
+			"name": "Rebel",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Rebel",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/324.jpg"
+			}
+		},
+		{
+			"name": "Clue",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Clue",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/325.jpg"
+			}
+		},
+		{
+			"name": "Food",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Food",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/326.jpg"
+			}
+		},
+		{
+			"name": "Golem",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Golem",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/327.jpg"
+			}
+		},
+		{
+			"name": "Contruct",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Construct",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/328.jpg"
+			}
+		},
+		{
+			"name": "Originium",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Originium",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/329.jpg"
+			}
+		},
+		{
+			"name": "Treasure",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Treasure",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/330.jpg"
+			}
+		},
+		{
+			"name": "Wall",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Wall",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/331.jpg"
+			}
+		},
+		{
+			"name": "Drone",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Drone",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://krootox.github.io/sets/ASV-files/img/332.jpg"
 			}
 		}
 	]

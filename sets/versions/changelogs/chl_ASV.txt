@@ -1,4 +1,186 @@
-﻿VERSION 37 CHANGELOG
+﻿VERSION 38 CHANGELOG
+====================
+
+Mercenary Ally added.
+Bomb added.
+Rebel added.
+Clue added.
+Food added.
+Golem added.
+Contruct added.
+Originium added.
+Treasure added.
+Wall added.
+Drone added.
+
+
+W, the Renegade
+rules_text: At the beginning of your upkeep, create a Bomb artifact token with “{2B}{2R}, {T}, [i]Sacrifice this artifact[/i]: Deal 2 damage to target creature, if that creature is tapped then remove it from combat and put a stun counter on it.”
+If W, the Renegade would die, instead sacrifice all artifact tokens you control. W deals damage to you equal to the number of artifacts sacrificed this way, then target opponent gains control of W, the Renegade => At the beginning of your upkeep, create a Bomb artifact token with “{2B}{2R}, {T}, [i]Sacrifice this artifact[/i]: Deal 1 damage to any target.”
+If W, the Renegade would die, instead sacrifice all artifact tokens you control. W deals damage to you equal to the number of artifacts sacrificed this way, then target opponent gains control of W, the Renegade
+
+Penguin Logistics Idol
+
+Street Punk Rocker
+
+Serviceman Hoshiguma
+
+Ice Nova
+cost: {3}{U}{U} => {4}{U}{U}
+
+Lungmen Firefighter
+
+Chernobog Delinquent
+
+Agency Bodyguard
+
+Lungmen Guardsmen
+
+Blacksteel Trainee
+
+Preparedness Averts Peril
+
+Scout Operator
+
+Fishmarket Barter
+
+Disdainful Stroke
+
+Rat King's Guile
+
+Become Anew
+
+Partial Necrosis
+
+Rhine Labs Roboticist
+rules_text: When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless Machina artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target. => When Rhine Labs Roboticist enters, choose one — 
+• Create a 1/1 colorless Construct artifact creature token.
+• Sacrifice an artifact you control. If you do then Rhine Labs Roboticist deals 2 damage to any target.
+
+Columbian Cutter
+
+Higashi Defector
+
+Certainty in Cinders
+
+Medic's Staff
+rules_text: [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Ally creature token and attach this equipment to it.
+Equipped creature has lifelink.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Equip {3} => [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature has lifelink.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Equip {3}
+
+Steel City Escort
+
+Martial Arts Star
+
+Patriot's End
+
+Stable Esthesia
+rules_text: [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, choose one — 
+• Untap target creature, it gains vigilance until end of turn.
+• Tap and put a stun counter on target creature. => [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, choose one — 
+• Tap and put a stun counter on target creature.
+• Scry 1
+
+Scientific Investigator
+rules_text: When Scientific Investigator enters, create a 1/1 colorless Machina artifact creature token.
+Artifact creatures you control have flying.
+Whenever a nontoken artifact enters under your control, you may draw a card. => When Scientific Investigator enters, create a 1/1 colorless Drone artifact creature token with flying.
+Whenever a nontoken artifact enters under your control, you may draw a card.
+
+Karlan Climber
+
+Inam Committee Chief
+
+Hide the Evidence
+
+Perfect Operation
+
+S.W.E.E.P. Assassin
+rules_text: Flash
+When S.W.E.E.P. Assassin enters, destroy target creature an opponent controls. => Flash
+When S.W.E.E.P. Assassin enters, you may destroy target creature with power 3 or less.
+
+Impatient Tianshi
+
+Sarkaz Battlechaser
+
+Warcaster Agent
+
+Diligent Tinkering
+rules_text: Exile the top three cards of your library. Until the end of your next turn, you may play those cards.
+Create four Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Exile the top three cards of your library. Until the end of your next turn, you may play those cards.
+Create four tapped Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Sarkaz Sentinel
+rules_text: Whenever you attack with one or more creatures, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Whenever you sacrifice a permanent, creatures you control get +1/+0 until end of turn. => Whenever you attack with one or more creatures, create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Whenever you sacrifice a permanent, creatures you control get +1/+0 until end of turn.
+
+Mossback Beast
+
+Vanguard Operator
+rules_text: Flash
+You may cast Equipment spells as though they had flash. => Flash
+When Vanguard Operator enters, you may attach target Equipment you control to target creature you control.
+
+Bionics Engineer
+rules_text: When Bionics Engineer enters, create a 1/1 colorless Machina artifact creature token.
+{2}{W}{U}, {T}, Tap an artifact creature you control: Tap and put a stun counter on target creature. => When Bionics Engineer enters, create a 1/1 colorless Construct artifact creature token.
+{2}{W}{U}, {T}, Tap an artifact creature you control: Tap and put a stun counter on target creature.
+
+Hateful Avenger
+rules_text: Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has three or more +1/+1 counters on it then it gains double strike until end of turn. => Whenever a creature you control dies, put a +1/+1 counter on Hateful Avenger.
+Whenever you attack with Hateful Avenger, if it has two or more +1/+1 counters on it then it gains double strike until end of turn.
+
+Mobile Tactical Hangar
+rules_text: When Mobile Tactical Hangar enters, create two 1/1 colorless Machina artifact creature tokens.
+Machina creatures you control have flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token. => When Mobile Tactical Hangar enters, create two 1/1 colorless Drone artifact creature tokens with flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token.
+
+Shining, Confessor Exile
+
+Shadowless
+
+Necessary Solutions
+
+Convolution
+
+Lin Grey, Rat King
+
+Chi Xiao, Dragon-Slayer
+rules_text: Whenever equipped creature attacks, add {R} equal to the power of equipped creature. Until end of turn, you don't lose mana as steps and phases end.
+{10}: Equipped creature deals 5 damage to any target.
+Equip legendary creature {R}
+Equip {R}{R} => Whenever equipped creature attacks, until end of turn equipped creature has base power and toughness 4/4 gains flying and becomes a Dragon in addition to its other creature types.
+Equip legendary creature {1}{R}
+Equip {1}{R}{R}
+
+Rescue from Stasis
+
+Mephisto, the Singer
+
+Roaring Flare
+
+Nightingale of the Followers
+rules_text: Whenever another permanent enters under your control, you gain 1 life.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, another target creature you control gains hexproof until the beginning of your next turn. Create a 0/3 wall artifact creature token with defender. => Whenever another permanent enters under your control, you gain 1 life.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, another target creature you control gains hexproof until the beginning of your next turn. Create a 0/3 colorless Wall artifact creature token with defender.
+
+Mr. Hellagur
+
+Ice Nova
+cost: {3}{U}{U} => {4}{U}{U}
+
+
+VERSION 37 CHANGELOG
 ====================
 
 Lungmen Response added.

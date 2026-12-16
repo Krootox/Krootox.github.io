@@ -2780,6 +2780,119 @@
     {
         "card_name": "er"
     },
+    "a->token",
+    {
+        "card_name": "Clue",
+        "number": 4,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "325"
+    },
+    {
+        "card_name": "Contruct",
+        "number": 5,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "328"
+    },
+    {
+        "card_name": "Drone",
+        "number": 6,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "332"
+    },
+    {
+        "card_name": "Food",
+        "number": 7,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "326"
+    },
+    {
+        "card_name": "Golem",
+        "number": 8,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "327"
+    },
+    {
+        "card_name": "Originium",
+        "number": 9,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "329"
+    },
+    {
+        "card_name": "Treasure",
+        "number": 10,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "330"
+    },
+    {
+        "card_name": "Wall",
+        "number": 11,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "331"
+    },
+    {
+        "card_name": "Mercenary Ally",
+        "number": 1,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "322"
+    },
+    {
+        "card_name": "Rebel",
+        "number": 3,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "324"
+    },
+    {
+        "card_name": "Bomb",
+        "number": 2,
+        "shape": "token",
+        "set": "ASV",
+        "rotated": false,
+        "position": "323"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
     {
         "card_name": "er"
     }
