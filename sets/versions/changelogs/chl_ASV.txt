@@ -1,4 +1,120 @@
-﻿VERSION 38 CHANGELOG
+﻿VERSION 39 CHANGELOG
+====================
+
+
+
+Sarkaz Centurion
+cost: {2}{B}{B}{B}{B} => {3}{B}{B}{B}
+rules_text: Menace, deathtouch
+When Sarkaz Centurion enters, create three Originium tokens, then up to one target creature gets -X/-X until end of turn where X is the number of Originium tokens you control. => Menace, deathtouch
+When Sarkaz Centurion enters, create three tapped Originium tokens, then up to one target creature gets -X/-X until end of turn where X is the number of Originium tokens you control.
+
+Penguin Protector
+rules_text: Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i] => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Garden Perfumer
+rules_text: At the beginning of your upkeep, you gain 1 life.
+{G}{W}, {T}: Create a white 2/2 Mercenary Ally creature token. You may only use this ability if you have gained 2 or more life this turn. => At the beginning of your upkeep, you gain 1 life.
+{G}{W}, {T}: Create a 2/2 white Mercenary Ally creature token. You may only use this ability if you have gained 2 or more life this turn.
+
+Ch'en Hui-chieh
+
+Doctor Kal'tsit
+rules_text: When Doctor Kal'tsit enters, create a colorless 1/1 Machina artifact creature token and put X +1/+1 counters on it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, gain 1 life and put a +1/+1 counter on a creature you control.
+At the beginning of your end step, you may tap and remove a counter from an untapped creature you control, if you do then draw a card. => When Doctor Kal'tsit enters, create a colorless 1/1 Construct artifact creature token and put X +1/+1 counters on it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, gain 1 life and put a +1/+1 counter on a creature you control.
+At the beginning of your end step, you may tap and remove a counter from an untapped creature you control, if you do then draw a card.
+
+Knight of the Followers
+
+Big Bob
+rules_text: When Big Bob enters create a number of red 1/1 Rebel creature tokens with “When this creature dies, deal 1 damage to any target” equal to the number of creature cards in all graveyards.
+Whenever Big Bob or another nontoken creature you control leaves the battlefield create a Food token. => When Big Bob enters create a number of red 1/1 Rebel creature tokens with “When this creature dies, deal 1 damage to any target” equal to the number of creature cards in all graveyards.
+Whenever a nontoken creature you control leaves the battlefield create a Food token.
+
+Siestan Therapist
+rules_text: [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, choose one — 
+• Create a Food token.
+• Proliferate [i](To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+• Remove all counters from a creature you control. => [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, choose one —
+• Put a +1/+1 counter on target creature you control.
+• Remove all counters from a creature you control.
+• Create a Food token.
+
+Viral Videographer
+rules_text: Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Viral Videographer enters, create a 1/1 colorless Machina artifact creature token. => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Viral Videographer enters, create a 1/1 colorless Construct artifact creature token.
+
+Guardian Ninja
+rules_text: Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Lungmen Response
+rules_text: Sneak {W} [i](You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target tapped creature. => Sneak {W} [i](You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Destroy target tapped creature.
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Woven Shadow
+rules_text: Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Destroy target creature.
+Draw a card.
+
+Avenger's Katana
+rules_text: Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and double strike.
+Equip {2} => Equipped creature has first strike.
+If you have less than or equal to half your starting life total, equipped creature gets +3/+0 and has double strike.
+Equip {2}
+
+Mephisto, Reunion Captain
+rules_text: Zombies you control have lifelink.
+Whenever a creature you control dies, create an Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. It becomes a zombie in addition to its other creature types. => Lifelink
+Whenever a creature you control dies, create an Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter.
+
+Faust, Phantom Sniper
+
+Inspiring Call
+
+Enciodes Silverash
+
+Mr. Lee, Lungmen Detective
+rules_text: {T}, Put a stun counter on Mr. Lee, Lungmen Detective: Creature cards in your hand gain Sneak {2}{U}{B} until end of turn.
+{2}{W}{U}, Remove a stun counter from a creature you control: Tap and put a stun counter on target creature you don't control.
+At the beginning of your end step, if a creature you control dealt damage to a player this turn, create a Clue token. => {T}, Put a stun counter on Mr. Lee, Lungmen Detective: Creature cards in your hand gain Sneak {2}{U}{B} until end of turn.
+{2}{W}{U}, Remove a stun counter from Mr. Lee, Lungmen Detective: Tap and put a stun counter on target creature you don't control.
+At the beginning of your end step, if a creature you control dealt damage to a player this turn, create a Clue token.
+
+Lappland, Rogue Mafioso
+
+Foiled Fury
+
+The Birth of Tragedy
+
+Annihilation Operation
+cost: {2}{R} => {3}{R}{R}
+rules_text: Enchant player
+At the beginning of enchanted player's upkeep, each other player creates a black 1/1 Mercenary creature token then put a time counter on Annihilation Operation.
+At the beginning of enchanted player's end step, if Annihilation Operation has 5 or more time counters then sacrifice Annihilation Operation. => Enchant player
+Whenever a player attacks enchanted player with one or more creatures. That player creates a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target” tapped and attacking.
+
+Inspiring Call
+
+
+VERSION 38 CHANGELOG
 ====================
 
 Mercenary Ally added.
