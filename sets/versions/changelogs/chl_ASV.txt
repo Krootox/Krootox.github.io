@@ -1,4 +1,107 @@
-﻿VERSION 39 CHANGELOG
+﻿VERSION 40 CHANGELOG
+====================
+
+
+
+Reunion Airborne Soldier
+
+Emperor, Logistics Kingpin
+rules_text: Indestructible
+At the beginning of your upkeep, you may exile target creature you control then return that card to the battlefield under your control.
+Whenever another mercenary enters under your control, you may create a token copy of target nontoken equipment or vehicle. . => Indestructible
+At the beginning of your upkeep, you may exile target creature you control then return that card to the battlefield under your control. If that creature is a Mercenary, then you may create a token copy of target nontoken artifact.
+
+Penguin Protector
+rules_text: Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i] => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Viral Videographer
+rules_text: Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Viral Videographer enters, create a 1/1 colorless Construct artifact creature token. => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Viral Videographer enters, create a 1/1 colorless Construct artifact creature token.
+
+Agency Bodyguard
+rules_text: Flash
+When Agency Bodyguard enters, return a creature you control to its owner's hand. => Flash
+When Agency Bodyguard enters, target creature you control gets +0/+1 until end of turn.
+
+Guardian Ninja
+rules_text: Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand. => Sneak {2}{B} [i](You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.
+
+Lungmen Response
+rules_text: Sneak {W} [i](You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Destroy target tapped creature. => Sneak {W} [i](You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target tapped creature.
+
+Reunion Sabotage
+rules_text: Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card. => Sneak {B} [i](You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.
+
+Committee Salvage
+cost: {2}{G} => {4}{G}{G}
+rules_text: Return target card from your graveyard to your hand.
+If you control a creature with 4 or more power, instead return three cards from your graveyard to your hand. => Destroy all artifacts and enchantments.
+If you control a creature with 4 or more power, return target card from your graveyard to your hand.
+
+Medic's Staff
+rules_text: [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Equipped creature has lifelink.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Equip {3} => [i]Recruitment[/i] — When Medic's Staff enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, equipped creature gains lifelink until end of turn.
+Equip {3}
+
+Hide the Evidence
+rules_text: Improvise [i](Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)[/i]
+Target creature or artifact's owner puts it on their choice of the top or bottom of their library. => This spell costs {1} less to cast for each nontoken artifact you control.
+Target creature or artifact's owner puts it on their choice of the top or bottom of their library.
+
+Vacationing Mercenary
+rules_text: Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+When Vacationing Mercenary enters, you may return target creature you control to your hand. => When Vacationing Mercenary enters, you may return target creature you control to your hand.
+Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.
+
+Woven Shadow
+rules_text: Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)[/i]
+Destroy target creature.
+Draw a card. => Sneak {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Destroy target creature.
+Draw a card.
+
+Stinging Shock
+rules_text: Deal 2 damage to any target.
+[i]Revolt[/i] — Deal 4 damage instead if a permanent left the battlefield under your control this turn. => Deal 2 damage to any target.
+[i]Revolt[/i] — Deal 3 damage instead if a permanent left the battlefield under your control this turn.
+
+Mobile Tactical Hangar
+rules_text: When Mobile Tactical Hangar enters, create two 1/1 colorless Drone artifact creature tokens with flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token. => When Mobile Tactical Hangar enters, create two 1/1 colorless Drone artifact creature tokens with flying.
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token with flying.
+
+Lavender's Fragrance
+rules_text: If you would gain life, you gain twice that much life instead.
+If you have 10 or more life than your starting life total, creatures you control get +2/+2. => At the beginning of your upkeep, you gain 1 life.
+If you would gain life, you gain twice that much life instead.
+If you have 10 or more life than your starting life total, creatures you control get +2/+2.
+
+Flexible Camouflage
+rules_text: [i]Recruitment[/i] — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Equip {2} => [i]Recruitment[/i] — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
+Sacrifice an Originium token: Equipped creature gets +1/+1 and menace until end of turn.
+Equip {2}
+
+Annihilation Operation
+rules_text: Enchant player
+Whenever a player attacks enchanted player with one or more creatures. That player creates a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target” tapped and attacking. => Enchant player
+Whenever a player attacks enchanted player with one or more creatures, that player creates a 1/1 red Rebel creature token with “When this creature dies, it deals 1 damage to any target” tapped and attacking.
+
+
+VERSION 39 CHANGELOG
 ====================
 
 

@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-18</releasedate>
+			<releasedate>2026-12-21</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -338,8 +338,7 @@ When Sarkaz Centurion enters, create three tapped Originium tokens, then up to o
 		<card>
 			<name>Emperor, Logistics Kingpin</name>
 			<text>Indestructible
-At the beginning of your upkeep, you may exile target creature you control then return that card to the battlefield under your control.
-Whenever another mercenary enters under your control, you may create a token copy of target nontoken equipment or vehicle. .</text>
+At the beginning of your upkeep, you may exile target creature you control then return that card to the battlefield under your control. If that creature is a Mercenary, then you may create a token copy of target nontoken artifact.</text>
 			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/18.jpg" num="266">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -392,7 +391,7 @@ When Texas, Taciturn Messenger enters, tap up to two target creatures then put a
 		</card>
 		<card>
 			<name>Penguin Protector</name>
-			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/21.jpg" num="23">ASV</set>
 			<prop>
@@ -1134,7 +1133,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		</card>
 		<card>
 			<name>Viral Videographer</name>
-			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 When Viral Videographer enters, create a 1/1 colorless Construct artifact creature token.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/62.jpg" num="40">ASV</set>
 			<prop>
@@ -1153,7 +1152,7 @@ When Viral Videographer enters, create a 1/1 colorless Construct artifact creatu
 		<card>
 			<name>Agency Bodyguard</name>
 			<text>Flash
-When Agency Bodyguard enters, return a creature you control to its owner&apos;s hand.</text>
+When Agency Bodyguard enters, target creature you control gets +0/+1 until end of turn.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/63.jpg" num="1">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -1348,7 +1347,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, you
 		</card>
 		<card>
 			<name>Guardian Ninja</name>
-			<text>Sneak {2}{B} (You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+			<text>Sneak {2}{B} (You may cast this spell for {2}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 When Guardian Ninja enters, if it was cast for its sneak cost, then you may return target creature card from your graveyard to your hand.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/74.jpg" num="101">ASV</set>
 			<prop>
@@ -1475,7 +1474,7 @@ Equip {2}</text>
 		</card>
 		<card>
 			<name>Lungmen Response</name>
-			<text>Sneak {W} (You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step.)
+			<text>Sneak {W} (You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 Destroy target tapped creature.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/81.jpg" num="18">ASV</set>
 			<prop>
@@ -2222,7 +2221,7 @@ Target creature you control gets +X/+0 until end of turn, where X is the number 
 		</card>
 		<card>
 			<name>Reunion Sabotage</name>
-			<text>Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)
+			<text>Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 Target opponent reveals their hand. You may choose a nonland card from it. That player discards that card.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/125.jpg" num="117">ASV</set>
 			<prop>
@@ -2465,16 +2464,16 @@ Revolt — If a permanent left the battlefield under your control this turn, the
 		</card>
 		<card>
 			<name>Committee Salvage</name>
-			<text>Return target card from your graveyard to your hand.
-If you control a creature with 4 or more power, instead return three cards from your graveyard to your hand.</text>
+			<text>Destroy all artifacts and enchantments.
+If you control a creature with 4 or more power, return target card from your graveyard to your hand.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/139.jpg" num="178">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>2G</manacost>
-				<cmc>3</cmc>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -2570,8 +2569,7 @@ At the beginning of combat, if Overgrown City-Plate is a creature, then create t
 		<card>
 			<name>Medic&apos;s Staff</name>
 			<text>Recruitment — When Medic&apos;s Staff enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
-Equipped creature has lifelink.
-Skill Activation — Whenever you cast a spell with mana value 4 or greater, you gain 2 life.
+Skill Activation — Whenever you cast a spell with mana value 4 or greater, equipped creature gains lifelink until end of turn.
 Equip {3}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/145.jpg" num="283">ASV</set>
 			<prop>
@@ -3180,7 +3178,7 @@ Search your library for an artifact card, put that card onto the battlefield, th
 		</card>
 		<card>
 			<name>Hide the Evidence</name>
-			<text>Improvise (Your artifacts can help cast this spell. Each artifact you tap after you&apos;re done activating mana abilities pays for {1}.)
+			<text>This spell costs {1} less to cast for each nontoken artifact you control.
 Target creature or artifact&apos;s owner puts it on their choice of the top or bottom of their library.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/181.jpg" num="54">ASV</set>
 			<prop>
@@ -3250,8 +3248,8 @@ When S.W.E.E.P. Assassin enters, you may destroy target creature with power 3 or
 		</card>
 		<card>
 			<name>Vacationing Mercenary</name>
-			<text>Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.
-When Vacationing Mercenary enters, you may return target creature you control to your hand.</text>
+			<text>When Vacationing Mercenary enters, you may return target creature you control to your hand.
+Whenever another creature enters under your control, target Mercenary creature you control gains menace until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/185.jpg" num="242">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3337,7 +3335,7 @@ Each player discards a card, then you make an Originium token for each land card
 		</card>
 		<card>
 			<name>Woven Shadow</name>
-			<text>Sneak {1}{B}{B} (You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)
+			<text>Sneak {1}{B}{B} (You may cast this spell for {1}{B}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 Destroy target creature.
 Draw a card.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/190.jpg" num="127">ASV</set>
@@ -3496,7 +3494,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, tar
 		<card>
 			<name>Stinging Shock</name>
 			<text>Deal 2 damage to any target.
-Revolt — Deal 4 damage instead if a permanent left the battlefield under your control this turn.</text>
+Revolt — Deal 3 damage instead if a permanent left the battlefield under your control this turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/199.jpg" num="164">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4051,7 +4049,7 @@ Equip {2}</text>
 		<card>
 			<name>Mobile Tactical Hangar</name>
 			<text>When Mobile Tactical Hangar enters, create two 1/1 colorless Drone artifact creature tokens with flying.
-{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token.</text>
+{1}{U}, {T}, Sacrifice another nontoken artifact: Create a 1/1 colorless drone artifact creature token with flying.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/231.jpg" num="65">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -4299,7 +4297,8 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>Lavender&apos;s Fragrance</name>
-			<text>If you would gain life, you gain twice that much life instead.
+			<text>At the beginning of your upkeep, you gain 1 life.
+If you would gain life, you gain twice that much life instead.
 If you have 10 or more life than your starting life total, creatures you control get +2/+2.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/245.jpg" num="233">ASV</set>
 			<prop>
@@ -4512,7 +4511,7 @@ If a source you control would deal damage to a permanent or player, it deals dou
 		<card>
 			<name>Flexible Camouflage</name>
 			<text>Recruitment — When Flexible Camouflage enters, create a 2/2 white Mercenary Ally creature token and attach this equipment to it.
-Sacrifice an Artifact: Equipped creature gets +1/+1 and cannot be blocked until end of turn.
+Sacrifice an Originium token: Equipped creature gets +1/+1 and menace until end of turn.
 Equip {2}</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/257.jpg" num="99">ASV</set>
 			<prop>
@@ -5455,7 +5454,7 @@ At the beginning of enchanted player&apos;s upkeep, choose one that hasn&apos;t 
 		<card>
 			<name>Annihilation Operation</name>
 			<text>Enchant player
-Whenever a player attacks enchanted player with one or more creatures. That player creates a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target&quot; tapped and attacking.</text>
+Whenever a player attacks enchanted player with one or more creatures, that player creates a 1/1 red Rebel creature token with &quot;When this creature dies, it deals 1 damage to any target&quot; tapped and attacking.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/312.jpg" num="128">ASV</set>
 			<prop>
 				<layout>normal</layout>

@@ -1393,7 +1393,7 @@
 		{
 			"name": "Committee Salvage",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{4}{G}{G}",
 			"type": "Sorcery",
 			"collector_number": "178",
 			"image_uris": {
