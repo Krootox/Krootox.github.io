@@ -3,9 +3,9 @@
 		{
 			"name": "Tiacauh Healer",
 			"rarity": "common",
-			"mana_cost": "{1}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Creature — Crocodile Shaman Ally",
-			"collector_number": "201",
+			"collector_number": "200",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/0.jpg"
 			}
@@ -15,7 +15,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}",
 			"type": "Creature — Dwarf Scout Ally",
-			"collector_number": "182",
+			"collector_number": "181",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/1.jpg"
 			}
@@ -61,11 +61,11 @@
 			}
 		},
 		{
-			"name": "Rabid Hound",
+			"name": "Reunion Hound",
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Creature — Dog Beast Rebel",
-			"collector_number": "151",
+			"collector_number": "154",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/6.jpg"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}{R}",
 			"type": "Creature — Lizard Rebel Warrior",
-			"collector_number": "154",
+			"collector_number": "153",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/7.jpg"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Ox Mercenary",
-			"collector_number": "23",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/21.jpg"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{W}",
 			"type": "Creature — Cat Bard Mercenary",
-			"collector_number": "22",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/22.jpg"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Instant",
-			"collector_number": "184",
+			"collector_number": "183",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/24.jpg"
 			}
@@ -255,7 +255,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Bear Warrior",
-			"collector_number": "204",
+			"collector_number": "203",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/25.jpg"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Legendary Creature — Ogre Soldier",
-			"collector_number": "29",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/34.jpg"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Drake Mercenary Ally",
-			"collector_number": "174",
+			"collector_number": "173",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/45.jpg"
 			}
@@ -505,7 +505,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Bird Scout Ally",
-			"collector_number": "179",
+			"collector_number": "178",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/50.jpg"
 			}
@@ -525,7 +525,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Creature — Horse Knight Ally",
-			"collector_number": "15",
+			"collector_number": "14",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/52.jpg"
 			}
@@ -545,7 +545,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{G}{G}{G}",
 			"type": "Legendary Creature — Rebel Warrior",
-			"collector_number": "173",
+			"collector_number": "172",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/54.jpg"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Warrior Wizard Ally",
-			"collector_number": "26",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/60.jpg"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Elk Ox Mercenary",
-			"collector_number": "14",
+			"collector_number": "13",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/61.jpg"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Bear Citizen",
-			"collector_number": "35",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/64.jpg"
 			}
@@ -655,7 +655,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Dragon Soldier",
-			"collector_number": "17",
+			"collector_number": "16",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/65.jpg"
 			}
@@ -665,7 +665,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "24",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/66.jpg"
 			}
@@ -681,11 +681,11 @@
 			}
 		},
 		{
-			"name": "Caster Operator",
+			"name": "Tactical Hound",
 			"rarity": "common",
 			"mana_cost": "{W}",
-			"type": "Creature — Lizard Wizard Ally",
-			"collector_number": "5",
+			"type": "Creature — Dog Beast Mercenary",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/68.jpg"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Fox Cleric Ally",
-			"collector_number": "20",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/69.jpg"
 			}
@@ -805,7 +805,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "12",
+			"collector_number": "11",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/80.jpg"
 			}
@@ -815,7 +815,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "18",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/81.jpg"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Sorcery",
-			"collector_number": "19",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/82.jpg"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/83.jpg"
 			}
@@ -845,7 +845,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Instant",
-			"collector_number": "9",
+			"collector_number": "8",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/84.jpg"
 			}
@@ -865,7 +865,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}",
 			"type": "Sorcery",
-			"collector_number": "7",
+			"collector_number": "6",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/86.jpg"
 			}
@@ -885,7 +885,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Demon Scout Ally",
-			"collector_number": "28",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/88.jpg"
 			}
@@ -1165,7 +1165,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Cat Rebel Soldier",
-			"collector_number": "153",
+			"collector_number": "152",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/116.jpg"
 			}
@@ -1175,7 +1175,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Sorcery",
-			"collector_number": "156",
+			"collector_number": "155",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/117.jpg"
 			}
@@ -1215,7 +1215,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Instant",
-			"collector_number": "152",
+			"collector_number": "151",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/121.jpg"
 			}
@@ -1275,17 +1275,17 @@
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Creature — Slug",
-			"collector_number": "190",
+			"collector_number": "189",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/127.jpg"
 			}
 		},
 		{
-			"name": "Acidic Originium Slug",
+			"name": "Youthful Florist",
 			"rarity": "common",
-			"mana_cost": "{2}{G}",
-			"type": "Creature — Slug",
-			"collector_number": "171",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Dog Druid Ally",
+			"collector_number": "211",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/128.jpg"
 			}
@@ -1295,7 +1295,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Hyena Rebel Rogue",
-			"collector_number": "193",
+			"collector_number": "192",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/129.jpg"
 			}
@@ -1305,7 +1305,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Demon Rebel Scout",
-			"collector_number": "185",
+			"collector_number": "184",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/130.jpg"
 			}
@@ -1314,8 +1314,8 @@
 			"name": "Wayward Archausauria",
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
-			"type": "Creature — Crocodile Warrior Ally",
-			"collector_number": "210",
+			"type": "Creature — Crocodile Warrior",
+			"collector_number": "209",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/131.jpg"
 			}
@@ -1325,7 +1325,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Wolf Ranger",
-			"collector_number": "177",
+			"collector_number": "176",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/132.jpg"
 			}
@@ -1335,7 +1335,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Elk Ranger Ally",
-			"collector_number": "180",
+			"collector_number": "179",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/133.jpg"
 			}
@@ -1345,7 +1345,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Bear",
-			"collector_number": "205",
+			"collector_number": "204",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/134.jpg"
 			}
@@ -1355,7 +1355,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
 			"type": "Creature — Crocodile Warrior",
-			"collector_number": "202",
+			"collector_number": "201",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/135.jpg"
 			}
@@ -1365,7 +1365,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Sorcery",
-			"collector_number": "197",
+			"collector_number": "196",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/136.jpg"
 			}
@@ -1375,7 +1375,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "191",
+			"collector_number": "190",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/137.jpg"
 			}
@@ -1385,7 +1385,7 @@
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "196",
+			"collector_number": "195",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/138.jpg"
 			}
@@ -1395,7 +1395,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "178",
+			"collector_number": "177",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/139.jpg"
 			}
@@ -1405,7 +1405,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Instant",
-			"collector_number": "175",
+			"collector_number": "174",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/140.jpg"
 			}
@@ -1415,7 +1415,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
 			"type": "Sorcery",
-			"collector_number": "203",
+			"collector_number": "202",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/141.jpg"
 			}
@@ -1425,7 +1425,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Instant",
-			"collector_number": "181",
+			"collector_number": "180",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/142.jpg"
 			}
@@ -1435,7 +1435,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Enchantment — Aura",
-			"collector_number": "192",
+			"collector_number": "191",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/143.jpg"
 			}
@@ -1645,7 +1645,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Creature — Rabbit Ranger Ally",
-			"collector_number": "34",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/164.jpg"
 			}
@@ -1655,7 +1655,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{W}",
 			"type": "Creature — Bird Mercenary Archer",
-			"collector_number": "11",
+			"collector_number": "10",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/165.jpg"
 			}
@@ -1685,7 +1685,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "21",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/168.jpg"
 			}
@@ -1695,7 +1695,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "16",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/169.jpg"
 			}
@@ -1705,7 +1705,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{W}",
 			"type": "Enchantment",
-			"collector_number": "27",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/170.jpg"
 			}
@@ -1725,7 +1725,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "32",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/172.jpg"
 			}
@@ -2003,7 +2003,7 @@
 		{
 			"name": "Revealing Accusation",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{R}",
+			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
 			"collector_number": "159",
 			"image_uris": {
@@ -2033,7 +2033,7 @@
 		{
 			"name": "Diligent Tinkering",
 			"rarity": "uncommon",
-			"mana_cost": "{4}{R}",
+			"mana_cost": "{3}{R}{R}",
 			"type": "Sorcery",
 			"collector_number": "137",
 			"image_uris": {
@@ -2065,7 +2065,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Demon Rebel Warrior",
-			"collector_number": "189",
+			"collector_number": "188",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/206.jpg"
 			}
@@ -2075,7 +2075,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Bear Noble Archer",
-			"collector_number": "206",
+			"collector_number": "205",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/207.jpg"
 			}
@@ -2085,7 +2085,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{G}",
 			"type": "Creature — Crocodile Warrior",
-			"collector_number": "200",
+			"collector_number": "199",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/208.jpg"
 			}
@@ -2095,7 +2095,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Horse Ranger Ally",
-			"collector_number": "211",
+			"collector_number": "210",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/209.jpg"
 			}
@@ -2115,7 +2115,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Sorcery",
-			"collector_number": "194",
+			"collector_number": "193",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/211.jpg"
 			}
@@ -2125,7 +2125,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}",
 			"type": "Enchantment",
-			"collector_number": "176",
+			"collector_number": "175",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/212.jpg"
 			}
@@ -2155,7 +2155,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "207",
+			"collector_number": "206",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/215.jpg"
 			}
@@ -2305,7 +2305,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}",
 			"type": "Artifact — Equipment",
-			"collector_number": "13",
+			"collector_number": "12",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/230.jpg"
 			}
@@ -2325,7 +2325,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{W}",
 			"type": "Legendary Creature — Snake Soldier Ally",
-			"collector_number": "8",
+			"collector_number": "7",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/232.jpg"
 			}
@@ -2335,7 +2335,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Legendary Creature — Demon Cleric Ally",
-			"collector_number": "31",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/233.jpg"
 			}
@@ -2345,7 +2345,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "33",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/234.jpg"
 			}
@@ -2365,7 +2365,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "30",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/236.jpg"
 			}
@@ -2375,7 +2375,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Legendary Artifact — Equipment",
-			"collector_number": "10",
+			"collector_number": "9",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/237.jpg"
 			}
@@ -2595,7 +2595,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{G}",
 			"type": "Legendary Creature — Snake Rebel",
-			"collector_number": "183",
+			"collector_number": "182",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/259.jpg"
 			}
@@ -2605,7 +2605,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Elk Druid Ally",
-			"collector_number": "198",
+			"collector_number": "197",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/260.jpg"
 			}
@@ -2615,7 +2615,7 @@
 			"rarity": "rare",
 			"mana_cost": "{G}",
 			"type": "Sorcery",
-			"collector_number": "195",
+			"collector_number": "194",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/261.jpg"
 			}
@@ -2625,7 +2625,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Enchantment",
-			"collector_number": "209",
+			"collector_number": "208",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/262.jpg"
 			}
@@ -2635,7 +2635,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Instant",
-			"collector_number": "187",
+			"collector_number": "186",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/263.jpg"
 			}
@@ -2765,7 +2765,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}",
 			"type": "Artifact — Food",
-			"collector_number": "208",
+			"collector_number": "207",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/276.jpg"
 			}
@@ -2815,7 +2815,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}{W}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "6",
+			"collector_number": "5",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/281.jpg"
 			}
@@ -2825,7 +2825,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Instant",
-			"collector_number": "25",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/282.jpg"
 			}
@@ -2912,7 +2912,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}{G}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "172",
+			"collector_number": "171",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/291.jpg"
 			}
@@ -2922,7 +2922,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{G}",
 			"type": "Enchantment",
-			"collector_number": "188",
+			"collector_number": "187",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/292.jpg"
 			}
@@ -3132,7 +3132,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Enchantment",
-			"collector_number": "199",
+			"collector_number": "198",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/313.jpg"
 			}
@@ -3162,7 +3162,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Sorcery",
-			"collector_number": "155",
+			"collector_number": "156",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/316.jpg"
 			}
@@ -3192,7 +3192,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Instant",
-			"collector_number": "186",
+			"collector_number": "185",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/319.jpg"
 			}
@@ -3522,7 +3522,7 @@
 [common(6)]
 	8 Tiacauh Healer
 	8 Flint Tribe Fanatic
-	8 Rabid Hound
+	8 Reunion Hound
 	8 Reunion Butcher
 	8 Reunion Junkman
 	8 Reunion Airborne Soldier
@@ -3548,7 +3548,7 @@
 	8 Lungmen Guardsmen
 	8 Protective Gear
 	8 Blacksteel Trainee
-	8 Caster Operator
+	8 Tactical Hound
 	8 Medic Operator
 	8 Studied Martial Artist
 	8 Unlucky Inventor
@@ -3605,7 +3605,7 @@
 	8 Reunion Sabotage
 	8 Butcher's Waraxe
 	8 Originium Slug
-	8 Acidic Originium Slug
+	8 Youthful Florist
 	8 Reunion Lurker
 	8 Guerrilla Herald
 	8 Wayward Archausauria
@@ -3641,7 +3641,7 @@
 [common | masterpiece(1)]
 	8 Tiacauh Healer
 	8 Flint Tribe Fanatic
-	8 Rabid Hound
+	8 Reunion Hound
 	8 Reunion Butcher
 	8 Reunion Junkman
 	8 Reunion Airborne Soldier
@@ -3667,7 +3667,7 @@
 	8 Lungmen Guardsmen
 	8 Protective Gear
 	8 Blacksteel Trainee
-	8 Caster Operator
+	8 Tactical Hound
 	8 Medic Operator
 	8 Studied Martial Artist
 	8 Unlucky Inventor
@@ -3724,7 +3724,7 @@
 	8 Reunion Sabotage
 	8 Butcher's Waraxe
 	8 Originium Slug
-	8 Acidic Originium Slug
+	8 Youthful Florist
 	8 Reunion Lurker
 	8 Guerrilla Herald
 	8 Wayward Archausauria
@@ -3764,7 +3764,7 @@
 	1 Ceobe, Perplexed Traveller
 	12 Flint Tribe Fanatic
 	2 The High Priest of Achualla
-	12 Rabid Hound
+	12 Reunion Hound
 	12 Reunion Butcher
 	12 Reunion Junkman
 	12 Reunion Airborne Soldier
@@ -3826,7 +3826,7 @@
 	12 Lungmen Guardsmen
 	12 Protective Gear
 	12 Blacksteel Trainee
-	12 Caster Operator
+	12 Tactical Hound
 	12 Medic Operator
 	12 Studied Martial Artist
 	12 Unlucky Inventor
@@ -3886,7 +3886,7 @@
 	12 Reunion Sabotage
 	12 Butcher's Waraxe
 	12 Originium Slug
-	12 Acidic Originium Slug
+	12 Youthful Florist
 	12 Reunion Lurker
 	12 Guerrilla Herald
 	12 Wayward Archausauria
@@ -4071,7 +4071,7 @@
 	4 Ceobe, Perplexed Traveller
 	6 Flint Tribe Fanatic
 	7 The High Priest of Achualla
-	6 Rabid Hound
+	6 Reunion Hound
 	6 Reunion Butcher
 	6 Reunion Junkman
 	6 Reunion Airborne Soldier
@@ -4133,7 +4133,7 @@
 	6 Lungmen Guardsmen
 	6 Protective Gear
 	6 Blacksteel Trainee
-	6 Caster Operator
+	6 Tactical Hound
 	6 Medic Operator
 	6 Studied Martial Artist
 	6 Unlucky Inventor
@@ -4193,7 +4193,7 @@
 	6 Reunion Sabotage
 	6 Butcher's Waraxe
 	6 Originium Slug
-	6 Acidic Originium Slug
+	6 Youthful Florist
 	6 Reunion Lurker
 	6 Guerrilla Herald
 	6 Wayward Archausauria

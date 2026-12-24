@@ -1,4 +1,134 @@
-﻿VERSION 40 CHANGELOG
+﻿VERSION 41 CHANGELOG
+====================
+
+Reunion Hound added.
+Tactical Hound added.
+Youthful Florist added.
+
+Rabid Hound removed.
+Caster Operator removed.
+Acidic Originium Slug removed.
+
+Tiacauh Healer
+cost: {1}{G} => {2}{G}
+rules_text: When Tiacauh Healer enters you gain life 1 life. If you control a creature with 4 or more power, you gain 3 life instead. => The first time you gain life each turn, Tiacauh Healer gets +1/+1 and has trample until end of turn.
+pt: 3/1 => 3/2
+
+Transport Hovercraft
+pt: 3/3 => 3/4
+
+Garden Perfumer
+rules_text: At the beginning of your upkeep, you gain 1 life.
+{G}{W}, {T}: Create a 2/2 white Mercenary Ally creature token. You may only use this ability if you have gained 2 or more life this turn. => At the beginning of each upkeep, you gain 1 life.
+{G}{W}, {T}: Scry X where X is the amount of life you gained this turn.
+
+Wei Yenwu
+rules_text: Deathtouch, vigilance
+At the beginning of your end step, tap target creature you don't control and put a stun counter on it. Then create an originium token.
+Other creatures you control get +1/+1 for each tapped creature each opponent controls. => Deathtouch, vigilance
+At the beginning of your end step, tap target creature you don't control and put a stun counter on it. Then create a tapped originium token.
+Other creatures you control get +1/+1 for each tapped creature each opponent controls.
+
+Possess the Fallen
+
+Chernobog Catastrophe
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.” => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many tapped Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.” => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each opponent loses life equal to the number of creatures they control.
+II — Destroy all creatures. If six or more creatures were destroyed this way create that many tapped Originium tokens.
+III — Create two 1/1 red Rebel creature tokens with “When this creature dies, it deals 1 damage to any target.”
+
+Frost Drone
+pt: 3/3 => 3/4
+
+Partial Necrosis
+rules_text: Tap target creature and put two stun counters on it.
+Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Tap target creature and put two stun counters on it.
+Create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Out of Options
+
+Whispers of the Night
+
+Acute Oripathy Infection
+rules_text: Enchant creature
+Enchanted creature gets +3/-3
+When enchanted creature dies, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Enchant creature
+Enchanted creature gets +3/-3
+When enchanted creature dies, create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Phantom Crossbowman
+
+Reckless Plunder
+rules_text: As an additional cost to play this spell, sacrifice a nonland permanent you control.
+Draw two cards and make two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => As an additional cost to play this spell, sacrifice a nonland permanent you control.
+Draw two cards and create two tapped Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Laser Mining Assistance
+rules_text: Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control. => Create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Target creature you control gets +X/+0 until end of turn, where X is the number of artifacts you control.
+
+Originium Slug
+rules_text: When Originium Slug dies, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => When Originium Slug dies, create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Wayward Archausauria
+type: Creature — Crocodile Warrior Ally => Creature — Crocodile Warrior
+
+Steel City Escort
+rules_text: Whenever you gain life, target creature you control gains your choice of vigilance, first strike, or flying until end of turn. => At the beginning of each end step, if you gained life this turn then create a 2/2 white Mercenary Ally creature token.
+
+Devastating Loss
+rules_text: Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Each player discards a card, then you make an Originium token for each land card discarded this way. => Create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+Each player discards a card, then you create a tapped Originium token for each land card discarded this way.
+
+Originium Altar
+rules_text: {T}, Sacrifice a creature you control: Surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]
+Whenever one or more creatures you control deals combat damage to a player, create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => {T}, Sacrifice a creature you control: Surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]
+Whenever one or more creatures you control deals combat damage to a player, create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Revealing Accusation
+cost: {2}{R} => {1}{R}
+rules_text: Exile the top two cards of your library. Until the end of your next turn, you may play those cards.
+Deal damage to target player equal to the highest mana value among all cards exiled by Revealing Accusation. => Exile the top card of your library. Until end of turn, you may play that card.
+Deal damage to target player equal to the mana value of the card exiled by Revealing Accusation.
+
+Diligent Tinkering
+cost: {4}{R} => {3}{R}{R}
+rules_text: Exile the top three cards of your library. Until the end of your next turn, you may play those cards.
+Create four tapped Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Exile the top three cards of your library. Until the end of your next turn, you may play those cards.
+Create two tapped Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Mephisto, Reunion Captain
+rules_text: Lifelink
+Whenever a creature you control dies, create an Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter. => Lifelink
+Whenever a creature you control dies, create a tapped Originium token.
+[i]Skill Activation[/i] — Whenever you cast a spell of mana value 4 or greater, you may return target creature card in your graveyard to the battlefield tapped with a finality counter.
+
+Cruel Arts
+rules_text: Whenever a creature you control dies, create an Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn. => Whenever a creature you control dies, create a tapped Originium token.
+{1}{B}, Sacrifice an Originium token: Target creature gets +2/-2 until end of turn. You may only use this ability once each turn.
+
+Sarkaz Caster Leader
+rules_text: Lifelink
+At the beginning of each player's upkeep, Sarkaz Caster Leader deals 1 damage to target creature that player controls.
+If a source you control would deal damage to a permanent or player, it deals double that damage instead. => At the beginning of each player's upkeep, Sarkaz Caster Leader deals 1 damage to target creature that player controls then you gain 1 life.
+If a source you control would deal damage to a permanent or player, it deals double that damage instead.
+
+
+VERSION 40 CHANGELOG
 ====================
 
 
