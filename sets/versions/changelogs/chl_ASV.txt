@@ -1,4 +1,50 @@
-﻿VERSION 41 CHANGELOG
+﻿VERSION 42 CHANGELOG
+====================
+
+Construct added.
+Cover the Damages added.
+
+Contruct removed.
+
+Emperor, Logistics Kingpin
+rules_text: Indestructible
+At the beginning of your upkeep, you may exile target creature you control then return that card to the battlefield under your control. If that creature is a Mercenary, then you may create a token copy of target nontoken artifact. => When Emperor, Logistics Kingpin dies, put it into its owner's library third from the top.
+At the beginning of your upkeep, you may exile another target creature you control then return that card to the battlefield under your control. If that creature is a Mercenary, then you may create a token copy of target nontoken artifact.
+
+Studied Martial Artist
+rules_text: Flash
+When Studied Martial Artist enters, target creature gains hexproof until end of turn. => Flash
+When Studied Martial Artist enters, choose one — 
+• Counter target triggered ability
+• Target creature gains hexproof until end of turn.
+
+Rim Billiton Messengers
+rules_text: Whenever another creature enters under your control, target Mercenary creature you control gets +1/+1 and gains deathtouch until end of turn.
+Whenever a Mercenary creature you control deals combat damage to a player you may pay {2}{W}{B}, if you do then exile target nonland permanent with mana value 4 or less. => Mercenary cards in your hand have Sneak {2}{W}{B} [i](You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Whenever a creature enters under your control, target Mercenary you control gains Deathtouch until end of turn.
+
+Cover the Damages
+
+Mercenary Ally
+
+Bomb
+
+Rebel
+
+Clue
+
+Food
+
+Golem
+
+Originium
+
+Treasure
+
+Drone
+
+
+VERSION 41 CHANGELOG
 ====================
 
 Reunion Hound added.
