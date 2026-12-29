@@ -1,4 +1,102 @@
-﻿VERSION 42 CHANGELOG
+﻿VERSION 43 CHANGELOG
+====================
+
+Ward of the Fertile Soil added.
+
+Shoot Down removed.
+
+Sarkaz Bladeweaver
+rules_text: Menace
+When Sarkaz Bladeweaver enters, create two Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Menace
+When Sarkaz Bladeweaver enters, create two tapped Originium tokens. [i](It's an artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Penguin Protector
+rules_text: Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i] => Sneak {2}{W} [i](You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+When Penguin Protector enters, put a shield counter on target creature you control. [i](If it would be dealt damage or destroyed, remove a shield counter from it instead.)[/i]
+
+Street Punk Rocker
+type: Creature — Devil Bard Ally => Creature — Devil Bard
+
+Ursine Gourmand
+cost: {2}{G}{G} => {3}{G}
+
+Lungmen Firefighter
+type: Creature — Squirrel Citizen Ally => Creature — Squirrel Citizen
+
+Siestan Therapist
+cost: {G}{U} => {1}{G}{U}
+rules_text: [i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, choose one —
+• Put a +1/+1 counter on target creature you control.
+• Remove all counters from a creature you control.
+• Create a Food token. => [i]Skill Activation[/i] — When Siestan Therapist enters and whenever you cast a spell with mana value 4 or greater, choose one —
+• Put a +1/+1 counter on target creature you control.
+• Remove all counters from a creature you control.
+pt: 1/2 => 2/2
+
+Protective Gear
+cost: {2}{W} => {1}{W}{W}
+
+Scout Operator
+cost: {1}{W} => {2}{W}
+pt: 1/1 => 2/1
+
+Turn To Originium
+cost: {2}{U}{U} => {X}{U}
+rules_text: Counter target spell
+Create an Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => Counter target spell unless its controller pays {X}. If that spell is countered this way, create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i]
+
+Columbian Cutter
+type: Creature — Fox Mercenary Ally => Creature — Fox Mercenary
+
+Higashi Defector
+type: Creature — Cat Warrior Ally => Creature — Cat Warrior
+
+Wayward Archausauria
+rules_text: Trample
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, create a Food token. => Trample
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, Wayward Archausauria gets +1/+1 until end of turn. Create a Food token.
+pt: 5/4 => 5/5
+
+Ursus Mangler
+
+Tiacauh Shredder
+pt: 5/4 => 4/4
+
+Return to the Wilds
+cost: {2}{G} => {1}{G}
+rules_text: Search your library for a basic land card, put that card onto the battlefield tapped then shuffle. Create a tapped Originium token. [i](It's a colorless artifact with “{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.”)[/i] => As an additional cost to cast this spell, sacrifice a land.
+Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.
+
+Unified Charge
+cost: {4}{G} => {X}{G}{G}
+rules_text: Put a +1/+1 counter on up to three creatures you control.
+[i]Revolt[/i] — If a permanent left the battlefield under your control this turn, creatures you control with +1/+1 counters have trample until end of turn. => Put a +1/+1 counter on each of X target creatures.
+[i]Revolt[/i] — If a permanent left the battlefield under your control this turn, creatures you control with +1/+1 counters have trample until end of turn.
+
+Karlan Climber
+type: Creature — Cat Ranger Ally => Creature — Cat Ranger
+
+Training Room
+cost: {G}{U} => {X}{G}{U}
+rules_text: When Training Room enters, put a +1/+1 counter on target creature you control.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, double the number of counters on target creature. => When Training Room enters, create a 1/1 colorless Construct artifact creature token and put X +1/+1 counters on it.
+[i]Skill Activation[/i] — Whenever you cast a spell with mana value 4 or greater, double the number of counters on target creature.
+
+Vacationing Mercenary
+pt: 3/2 => 2/2
+
+Woodland Hunter
+type: Creature — Horse Ranger Ally => Creature — Horse Ranger
+
+Adele Naumann, Volcanologist
+type: Legendary Creature — Goat Wizard Ally => Legendary Creature — Goat Wizard
+
+Angelina Ajimu
+type: Legendary Creature — Fox Scout Ally => Legendary Creature — Fox Scout
+
+
+VERSION 42 CHANGELOG
 ====================
 
 Construct added.

@@ -5,7 +5,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Crocodile Shaman Ally",
-			"collector_number": "201",
+			"collector_number": "200",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/0.jpg"
 			}
@@ -234,7 +234,7 @@
 			"name": "Street Punk Rocker",
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
-			"type": "Creature — Devil Bard Ally",
+			"type": "Creature — Devil Bard",
 			"collector_number": "166",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/23.jpg"
@@ -253,9 +253,9 @@
 		{
 			"name": "Ursine Gourmand",
 			"rarity": "common",
-			"mana_cost": "{2}{G}{G}",
+			"mana_cost": "{3}{G}",
 			"type": "Creature — Bear Warrior",
-			"collector_number": "204",
+			"collector_number": "203",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/25.jpg"
 			}
@@ -414,7 +414,7 @@
 			"name": "Lungmen Firefighter",
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Squirrel Citizen Ally",
+			"type": "Creature — Squirrel Citizen",
 			"collector_number": "63",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/41.jpg"
@@ -593,7 +593,7 @@
 		{
 			"name": "Siestan Therapist",
 			"rarity": "uncommon",
-			"mana_cost": "{G}{U}",
+			"mana_cost": "{1}{G}{U}",
 			"type": "Creature — Bird Wizard Ally",
 			"collector_number": "259",
 			"image_uris": {
@@ -663,7 +663,7 @@
 		{
 			"name": "Protective Gear",
 			"rarity": "common",
-			"mana_cost": "{2}{W}",
+			"mana_cost": "{1}{W}{W}",
 			"type": "Artifact — Equipment",
 			"collector_number": "23",
 			"image_uris": {
@@ -883,7 +883,7 @@
 		{
 			"name": "Scout Operator",
 			"rarity": "common",
-			"mana_cost": "{1}{W}",
+			"mana_cost": "{2}{W}",
 			"type": "Creature — Demon Scout Ally",
 			"collector_number": "27",
 			"image_uris": {
@@ -923,7 +923,7 @@
 		{
 			"name": "Turn To Originium",
 			"rarity": "common",
-			"mana_cost": "{2}{U}{U}",
+			"mana_cost": "{X}{U}",
 			"type": "Instant",
 			"collector_number": "82",
 			"image_uris": {
@@ -1144,7 +1144,7 @@
 			"name": "Columbian Cutter",
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
-			"type": "Creature — Fox Mercenary Ally",
+			"type": "Creature — Fox Mercenary",
 			"collector_number": "136",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/114.jpg"
@@ -1154,7 +1154,7 @@
 			"name": "Higashi Defector",
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
-			"type": "Creature — Cat Warrior Ally",
+			"type": "Creature — Cat Warrior",
 			"collector_number": "144",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/115.jpg"
@@ -1345,7 +1345,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Bear",
-			"collector_number": "205",
+			"collector_number": "204",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/134.jpg"
 			}
@@ -1355,17 +1355,17 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
 			"type": "Creature — Crocodile Warrior",
-			"collector_number": "202",
+			"collector_number": "201",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/135.jpg"
 			}
 		},
 		{
-			"name": "Shoot Down",
+			"name": "Ward of the Fertile Soil",
 			"rarity": "common",
-			"mana_cost": "{3}{G}",
+			"mana_cost": "{2}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "197",
+			"collector_number": "207",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/136.jpg"
 			}
@@ -1373,7 +1373,7 @@
 		{
 			"name": "Return to the Wilds",
 			"rarity": "common",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
 			"collector_number": "191",
 			"image_uris": {
@@ -1413,9 +1413,9 @@
 		{
 			"name": "Unified Charge",
 			"rarity": "common",
-			"mana_cost": "{4}{G}",
+			"mana_cost": "{X}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "203",
+			"collector_number": "202",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/141.jpg"
 			}
@@ -1754,7 +1754,7 @@
 			"name": "Karlan Climber",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Cat Ranger Ally",
+			"type": "Creature — Cat Ranger",
 			"collector_number": "61",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/175.jpg"
@@ -1783,7 +1783,7 @@
 		{
 			"name": "Training Room",
 			"rarity": "uncommon",
-			"mana_cost": "{G}{U}",
+			"mana_cost": "{X}{G}{U}",
 			"type": "Artifact",
 			"collector_number": "262",
 			"image_uris": {
@@ -2075,7 +2075,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Bear Noble Archer",
-			"collector_number": "206",
+			"collector_number": "205",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/207.jpg"
 			}
@@ -2085,7 +2085,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{G}",
 			"type": "Creature — Crocodile Warrior",
-			"collector_number": "200",
+			"collector_number": "199",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/208.jpg"
 			}
@@ -2094,7 +2094,7 @@
 			"name": "Woodland Hunter",
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}",
-			"type": "Creature — Horse Ranger Ally",
+			"type": "Creature — Horse Ranger",
 			"collector_number": "211",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/209.jpg"
@@ -2155,7 +2155,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "207",
+			"collector_number": "206",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/215.jpg"
 			}
@@ -2605,7 +2605,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Elk Druid Ally",
-			"collector_number": "198",
+			"collector_number": "197",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/260.jpg"
 			}
@@ -2704,7 +2704,7 @@
 			"name": "Adele Naumann, Volcanologist",
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{R}",
-			"type": "Legendary Creature — Goat Wizard Ally",
+			"type": "Legendary Creature — Goat Wizard",
 			"collector_number": "244",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/270.jpg"
@@ -2744,7 +2744,7 @@
 			"name": "Angelina Ajimu",
 			"rarity": "rare",
 			"mana_cost": "{1}{G}{U}{R}",
-			"type": "Legendary Creature — Fox Scout Ally",
+			"type": "Legendary Creature — Fox Scout",
 			"collector_number": "264",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/274.jpg"
@@ -3132,7 +3132,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Enchantment",
-			"collector_number": "199",
+			"collector_number": "198",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/313.jpg"
 			}
@@ -3624,7 +3624,7 @@
 	8 Deadeye Operator
 	8 Ursus Mangler
 	8 Tiacauh Shredder
-	8 Shoot Down
+	8 Ward of the Fertile Soil
 	8 Return to the Wilds
 	8 Shieldguard's Protection
 	8 Bone Fracture
@@ -3743,7 +3743,7 @@
 	8 Deadeye Operator
 	8 Ursus Mangler
 	8 Tiacauh Shredder
-	8 Shoot Down
+	8 Ward of the Fertile Soil
 	8 Return to the Wilds
 	8 Shieldguard's Protection
 	8 Bone Fracture
@@ -3905,7 +3905,7 @@
 	12 Deadeye Operator
 	12 Ursus Mangler
 	12 Tiacauh Shredder
-	12 Shoot Down
+	12 Ward of the Fertile Soil
 	12 Return to the Wilds
 	12 Shieldguard's Protection
 	6 Committee Salvage
@@ -4213,7 +4213,7 @@
 	6 Deadeye Operator
 	6 Ursus Mangler
 	6 Tiacauh Shredder
-	6 Shoot Down
+	6 Ward of the Fertile Soil
 	6 Return to the Wilds
 	6 Shieldguard's Protection
 	15 Committee Salvage

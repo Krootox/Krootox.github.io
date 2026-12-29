@@ -5,14 +5,14 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-26</releasedate>
+			<releasedate>2026-12-28</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
 			<name>Tiacauh Healer</name>
 			<text>The first time you gain life each turn, Tiacauh Healer gets +1/+1 and has trample until end of turn.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/0.jpg" num="201">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/0.jpg" num="200">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -302,7 +302,7 @@ If W, the Renegade would die, instead sacrifice all artifact tokens you control.
 		<card>
 			<name>Sarkaz Bladeweaver</name>
 			<text>Menace
-When Sarkaz Bladeweaver enters, create two Originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+When Sarkaz Bladeweaver enters, create two tapped Originium tokens. (It&apos;s an artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/16.jpg" num="122">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -392,7 +392,7 @@ When Texas, Taciturn Messenger enters, tap up to two target creatures then put a
 		<card>
 			<name>Penguin Protector</name>
 			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
-When Penguin Protector or another Mercenary you control enters, put a shield counter on target creature you control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
+When Penguin Protector enters, put a shield counter on target creature you control. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/21.jpg" num="22">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -432,7 +432,7 @@ Whenever you gain life, Mercenaries you control get +1/+1 until end of turn.</te
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Devil Bard Ally</type>
+				<type>Creature — Devil Bard</type>
 				<maintype>Creature</maintype>
 				<manacost>1R</manacost>
 				<cmc>2</cmc>
@@ -462,13 +462,13 @@ Whenever you gain life, Mercenaries you control get +1/+1 until end of turn.</te
 			<name>Ursine Gourmand</name>
 			<text>Vigilance
 When Ursine Gourmand enters, create a Food token.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/25.jpg" num="204">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/25.jpg" num="203">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Bear Warrior</type>
 				<maintype>Creature</maintype>
-				<manacost>2GG</manacost>
+				<manacost>3G</manacost>
 				<cmc>4</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
@@ -764,7 +764,7 @@ Whenever Crownslayer, Reunion Infiltrator deals combat damage to a player, if yo
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Squirrel Citizen Ally</type>
+				<type>Creature — Squirrel Citizen</type>
 				<maintype>Creature</maintype>
 				<manacost>2U</manacost>
 				<cmc>3</cmc>
@@ -1078,21 +1078,20 @@ At the beginning of each end step, Sarkaz Grudgebearer deals X damage to target 
 		</card>
 		<card>
 			<name>Siestan Therapist</name>
-			<text>Skill Activation — Whenever you cast a spell with mana value 4 or greater, choose one —
+			<text>Skill Activation — When Siestan Therapist enters and whenever you cast a spell with mana value 4 or greater, choose one —
 • Put a +1/+1 counter on target creature you control.
-• Remove all counters from a creature you control.
-• Create a Food token.</text>
+• Remove all counters from a creature you control.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/59.jpg" num="259">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Bird Wizard Ally</type>
 				<maintype>Creature</maintype>
-				<manacost>GU</manacost>
-				<cmc>2</cmc>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
 				<colors>UG</colors>
 				<coloridentity>UG</coloridentity>
-				<pt>1/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1214,7 +1213,7 @@ Equip {2}{W}</text>
 				<side>front</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
-				<manacost>2W</manacost>
+				<manacost>1WW</manacost>
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
@@ -1599,11 +1598,11 @@ Draw a card.</text>
 				<side>front</side>
 				<type>Creature — Demon Scout Ally</type>
 				<maintype>Creature</maintype>
-				<manacost>1W</manacost>
-				<cmc>2</cmc>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>1/1</pt>
+				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1660,16 +1659,15 @@ Islandcycling {2} ({2}, Discard this card: Search your library for an Island car
 		</card>
 		<card>
 			<name>Turn To Originium</name>
-			<text>Counter target spell
-Create an Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+			<text>Counter target spell unless its controller pays {X}. If that spell is countered this way, create a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/92.jpg" num="82">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>2UU</manacost>
-				<cmc>4</cmc>
+				<manacost>XU</manacost>
+				<cmc>1</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 			</prop>
@@ -2040,7 +2038,7 @@ Equip {3}</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Fox Mercenary Ally</type>
+				<type>Creature — Fox Mercenary</type>
 				<maintype>Creature</maintype>
 				<manacost>2R</manacost>
 				<cmc>3</cmc>
@@ -2057,7 +2055,7 @@ Equip {3}</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Warrior Ally</type>
+				<type>Creature — Cat Warrior</type>
 				<maintype>Creature</maintype>
 				<manacost>2R</manacost>
 				<cmc>3</cmc>
@@ -2330,7 +2328,7 @@ Whenever a permanent you control leaves the battlefield, Reunion Lurker gets +1/
 		<card>
 			<name>Wayward Archausauria</name>
 			<text>Trample
-Skill Activation — Whenever you cast a spell with mana value 4 or greater, create a Food token.</text>
+Skill Activation — Whenever you cast a spell with mana value 4 or greater, Wayward Archausauria gets +1/+1 until end of turn. Create a Food token.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/131.jpg" num="210">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -2341,7 +2339,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, cre
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/4</pt>
+				<pt>5/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2385,7 +2383,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, Dea
 			<name>Ursus Mangler</name>
 			<text>Sacrifice an artifact: Ursus Mangler gains trample until end of turn.
 Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/134.jpg" num="205">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/134.jpg" num="204">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2402,7 +2400,7 @@ Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card
 		<card>
 			<name>Tiacauh Shredder</name>
 			<text>When Tiacauh Shredder enters, you may destroy target artifact or enchantment.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/135.jpg" num="202">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/135.jpg" num="201">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2412,20 +2410,21 @@ Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/4</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Shoot Down</name>
-			<text>Exile target artifact, enchantment, or creature with flying.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/136.jpg" num="197">ASV</set>
+			<name>Ward of the Fertile Soil</name>
+			<text>Skill Activation — This spell costs {2} less to cast if you&apos;ve cast a spell with mana value 4 or greater this turn.
+Create a 4/4 colorless Golem artifact creature token.</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/136.jpg" num="207">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>3G</manacost>
+				<manacost>2GG</manacost>
 				<cmc>4</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
@@ -2434,15 +2433,16 @@ Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card
 		</card>
 		<card>
 			<name>Return to the Wilds</name>
-			<text>Search your library for a basic land card, put that card onto the battlefield tapped then shuffle. Create a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+			<text>As an additional cost to cast this spell, sacrifice a land.
+Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/137.jpg" num="191">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>2G</manacost>
-				<cmc>3</cmc>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -2501,16 +2501,16 @@ Target creature you control deals damage equal to twice its power to target crea
 		</card>
 		<card>
 			<name>Unified Charge</name>
-			<text>Put a +1/+1 counter on up to three creatures you control.
+			<text>Put a +1/+1 counter on each of X target creatures.
 Revolt — If a permanent left the battlefield under your control this turn, creatures you control with +1/+1 counters have trample until end of turn.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/141.jpg" num="203">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/141.jpg" num="202">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>4G</manacost>
-				<cmc>5</cmc>
+				<manacost>XGG</manacost>
+				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -3085,7 +3085,7 @@ Whenever Lungmen Greytail deals combat damage to a player, you may draw a card.<
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Ranger Ally</type>
+				<type>Creature — Cat Ranger</type>
 				<maintype>Creature</maintype>
 				<manacost>2U</manacost>
 				<cmc>3</cmc>
@@ -3130,7 +3130,7 @@ Whenever Lungmen Greytail deals combat damage to a player, you may draw a card.<
 		</card>
 		<card>
 			<name>Training Room</name>
-			<text>When Training Room enters, put a +1/+1 counter on target creature you control.
+			<text>When Training Room enters, create a 1/1 colorless Construct artifact creature token and put X +1/+1 counters on it.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, double the number of counters on target creature.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/178.jpg" num="262">ASV</set>
 			<prop>
@@ -3138,7 +3138,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, dou
 				<side>front</side>
 				<type>Artifact</type>
 				<maintype>Artifact</maintype>
-				<manacost>GU</manacost>
+				<manacost>XGU</manacost>
 				<cmc>2</cmc>
 				<colors>UG</colors>
 				<coloridentity>UG</coloridentity>
@@ -3263,7 +3263,7 @@ Whenever another creature enters under your control, target Mercenary creature y
 				<cmc>2</cmc>
 				<colors>WB</colors>
 				<coloridentity>WB</coloridentity>
-				<pt>3/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -3637,7 +3637,7 @@ Whenever another creature dies, put a +1/+1 counter on Mudrock&apos;s Zealot.</t
 			<name>Ursus Scion</name>
 			<text>Reach
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a +1/+1 counter on Ursus Scion then create a Food token.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/207.jpg" num="206">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/207.jpg" num="205">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3655,7 +3655,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 			<name>Tiacauh Champion</name>
 			<text>Whenever Tiacauh Champion attack or blocks it gets +2/+2 and hexproof until end of turn.
 {1}{G}, Discard Tiacauh Champion: Target attacking or blocking creature gets +2/+2 and hexproof until end of turn.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/208.jpg" num="200">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/208.jpg" num="199">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3677,7 +3677,7 @@ When Woodland Hunter enters, destroy target artifact or enchantment.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Horse Ranger Ally</type>
+				<type>Creature — Horse Ranger</type>
 				<maintype>Creature</maintype>
 				<manacost>3G</manacost>
 				<cmc>4</cmc>
@@ -3777,7 +3777,7 @@ The creature you control deals damage equal to its power to the creature an oppo
 			<name>Wander the Tundra</name>
 			<text>Look at the top four cards of your library, you may reveal a creature or land card and put that card into your hand. Put the rest on the bottom of your library in a random order.
 Revolt — If a permanent left the battlefield under your control this turn, you may look at the top eight cards instead.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/215.jpg" num="207">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/215.jpg" num="206">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4570,7 +4570,7 @@ Reach, deathtouch
 			<text>Vigilance
 Other ally creatures you control have vigilance.
 Skill Activation — Whenever you cast a spell with mana value 4 or greater, put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="198">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/260.jpg" num="197">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4753,7 +4753,7 @@ Whenever you cast a noncreature spell, deal 1 damage to any target.</text>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Goat Wizard Ally</type>
+				<type>Legendary Creature — Goat Wizard</type>
 				<maintype>Creature</maintype>
 				<manacost>2UR</manacost>
 				<cmc>4</cmc>
@@ -4827,7 +4827,7 @@ At the beginning of your second main phase, if you haven&apos;t attacked with An
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Fox Scout Ally</type>
+				<type>Legendary Creature — Fox Scout</type>
 				<maintype>Creature</maintype>
 				<manacost>1GUR</manacost>
 				<cmc>4</cmc>
@@ -5474,7 +5474,7 @@ Whenever a player attacks enchanted player with one or more creatures, that play
 			<name>Supply Operation</name>
 			<text>Whenever you attack with one or more creatures, create a Food token.
 {1}{G}, Sacrifice a Food token: Put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="199">ASV</set>
+			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/313.jpg" num="198">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

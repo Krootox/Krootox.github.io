@@ -313,7 +313,7 @@
     },
     {
         "card_name": "Spirited Messenger",
-        "number": 198,
+        "number": 197,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -353,7 +353,7 @@
     },
     {
         "card_name": "Supply Operation",
-        "number": 199,
+        "number": 198,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -673,7 +673,7 @@
     },
     {
         "card_name": "Tiacauh Champion",
-        "number": 200,
+        "number": 199,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -713,7 +713,7 @@
     },
     {
         "card_name": "Ursus Scion",
-        "number": 206,
+        "number": 205,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -753,7 +753,7 @@
     },
     {
         "card_name": "Wander the Tundra",
-        "number": 207,
+        "number": 206,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -1352,12 +1352,12 @@
         "position": "7"
     },
     {
-        "card_name": "Shoot Down",
-        "number": 197,
+        "card_name": "Tiacauh Healer",
+        "number": 200,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "136"
+        "position": "0"
     },
     {
         "card_name": "Reserve Operator Squad",
@@ -1392,12 +1392,12 @@
         "position": "6"
     },
     {
-        "card_name": "Tiacauh Healer",
+        "card_name": "Tiacauh Shredder",
         "number": 201,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "0"
+        "position": "135"
     },
     {
         "card_name": "Scout Operator",
@@ -1432,12 +1432,12 @@
         "position": "316"
     },
     {
-        "card_name": "Tiacauh Shredder",
+        "card_name": "Unified Charge",
         "number": 202,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "135"
+        "position": "141"
     },
     {
         "card_name": "Surly Finchef",
@@ -1472,12 +1472,12 @@
         "position": "112"
     },
     {
-        "card_name": "Unified Charge",
+        "card_name": "Ursine Gourmand",
         "number": 203,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "141"
+        "position": "25"
     },
     {
         "card_name": "Swift Strike",
@@ -1512,12 +1512,12 @@
         "position": "109"
     },
     {
-        "card_name": "Ursine Gourmand",
+        "card_name": "Ursus Mangler",
         "number": 204,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "25"
+        "position": "134"
     },
     {
         "card_name": "Tactical Hound",
@@ -1552,12 +1552,12 @@
         "position": "111"
     },
     {
-        "card_name": "Ursus Mangler",
-        "number": 205,
+        "card_name": "Ward of the Fertile Soil",
+        "number": 207,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "134"
+        "position": "136"
     },
     {
         "card_name": "Transport Hovercraft",
