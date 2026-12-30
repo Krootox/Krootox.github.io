@@ -243,7 +243,7 @@
 		{
 			"name": "Gavial's Might",
 			"rarity": "rare",
-			"mana_cost": "{2}{G}{G}",
+			"mana_cost": "{X}{G}{G}",
 			"type": "Instant",
 			"collector_number": "184",
 			"image_uris": {
@@ -333,7 +333,7 @@
 		{
 			"name": "Beatrix Schwire",
 			"rarity": "rare",
-			"mana_cost": "{1}{U}{R}",
+			"mana_cost": "{U}{R}",
 			"type": "Legendary Creature — Cat Soldier",
 			"collector_number": "245",
 			"image_uris": {
@@ -773,7 +773,7 @@
 		{
 			"name": "S.W.E.E.P. Scavenger",
 			"rarity": "common",
-			"mana_cost": "{1}{B}",
+			"mana_cost": "{B}{B}",
 			"type": "Creature — Rat Assassin Ally",
 			"collector_number": "121",
 			"image_uris": {
@@ -2703,7 +2703,7 @@
 		{
 			"name": "Adele Naumann, Volcanologist",
 			"rarity": "rare",
-			"mana_cost": "{2}{U}{R}",
+			"mana_cost": "{1}{U}{R}",
 			"type": "Legendary Creature — Goat Wizard",
 			"collector_number": "244",
 			"image_uris": {

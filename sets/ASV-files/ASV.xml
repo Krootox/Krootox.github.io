@@ -5,7 +5,7 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-28</releasedate>
+			<releasedate>2026-12-29</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -22,7 +22,7 @@
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>3/2</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -157,8 +157,8 @@ Mountaincycling {2} ({2}, Discard this card: Search your library for a Mountain 
 		</card>
 		<card>
 			<name>Reunion Junkman</name>
-			<text>Menace
-Whenever Reunion Junkman attacks, you may sacrifice a creature, if you do then Reunion Junkman gains trample until end of turn.
+			<text>Trample
+Whenever Reunion Junkman attacks, you may sacrifice a creature, if you do then Reunion Junkman gains menace until end of turn.
 Swampcycling {2} ({2}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/8.jpg" num="116">ASV</set>
 			<prop>
@@ -267,7 +267,7 @@ When Talulah, Tyrant of Reunion attacks you may sacrifice a nontoken creature yo
 		<card>
 			<name>W, the Renegade</name>
 			<text>At the beginning of your upkeep, create a Bomb artifact token with &quot;{2B}{2R}, {T}, Sacrifice this artifact: Deal 1 damage to any target.&quot;
-If W, the Renegade would die, instead sacrifice all artifact tokens you control. W deals damage to you equal to the number of artifacts sacrificed this way, then target opponent gains control of W, the Renegade</text>
+If W, the Renegade would die, instead sacrifice all artifact tokens you control. W deals damage to you equal to the number of artifacts sacrificed this way, then target opponent gains control of W, the Renegade.</text>
 			<set rarity="mythic" picurl="https://krootox.github.io/sets/ASV-files/img/14.jpg" num="227">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -284,7 +284,7 @@ If W, the Renegade would die, instead sacrifice all artifact tokens you control.
 		</card>
 		<card>
 			<name>Sarkaz Swordsman</name>
-			<text>When Sarkaz Swordsman enters, create an Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+			<text>When Sarkaz Swordsman enters, create a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/15.jpg" num="124">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -444,15 +444,15 @@ Whenever you gain life, Mercenaries you control get +1/+1 until end of turn.</te
 		</card>
 		<card>
 			<name>Gavial&apos;s Might</name>
-			<text>Target creature you control deals damage equal to three times its power to target creature you don&apos;t control. That creature loses indestructible until end of turn.</text>
+			<text>Target creature you control gets +X/+X until end of turn. Then it fights up to one target creature you don&apos;t control. That creature loses indestructible until end of turn.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/24.jpg" num="184">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>2GG</manacost>
-				<cmc>4</cmc>
+				<manacost>XGG</manacost>
+				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -609,19 +609,20 @@ Whenever Ch&apos;en Hui-chieh attacks, exile the top card of your library, until
 		</card>
 		<card>
 			<name>Beatrix Schwire</name>
-			<text>Whenever an Originium token enters under your control, destroy it. If you do, then create a Treasure token.
-Whenever an artifact enters under your control, you may Scry 1.</text>
+			<text>Whenever you would create an artifact token, you may create a Treasure token instead.
+Beatrix Schwire gets +1/+1 for each Treasure you control.
+Sacrifice an artifact: Draw a card, then discard a card.</text>
 			<set rarity="rare" picurl="https://krootox.github.io/sets/ASV-files/img/33.jpg" num="245">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Legendary Creature — Cat Soldier</type>
 				<maintype>Creature</maintype>
-				<manacost>1UR</manacost>
-				<cmc>3</cmc>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
-				<pt>2/2</pt>
+				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1133,7 +1134,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		<card>
 			<name>Viral Videographer</name>
 			<text>Sneak {2}{W} (You may cast this spell for {2}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
-When Viral Videographer enters, create a 1/1 colorless Construct artifact creature token.</text>
+When Viral Videographer enters, create a 1/1 colorless Drone artifact creature token with flying.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/62.jpg" num="40">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -1144,7 +1145,7 @@ When Viral Videographer enters, create a 1/1 colorless Construct artifact creatu
 				<cmc>4</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/3</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1268,7 +1269,7 @@ Blacksteel Trainee gets +1/+1 and gains first strike so long as it&apos;s equipp
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/2</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1288,7 +1289,7 @@ When Studied Martial Artist enters, choose one —
 				<cmc>2</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>1/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1325,7 +1326,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, you
 				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>1/2</pt>
+				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1402,14 +1403,14 @@ Revolt — Whenever another permanent leaves the battlefield under your control,
 		<card>
 			<name>S.W.E.E.P. Scavenger</name>
 			<text>Deathtouch
-When S.W.E.E.P. Scavenger leaves the battlefield, create an Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
+When S.W.E.E.P. Scavenger leaves the battlefield, create a tapped Originium token. (It&apos;s a colorless artifact with &quot;{T}, Pay 1 life, Sacrifice this artifact: Add one mana of any color.&quot;)</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/77.jpg" num="121">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Rat Assassin Ally</type>
 				<maintype>Creature</maintype>
-				<manacost>1B</manacost>
+				<manacost>BB</manacost>
 				<cmc>2</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
@@ -2321,7 +2322,7 @@ Whenever a permanent you control leaves the battlefield, Reunion Lurker gets +1/
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>2/2</pt>
+				<pt>1/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2364,7 +2365,7 @@ When Catastrophe Messenger enters, search your library for a basic land card, pu
 		<card>
 			<name>Deadeye Operator</name>
 			<text>Reach
-Skill Activation — Whenever you cast a spell with mana value 4 or greater, Deadeye Operator gains deathtouch and hexproof until end of turn.</text>
+Skill Activation — Whenever you cast a spell with mana value 4 or greater, Deadeye Operator gets +1/+1 and gains vigilance until end of turn.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/133.jpg" num="180">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -2375,7 +2376,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, Dea
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>4/2</pt>
+				<pt>2/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2656,7 +2657,7 @@ Equip {2}</text>
 		<card>
 			<name>Rusty Hammer</name>
 			<text>When Rusty Hammer enters, it may deal 2 damage to any target.
-Equipped creature gets +3/+0 and has trample.
+Equipped creature gets +2/+0 and has trample.
 Equip {3}</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/150.jpg" num="286">ASV</set>
 			<prop>
@@ -3234,7 +3235,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, ano
 		<card>
 			<name>S.W.E.E.P. Assassin</name>
 			<text>Flash
-When S.W.E.E.P. Assassin enters, you may destroy target creature with power 3 or less.</text>
+When S.W.E.E.P. Assassin enters, you may destroy target creature with mana value 3 or less.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/184.jpg" num="120">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3672,7 +3673,7 @@ Skill Activation — Whenever you cast a spell with mana value 4 or greater, put
 		<card>
 			<name>Woodland Hunter</name>
 			<text>Reach
-When Woodland Hunter enters, destroy target artifact or enchantment.</text>
+When Woodland Hunter enters or dies, destroy target artifact or enchantment.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/209.jpg" num="211">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3846,7 +3847,7 @@ Whenever you attack with Hateful Avenger, if it has two or more +1/+1 counters o
 		</card>
 		<card>
 			<name>Rim Billiton Messengers</name>
-			<text>Mercenary cards in your hand have Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
+			<text>Mercenary cards in your hand have Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 Whenever a creature enters under your control, target Mercenary you control gains Deathtouch until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/219.jpg" num="241">ASV</set>
 			<prop>
@@ -4755,8 +4756,8 @@ Whenever you cast a noncreature spell, deal 1 damage to any target.</text>
 				<side>front</side>
 				<type>Legendary Creature — Goat Wizard</type>
 				<maintype>Creature</maintype>
-				<manacost>2UR</manacost>
-				<cmc>4</cmc>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
 				<pt>2/2</pt>
