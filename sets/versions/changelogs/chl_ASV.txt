@@ -1,4 +1,38 @@
-﻿VERSION 44 CHANGELOG
+﻿VERSION 45 CHANGELOG
+====================
+
+Support Drone added.
+
+Tactical Hound removed.
+
+Tiacauh Healer
+rules_text: The first time you gain life each turn, Tiacauh Healer gets +1/+1 and has trample until end of turn. => Trample
+Tiacauh Healer enters with a +1/+1 counter if you gained life this turn.
+pt: 2/3 => 3/2
+
+Literature Storm
+rules_text: Enchant creature
+When Literature Storm enters, draw a card and then discard a card.
+Enchanted creature gets +1/+0 and has flying. => Enchant creature
+When Literature Storm enters, Scry 1.
+Enchanted creature has flying.
+
+Grim Discovery
+
+Bone Fracture
+cost: {3}{G} => {2}{G}{G}
+
+Revealing Accusation
+rules_text: Exile the top card of your library. Until end of turn, you may play that card.
+Deal damage to target player equal to the mana value of the card exiled by Revealing Accusation. => Exile the top two cards of your library. You may play those cards until your next end step. At the beginning of your next end step, Revealing Accusation deals 1 damage to any target for each of those cards that are still exiled.
+
+Rim Billiton Messengers
+rules_text: Mercenary cards in your hand have Sneak {2}{W}{B} [i](You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+Whenever a creature enters under your control, target Mercenary you control gains Deathtouch until end of turn. => Mercenary cards in your hand have Sneak {2}{W}{B} [i](You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)[/i]
+Whenever a creature enters under your control, target Mercenary you control gains Deathtouch until end of turn.
+
+
+VERSION 44 CHANGELOG
 ====================
 
 

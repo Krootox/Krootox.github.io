@@ -489,7 +489,7 @@
     },
     {
         "card_name": "Ice Nova",
-        "number": 57,
+        "number": 56,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -529,7 +529,7 @@
     },
     {
         "card_name": "Inam Committee Chief",
-        "number": 59,
+        "number": 58,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -1217,7 +1217,7 @@
     },
     {
         "card_name": "Out of Options",
-        "number": 110,
+        "number": 111,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
@@ -1440,12 +1440,12 @@
         "position": "141"
     },
     {
-        "card_name": "Surly Finchef",
+        "card_name": "Support Drone",
         "number": 34,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "64"
+        "position": "68"
     },
     {
         "card_name": "Streetwise Trickster",
@@ -1480,12 +1480,12 @@
         "position": "25"
     },
     {
-        "card_name": "Swift Strike",
+        "card_name": "Surly Finchef",
         "number": 35,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "83"
+        "position": "64"
     },
     {
         "card_name": "Studied Martial Artist",
@@ -1520,12 +1520,12 @@
         "position": "134"
     },
     {
-        "card_name": "Tactical Hound",
+        "card_name": "Swift Strike",
         "number": 36,
         "shape": "normal",
         "set": "ASV",
         "rotated": false,
-        "position": "68"
+        "position": "83"
     },
     {
         "card_name": "Turn To Originium",

@@ -385,7 +385,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "56",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/38.jpg"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Bear Citizen",
-			"collector_number": "34",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/64.jpg"
 			}
@@ -681,11 +681,11 @@
 			}
 		},
 		{
-			"name": "Tactical Hound",
+			"name": "Support Drone",
 			"rarity": "common",
 			"mana_cost": "{W}",
-			"type": "Creature — Dog Beast Mercenary",
-			"collector_number": "36",
+			"type": "Artifact Creature — Drone Mercenary",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/68.jpg"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "35",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/83.jpg"
 			}
@@ -1055,7 +1055,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "111",
+			"collector_number": "110",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/105.jpg"
 			}
@@ -1403,7 +1403,7 @@
 		{
 			"name": "Bone Fracture",
 			"rarity": "common",
-			"mana_cost": "{3}{G}",
+			"mana_cost": "{2}{G}{G}",
 			"type": "Instant",
 			"collector_number": "175",
 			"image_uris": {
@@ -1765,7 +1765,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Bird Artificer",
-			"collector_number": "58",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/176.jpg"
 			}
@@ -3172,7 +3172,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "110",
+			"collector_number": "111",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/317.jpg"
 			}
@@ -3202,7 +3202,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "57",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/320.jpg"
 			}
@@ -3212,7 +3212,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Bird Artificer",
-			"collector_number": "59",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://krootox.github.io/sets/ASV-files/img/321.jpg"
 			}
@@ -3559,7 +3559,7 @@
 	8 Lungmen Guardsmen
 	8 Protective Gear
 	8 Blacksteel Trainee
-	8 Tactical Hound
+	8 Support Drone
 	8 Medic Operator
 	8 Studied Martial Artist
 	8 Unlucky Inventor
@@ -3678,7 +3678,7 @@
 	8 Lungmen Guardsmen
 	8 Protective Gear
 	8 Blacksteel Trainee
-	8 Tactical Hound
+	8 Support Drone
 	8 Medic Operator
 	8 Studied Martial Artist
 	8 Unlucky Inventor
@@ -3837,7 +3837,7 @@
 	12 Lungmen Guardsmen
 	12 Protective Gear
 	12 Blacksteel Trainee
-	12 Tactical Hound
+	12 Support Drone
 	12 Medic Operator
 	12 Studied Martial Artist
 	12 Unlucky Inventor
@@ -4145,7 +4145,7 @@
 	6 Lungmen Guardsmen
 	6 Protective Gear
 	6 Blacksteel Trainee
-	6 Tactical Hound
+	6 Support Drone
 	6 Medic Operator
 	6 Studied Martial Artist
 	6 Unlucky Inventor

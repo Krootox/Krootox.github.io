@@ -5,13 +5,14 @@
 			<name>ASV</name>
 			<longname>Arknights: Shatter of a Vision</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-29</releasedate>
+			<releasedate>2026-12-30</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
 			<name>Tiacauh Healer</name>
-			<text>The first time you gain life each turn, Tiacauh Healer gets +1/+1 and has trample until end of turn.</text>
+			<text>Trample
+Tiacauh Healer enters with a +1/+1 counter if you gained life this turn.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/0.jpg" num="200">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -22,7 +23,7 @@
 				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>2/3</pt>
+				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -709,7 +710,7 @@ When Skullshatterer dies, if it had no +1/+1 counters on it, return it to the ba
 		<card>
 			<name>Ice Nova</name>
 			<text>Tap and put two stun counters on target creature, then draw cards equal to the number of stun counters on that creature.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/38.jpg" num="56">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/38.jpg" num="57">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1170,7 +1171,7 @@ When Agency Bodyguard enters, target creature you control gets +0/+1 until end o
 		<card>
 			<name>Surly Finchef</name>
 			<text>Lifelink</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/64.jpg" num="34">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/64.jpg" num="35">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1240,13 +1241,13 @@ Blacksteel Trainee gets +1/+1 and gains first strike so long as it&apos;s equipp
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Tactical Hound</name>
-			<text>The first time you gain life each turn, Tactical Hound gets +1/+1 and has first strike until end of turn.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/68.jpg" num="36">ASV</set>
+			<name>Support Drone</name>
+			<text>Flying, lifelink</text>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/68.jpg" num="34">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Dog Beast Mercenary</type>
+				<type>Artifact Creature — Drone Mercenary</type>
 				<maintype>Creature</maintype>
 				<manacost>W</manacost>
 				<cmc>1</cmc>
@@ -1511,7 +1512,7 @@ Destroy target tapped creature.</text>
 			<name>Swift Strike</name>
 			<text>Target creature gains +1/+1 and first strike until end of turn.
 Draw a card.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/83.jpg" num="35">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/83.jpg" num="36">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1693,8 +1694,8 @@ Islandcycling {2} ({2}, Discard this card: Search your library for an Island car
 		<card>
 			<name>Literature Storm</name>
 			<text>Enchant creature
-When Literature Storm enters, draw a card and then discard a card.
-Enchanted creature gets +1/+0 and has flying.</text>
+When Literature Storm enters, Scry 1.
+Enchanted creature has flying.</text>
 			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/94.jpg" num="62">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -1880,7 +1881,7 @@ Enchanted creature loses all abilities.</text>
 			<name>Out of Options</name>
 			<text>Target player discards two cards.
 Revolt — If a permanent you controlled left the battlefield this turn, that player loses two life.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/105.jpg" num="111">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/105.jpg" num="110">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2493,7 +2494,7 @@ Target creature you control deals damage equal to twice its power to target crea
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>3G</manacost>
+				<manacost>2GG</manacost>
 				<cmc>4</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
@@ -3099,7 +3100,7 @@ Whenever Lungmen Greytail deals combat damage to a player, you may draw a card.<
 		<card>
 			<name>Inam Committee Chief</name>
 			<text>Sacrifice an artifact: Put a +1/+1 counter on target creature you control.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/176.jpg" num="58">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/176.jpg" num="59">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3514,8 +3515,7 @@ Revolt — Deal 3 damage instead if a permanent left the battlefield under your 
 		</card>
 		<card>
 			<name>Revealing Accusation</name>
-			<text>Exile the top card of your library. Until end of turn, you may play that card.
-Deal damage to target player equal to the mana value of the card exiled by Revealing Accusation.</text>
+			<text>Exile the top two cards of your library. You may play those cards until your next end step. At the beginning of your next end step, Revealing Accusation deals 1 damage to any target for each of those cards that are still exiled.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/200.jpg" num="160">ASV</set>
 			<prop>
 				<layout>normal</layout>
@@ -3847,7 +3847,7 @@ Whenever you attack with Hateful Avenger, if it has two or more +1/+1 counters o
 		</card>
 		<card>
 			<name>Rim Billiton Messengers</name>
-			<text>Mercenary cards in your hand have Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+			<text>Mercenary cards in your hand have Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. If this is a creature it enters tapped and attacking.)
 Whenever a creature enters under your control, target Mercenary you control gains Deathtouch until end of turn.</text>
 			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/219.jpg" num="241">ASV</set>
 			<prop>
@@ -5542,7 +5542,7 @@ If a creature you control was exiled with Vector Breakthrough, then creatures yo
 			<name>Out of Options</name>
 			<text>Target player discards two cards.
 Revolt — If a permanent you controlled left the battlefield this turn, that player loses two life.</text>
-			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/317.jpg" num="110">ASV</set>
+			<set rarity="common" picurl="https://krootox.github.io/sets/ASV-files/img/317.jpg" num="111">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5590,7 +5590,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Ice Nova</name>
 			<text>Tap and put two stun counters on target creature, then draw cards equal to the number of stun counters on that creature.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/320.jpg" num="57">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/320.jpg" num="56">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5606,7 +5606,7 @@ Revolt — If a permanent you controlled left the battlefield this turn, that pl
 		<card>
 			<name>Inam Committee Chief</name>
 			<text>Sacrifice an artifact: Put a +1/+1 counter on target creature you control.</text>
-			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/321.jpg" num="59">ASV</set>
+			<set rarity="uncommon" picurl="https://krootox.github.io/sets/ASV-files/img/321.jpg" num="58">ASV</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
